@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Daily Word</string>
+    <string name="menu">Menu</string>
+    <string name="enter">OK Enter</string>
+    <string name="delete">* Del</string>
+    <string name="daily">Daily word</string>
+    <string name="practice">Practice</string>
+    <string name="stats">Stats</string>
+    <string name="help">Help</string>
+    <string name="word_lists">Word lists</string>
+    <string name="too_short">Needs 5 letters</string>
+    <string name="unknown">Not in the word list</string>
+    <string name="won">Got it in %d!</string>
+    <string name="lost">It was %s</string>
+    <string name="ok_stats">OK Stats</string>
+    <string name="ok_next">OK Next</string>
+    <string name="ok">OK</string>
+    <string name="stats_text">Played %1$d, won %2$d\nStreak %3$d, best %4$d\n\n%5$s</string>
+    <string name="help_text">Guess the 5-letter word in 6 tries.\n\n2 to 9: tap again to change the letter\nRight: lock it in for a repeat key\n*: delete\nOK: enter\n\nFilled square: right spot\nCircle: in the word, wrong spot\nDim letter: not in the word</string>
+</resources>

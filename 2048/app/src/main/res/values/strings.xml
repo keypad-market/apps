@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">2048</string>
+    <string name="score">SCORE</string>
+    <string name="best">BEST</string>
+    <string name="menu">Menu</string>
+    <string name="undo">* Undo</string>
+    <string name="new_game">New game</string>
+    <string name="help">Help</string>
+    <string name="help_text">D-pad or 2 4 6 8: slide\n*: undo one move\n\nEqual tiles merge. Make 2048 to win.</string>
+    <string name="won">You made 2048!</string>
+    <string name="won_keys">OK: keep going</string>
+    <string name="over">Game over</string>
+    <string name="over_keys">OK: new game</string>
+    <string name="confirm_new">Discard this game?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+</resources>

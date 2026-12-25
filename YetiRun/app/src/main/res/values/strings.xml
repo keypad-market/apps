@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Yeti Run</string>
+    <string name="new_run">New run</string>
+    <string name="help">Help</string>
+    <string name="scores">Scores</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="confirm_lose">Give up this run?</string>
+    <string name="no_scores">No runs yet.</string>
+    <string name="score_line">%1$d pts, %2$d m</string>
+    <string name="best_line">Best %1$d, %2$d m</string>
+    <string name="paused">Paused</string>
+    <string name="caught">Gotcha!</string>
+    <string name="play_hint">Press 5 to ski</string>
+    <string name="menu_hint">Soft key: menu</string>
+    <string name="yeti">YETI</string>
+    <string name="help_text">4 / 6: turn\n8: tuck, go faster\n2: brake\n5: hop over rocks\n5 in the air: boost\nCenter: pause\n(Arrows work too.)\n\nGates give 50 points, and every third one a boost.\n\nOn a big jump, press 4 or 6 to spin. Finish the spin before you land for points and a boost.\n\nTrees can\'t be hopped. At 800 m the yeti wakes up. He only gets faster.</string>
+</resources>

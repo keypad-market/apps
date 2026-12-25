@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A spade card over a red one. The suit is the same shape as in CardPainter. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="78"
+        android:rotation="-18">
+        <path
+            android:fillColor="#D00000"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:pathData="M40,31h28a4,4 0 0 1 4,4v38a4,4 0 0 1 -4,4h-28a4,4 0 0 1 -4,-4v-38a4,4 0 0 1 4,-4z" />
+    </group>
+    <group
+        android:pivotX="54"
+        android:pivotY="78"
+        android:rotation="8">
+        <path
+            android:fillColor="#FFFFFF"
+            android:strokeColor="#084526"
+            android:strokeWidth="1.5"
+            android:pathData="M40,31h28a4,4 0 0 1 4,4v38a4,4 0 0 1 -4,4h-28a4,4 0 0 1 -4,-4v-38a4,4 0 0 1 4,-4z" />
+        <group
+            android:scaleX="28"
+            android:scaleY="28"
+            android:translateX="54"
+            android:translateY="54">
+            <path
+                android:fillColor="#000000"
+                android:pathData="M0,-0.5C0.15,-0.25 0.5,-0.1 0.5,0.14C0.5,0.4 0.15,0.4 0.06,0.2L0.18,0.5L-0.18,0.5L-0.06,0.2C-0.15,0.4 -0.5,0.4 -0.5,0.14C-0.5,-0.1 -0.15,-0.25 0,-0.5z" />
+        </group>
+    </group>
+</vector>

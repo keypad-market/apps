@@ -1,0 +1,77 @@
+package io.github.djmcc34.ghosty
+
+import android.R
+import android.os.Bundle
+import android.view.KeyEvent
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.Text
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.sp
+import androidx.compose.foundation.background
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+
+class MainActivity : ComponentActivity() {
+
+    private val menuItems = listOf(
+        "Notes",
+        "Calculator",
+        "Stopwatch",
+        "Settings"
+    )
+
+    private var selectedIndex by mutableIntStateOf(0)
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        setContent {
+            Column {
+                Text("Main Menu", fontSize = 24.sp)
+
+                menuItems.forEach { item ->
+                    Text(
+                        text = item,
+                        fontSize = 20.sp,
+                        color = Color.White,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .background(Color.Blue)
+                            .padding(12.dp)
+                    )
+                }
+            }
+        }
+    }
+
+//    override fun onKeyDown(
+//        keyCode: Int,
+//        event: KeyEvent?
+//    ): Boolean {
+//        when (keyCode) {
+//            KeyEvent.KEYCODE_2 -> play()
+//            KeyEvent.KEYCODE_8 -> feed()
+//            KeyEvent.KEYCODE_5 -> sleep()
+//            else -> return super.onKeyDown(keyCode, event)
+//        }
+//
+//        return true
+//    }
+
+//    private fun play(): Boolean {
+//        ghost_text = "Playing!"
+//        return true
+//    }
+//    private fun feed(): Boolean {
+//        ghost_text = "Eating!"
+//        return true
+//    }
+//    private fun sleep(): Boolean {
+//        ghost_text = "Sleeping!"
+//        return true
+//    }
+}

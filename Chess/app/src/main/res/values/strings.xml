@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Chess</string>
+    <string name="white_turn">White to move</string>
+    <string name="black_turn">Black to move</string>
+    <string name="help">1 undo · 0 new · soft key menu</string>
+    <string name="check">Check!</string>
+    <string name="thinking">Thinking…</string>
+    <string name="promote">Promote to…</string>
+    <string name="white_wins">White wins</string>
+    <string name="black_wins">Black wins</string>
+    <string name="draw">Draw</string>
+    <string name="checkmate">Checkmate · 0 new</string>
+    <string name="stalemate">Stalemate · 0 new</string>
+    <string name="repetition">Threefold repetition</string>
+    <string name="fifty_moves">50-move rule</string>
+    <string name="insufficient">Not enough pieces</string>
+    <string name="confirm_new">Start a new game?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="opponent">New game</string>
+    <string name="new_game">New game</string>
+    <string-array name="opponents">
+        <item>Two players</item>
+        <item>Computer: easy</item>
+        <item>Computer: medium</item>
+        <item>Computer: hard</item>
+    </string-array>
+    <string name="color">Your color</string>
+    <string-array name="colors">
+        <item>White</item>
+        <item>Black</item>
+    </string-array>
+    <string name="help_text">Arrows: move the frame\nOK or 5: pick a piece, then its square\nBack: put it down\n1: undo\n0: new game</string>
+    <string name="ok">OK</string>
+    <string name="help_title">Help</string>
+</resources>

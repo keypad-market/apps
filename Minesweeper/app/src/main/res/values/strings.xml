@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Minesweeper</string>
+    <string name="help">5 open  1 flag  0 new</string>
+    <string name="best">Best %s</string>
+    <string name="won">You won!  0 = new</string>
+    <string name="won_best">New best!  0 = new</string>
+    <string name="lost">Boom!  0 = new</string>
+    <string name="confirm_new">Start a new game?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="new_game">New game</string>
+    <string name="help_title">Help</string>
+    <string name="help_text">Arrows: move the frame\nOK or 5: open\n1: flag\n0: new game\nSoft key: menu</string>
+    <string name="ok">OK</string>
+</resources>

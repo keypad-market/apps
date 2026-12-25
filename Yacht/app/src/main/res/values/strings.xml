@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Yacht</string>
+    <string name="menu">Menu</string>
+    <string name="undo">* Undo</string>
+    <string name="new_game">New game</string>
+    <string name="help">Help</string>
+    <string name="high_scores">High scores</string>
+    <string name="no_scores">No finished games yet</string>
+    <plurals name="players">
+        <item quantity="one">1 player (solo)</item>
+        <item quantity="other">%d players</item>
+    </plurals>
+    <string name="total">Total %d</string>
+    <string name="player_total">P%1$d: %2$d</string>
+    <string name="held">%d HELD</string>
+    <string name="roll">OK Roll (%d)</string>
+    <string name="all_held">Down: pick score</string>
+    <string name="score">OK Score %d</string>
+    <string name="taken">Taken</string>
+    <string name="over">Over. OK: new</string>
+    <string name="ones">Ones</string>
+    <string name="twos">Twos</string>
+    <string name="threes">Threes</string>
+    <string name="fours">Fours</string>
+    <string name="fives">Fives</string>
+    <string name="sixes">Sixes</string>
+    <string name="full_house">Full house</string>
+    <string name="four_of_a_kind">4 of a kind</string>
+    <string name="little_straight">Straight 1–5</string>
+    <string name="big_straight">Straight 2–6</string>
+    <string name="choice">Choice</string>
+    <string name="yacht">Yacht</string>
+    <string name="help_text">Roll up to 3 times a turn, then fill one category. Each is used once. The highest total wins.\n\nKEYS\nOK: roll, or score the chosen category\n1–5: hold or release a die\nD-pad: down to the scorecard, up to the dice\n*: take back a score before the next roll\n\nSCORING\nOnes to Sixes: the sum of the dice with that number\nFull house: three of one number and two of another, the sum of all dice. Five alike doesn\'t count.\n4 of a kind: the sum of the four matching dice. Five alike counts.\nStraight 1–5: 30\nStraight 2–6: 30\nChoice: the sum of all dice\nYacht: five alike, 50\nAnything else scores 0. There are no bonuses.</string>
+    <string name="confirm_lose">Give up this game?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+</resources>

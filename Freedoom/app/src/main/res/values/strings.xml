@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Freedoom</string>
+    <string name="phase1">Phase 1: four episodes</string>
+    <string name="phase2">Phase 2: 32 levels</string>
+    <string name="view_upright">View: upright</string>
+    <string name="view_sideways">View: sideways</string>
+    <string name="run_on">Always run: on</string>
+    <string name="run_off">Always run: off</string>
+    <string name="controls">Controls</string>
+    <string name="controls_text">2 / 8 or up / down: walk\n4 / 6 or left / right: turn\n1 / 3: step sideways\n5 or center: fire\n0: open doors, use switches\n* / #: change weapon\nLeft soft key: menu\nRight soft key: map (7 / 9 zoom)\n7: switch between upright and sideways\n\nIn menus, 5 means yes and 0 means no.\n\nClosing the phone pauses, and saves your level as AUTO SAVE under Load Game.</string>
+    <string name="licenses">Licenses</string>
+    <string name="about">About and source code</string>
+    <string name="about_text">Levels, art and sound: Freedoom 0.13.0, by the Freedoom contributors (BSD license).\n\nGame engine: doomgeneric, based on Chocolate Doom and id Software\'s Doom source code, changed for keypad phones. It is free software under the GNU GPL version 2, with no warranty. Its source is at github.com/keypad-market/apps</string>
+    <string name="ok">OK</string>
+    <string name="preparing">Unpacking the game…</string>
+    <string name="no_space">Not enough free space. Freedoom needs about 30 MB for each phase.</string>
+    <string name="paused">Paused.\nPress 5 to go on, Back to leave.</string>
+    <string name="health">Health</string>
+    <string name="armor">Armor</string>
+    <string name="ammo">Ammo</string>
+    <string name="key_letters" translatable="false">BYR</string>
+    <string name="hint1">"5 fire   0 door   */# weapon"</string>
+    <string name="hint2">"◀ Menu    7 turn    Map ▶"</string>
+</resources>

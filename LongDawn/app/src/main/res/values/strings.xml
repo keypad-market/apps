@@ -1,0 +1,271 @@
+<resources>
+    <string name="app_name">Long Dawn</string>
+    <string name="menu">Menu</string>
+    <string name="help">Help</string>
+    <string name="peace">Peace</string>
+    <string name="mood_ready">%s: want peace</string>
+    <string name="mood_angry">%s: still angry</string>
+    <string name="want_peace">The %s want peace (Menu)</string>
+    <string name="peace_made">Peace with the %s</string>
+    <string name="declared_war">The %s declare war!</string>
+    <string name="tribes_fight">The %1$s fight the %2$s</string>
+    <string name="peace_refused">The %s refuse</string>
+    <string name="new_game">New game</string>
+    <string name="turn">Turn %d</string>
+    <plurals name="people">
+        <item quantity="one">%d person</item>
+        <item quantity="other">%d people</item>
+    </plurals>
+    <string name="skip">Skip</string>
+    <string name="next_unit">Next unit</string>
+    <string name="end_turn">End turn</string>
+    <string name="city">City</string>
+    <string name="map">Map</string>
+    <string-array name="tribes">
+        <item>Reeds</item>
+        <item>Stones</item>
+        <item>Wolves</item>
+        <item>Herons</item>
+        <item>Bears</item>
+        <item>Ravens</item>
+    </string-array>
+    <!-- The first six belong to the tribes, in the same order. -->
+    <string-array name="cities">
+        <item>Reedhome</item>
+        <item>Stonegate</item>
+        <item>Wolfden</item>
+        <item>Heronford</item>
+        <item>Bearhall</item>
+        <item>Ravenrock</item>
+        <item>Dawn</item>
+        <item>Ember</item>
+        <item>Haven</item>
+        <item>Ridge</item>
+        <item>Brook</item>
+        <item>Vale</item>
+        <item>Hollow</item>
+        <item>Meadow</item>
+        <item>Harbor</item>
+        <item>Beacon</item>
+        <item>Cedar</item>
+        <item>Marsh</item>
+        <item>Summit</item>
+        <item>Orchard</item>
+        <item>Quarry</item>
+        <item>Fern</item>
+        <item>Willow</item>
+        <item>Cliff</item>
+        <item>Amber</item>
+        <item>Thorn</item>
+        <item>Lake</item>
+        <item>Frost</item>
+        <item>Birch</item>
+        <item>Copper</item>
+        <item>Dune</item>
+        <item>Elm</item>
+        <item>Falcon</item>
+        <item>Garnet</item>
+        <item>Heath</item>
+        <item>Iris</item>
+        <item>Juniper</item>
+        <item>Kestrel</item>
+        <item>Lantern</item>
+        <item>Maple</item>
+        <item>North</item>
+        <item>Oak</item>
+        <item>Pine</item>
+        <item>Reef</item>
+        <item>Sage</item>
+        <item>Tide</item>
+        <item>Umber</item>
+        <item>Wren</item>
+    </string-array>
+    <string name="tribe_war">%s, at war</string>
+    <string name="tribe_peace">%s, at peace</string>
+    <string name="find">Something to find</string>
+    <string name="too_close">Too close to a city</string>
+    <string name="lost">Your people are gone</string>
+    <string name="found_food">Wild herd: %s gets 10 food</string>
+    <string name="found_work">Old ruins: %s gets 10 work</string>
+    <string name="found_person">Travelers join %s</string>
+    <string name="found_warrior">A warrior joins you</string>
+    <string name="found_map">An old map shows the land</string>
+    <string name="we_hit">You hit the %s</string>
+    <string name="we_missed">Your unit was hurt</string>
+    <string name="we_killed">You beat the %s</string>
+    <string name="we_died">Your unit was killed</string>
+    <string name="we_took_city">You took %s!</string>
+    <string name="they_hit">The %s hit you</string>
+    <string name="they_missed">You held off the %s</string>
+    <string name="they_killed">The %s killed a unit</string>
+    <string name="they_died">You beat the attacking %s</string>
+    <string name="they_took_city">The %1$s took %2$s!</string>
+    <!-- Both lists are in the order of Kind. -->
+    <string-array name="units">
+        <item>Settler</item>
+        <item>Scout</item>
+        <item>Warrior</item>
+        <item>Spearman</item>
+        <item>Archer</item>
+        <item>Horseman</item>
+        <item>Swordsman</item>
+        <item>Catapult</item>
+        <item>Boat</item>
+        <item>Warship</item>
+    </string-array>
+    <string-array name="units_many">
+        <item>settlers</item>
+        <item>scouts</item>
+        <item>warriors</item>
+        <item>spearmen</item>
+        <item>archers</item>
+        <item>horsemen</item>
+        <item>swordsmen</item>
+        <item>catapults</item>
+        <item>boats</item>
+        <item>warships</item>
+    </string-array>
+    <string name="group">%1$d %2$s, #: one</string>
+    <string name="one_of">1 of %d, #: all</string>
+    <string name="unit">%1$s, moves: %2$d</string>
+    <string name="grass">Grass: food %1$d, work %2$d</string>
+    <string name="forest">Forest: food %1$d, work %2$d</string>
+    <string name="hill">Hill: food %1$d, work %2$d</string>
+    <string name="water">Water: food %1$d, work %2$d</string>
+    <string name="unknown">Unexplored</string>
+    <string name="ok_found">OK: found city</string>
+    <string name="aim_unit">0: guard the city</string>
+    <string name="aboard">%d aboard, 0: wake</string>
+    <string name="ok_unload">OK: unload</string>
+    <string name="guards">%d on guard, 0: wake</string>
+    <string name="aim">0: guard</string>
+    <string name="ok_go">OK: go</string>
+    <string name="ok_attack">OK: attack</string>
+    <string name="ok_select">OK: select</string>
+    <string name="ok_stop">OK: stop</string>
+    <string name="ok_city">OK: open city</string>
+    <string name="ok_none">1: world</string>
+    <string name="ok_show">OK: show</string>
+    <string name="food_line">Food %1$d of %2$d (%3$+d a turn)</string>
+    <string name="work_line">Work %1$d (+%2$d a turn)</string>
+    <string name="food_line_army">Food %1$d of %2$d (%3$+d, army −%4$d)</string>
+    <string name="learn">Learn</string>
+    <string name="learned">You learned %s</string>
+    <string name="research_line">Research %1$d of %2$d (+%3$d)</string>
+    <string name="research_about">Person 1, library 3, school 5</string>
+    <string name="choose_tech">What should we learn?</string>
+    <string name="choose">What should we build?</string>
+    <string name="current">✓ %s</string>
+    <plurals name="turns">
+        <item quantity="one">%d turn</item>
+        <item quantity="other">%d turns</item>
+    </plurals>
+    <string name="build_scout">Scout</string>
+    <string name="build_warrior">Warrior</string>
+    <string name="build_settler">Settler</string>
+    <string name="tech_farming">Farming</string>
+    <string name="tech_mining">Mining</string>
+    <string name="tech_bronze">Bronze</string>
+    <string name="build_granary">Granary</string>
+    <string name="build_workshop">Workshop</string>
+    <string name="build_gather">Gather food</string>
+    <string name="about_scout">Explores, 2 moves a turn</string>
+    <string name="about_warrior">Attack 2, defense 2</string>
+    <string name="about_settler">New city, takes 1 person</string>
+    <string name="about_farming">All cities: grass food +1</string>
+    <string name="about_mining">All cities: hill work +1</string>
+    <string name="about_bronze">Spearman, better warriors</string>
+    <string name="about_granary">Food +2 a turn, for good</string>
+    <string name="about_workshop">Work +2 a turn, for good</string>
+    <string name="about_gather">Turns half the work into food</string>
+    <string name="tech_archery">Archery</string>
+    <string name="about_archery">Unlocks the Archer</string>
+    <string name="tech_forestry">Forestry</string>
+    <string name="about_forestry">All cities: forest work +1</string>
+    <string name="tech_fishing">Fishing</string>
+    <string name="about_fishing">All cities: water food +1</string>
+    <string name="tech_writing">Writing</string>
+    <string name="about_writing">Unlocks the Library</string>
+    <string name="tech_riding">Riding</string>
+    <string name="about_riding">Unlocks the Horseman</string>
+    <string name="tech_masonry">Masonry</string>
+    <string name="about_masonry">Unlocks Walls</string>
+    <string name="tech_iron">Iron</string>
+    <string name="about_iron">Unlocks the Swordsman</string>
+    <string name="tech_medicine">Medicine</string>
+    <string name="about_medicine">Units heal twice as fast</string>
+    <string name="tech_mathematics">Mathematics</string>
+    <string name="about_mathematics">Unlocks the Catapult</string>
+    <string name="build_spearman">Spearman</string>
+    <string name="about_spearman">Attack 2, defense 4</string>
+    <string name="build_archer">Archer</string>
+    <string name="about_archer">Attack 4, defense 1</string>
+    <string name="build_horseman">Horseman</string>
+    <string name="about_horseman">Attack 3, defense 2, 2 moves</string>
+    <string name="build_swordsman">Swordsman</string>
+    <string name="about_swordsman">Attack 5, defense 4</string>
+    <string name="build_catapult">Catapult</string>
+    <string name="about_catapult">Attack 8 on cities, or 1</string>
+    <string name="build_library">Library</string>
+    <string name="about_library">Research +3 a turn</string>
+    <string name="build_walls">Walls</string>
+    <string name="about_walls">City defense +2</string>
+    <string name="tech_sailing">Sailing</string>
+    <string name="about_sailing">Unlocks the Boat and Harbor</string>
+    <string name="tech_navigation">Navigation</string>
+    <string name="about_navigation">Unlocks the Warship</string>
+    <string name="build_boat">Boat</string>
+    <string name="about_boat">Carries 4 units, 3 moves</string>
+    <string name="build_warship">Warship</string>
+    <string name="about_warship">Attack 4 from the sea, 3 moves</string>
+    <string name="help_text">Found cities, explore the land and deal with the tribes.\n\nArrows or 2 4 6 8: aim\nOK or 5: do what the yellow text says\nRight key: next thing to do, then end the turn\n1: the whole world; arrows jump, OK shows the place\n*: go to your next city\n#: one unit, or all on the tile\n0: stay on guard, or wake up\nBack: let go of a unit\n\nChanged your mind? Put the box on a walking unit and press OK to stop it, then send it somewhere else.\n\nPeople also research: pick what to learn, or change it in the menu. New knowledge unlocks units, buildings and more to learn.\n\nIn a city, OK picks a unit first and OK again opens the city. Cities must be 3 tiles apart. Each person works one tile next to the city.\n\nChests hold something useful.\n\nWhite units need an order, gray ones do not. A yellow shield is a unit on guard. Red ground: a tribe at war with you.\n\nFighting: send a unit at a tribe. Attack against defense decides who gets hurt; three hits kill. Defense is +1 in a city and +2 behind walls, so bring a few units. Units that rest heal.\n\nBoats: cities at the water can build them. Sail one out of the city, then send units onto it from the shore next to it. To land, stop next to a shore, press OK on the boat and send the units ashore. Warships attack from the water, but only land units can take a city. Later in the game tribes send boats too: only a warship can stop them at sea.\n\nYou can have 6 units for free, and 4 more for each city. Units beyond that eat 2 food a turn. When a city runs out of food, a unit leaves. You can also dismiss one in the menu.\n\nYou win with 12 cities that are two thirds of the world\u0027s, or by learning everything. See Goals in the menu. After a while one tribe wants to rule the world, and wins if it holds enough cities. Goals shows how many.\n\nTired of choosing? Pick City decides at the top of what a city can build. It never makes settlers.\n\nThe Wolves and the Bears are at war with you from the start. The others are peaceful unless you attack. Tribes get tired of a war, sooner if they lose. Then you can make peace in the menu. Peace holds for 30 turns; after that, a tribe that lives close to you may attack again. Tribes also fight each other.</string>
+    <string name="confirm_war">The %s are peaceful. Attacking them means war. Attack?</string>
+    <string name="confirm_new">Start over? This world will be lost.</string>
+    <string name="goals">Goals</string>
+    <string name="goals_text">Win in one of two ways:\n\nCities: %1$d of %2$d. You need 12, and two of every three in the world.\n\nKnowledge: %3$d of %4$d. Learn everything.\n\nArmy: %5$d units. %6$d are fed for free. Every one beyond that eats 2 food a turn.\n\nLevel: %7$s</string>
+    <string name="goals_leader">\n\nThe %1$s want to rule the world. They hold %2$d of the %3$d cities they need.</string>
+    <string name="leader">The %s want to rule the world!</string>
+    <string name="leader_long">The %1$s want to rule the world. They grow faster than the others now, and take their cities.\n\nWith %2$d cities they win. Stop them, or win first.</string>
+    <string name="leader_grows">The %1$s: %2$d of %3$d cities</string>
+    <string name="leader_won">The %s rule the world</string>
+    <string name="leader_won_long">The %s hold so many cities that they rule the world. You have lost.\n\nYou can keep playing for as long as you like.</string>
+    <string-array name="levels">
+        <item>Easy</item>
+        <item>Normal</item>
+        <item>Hard</item>
+    </string-array>
+    <string-array name="levels_about">
+        <item>Easy: tribes are slow</item>
+        <item>Normal</item>
+        <item>Hard: tribes are fast and many</item>
+    </string-array>
+    <string name="build_auto">City decides</string>
+    <string name="about_auto">Guards and buildings, on its own</string>
+    <string name="won">You won!</string>
+    <string name="won_cities_long">You won! Most of the world lives in your cities. The sun is up.\n\nYou can keep playing for as long as you like.</string>
+    <string name="won_techs_long">You won! Your people know everything there is to know. The sun is up.\n\nYou can keep playing for as long as you like.</string>
+    <string name="hungry">Too little food: units leave</string>
+    <string name="dismiss">Dismiss a unit</string>
+    <string name="confirm_dismiss">%s: let this unit go for good?</string>
+    <string name="build_market">Market</string>
+    <string name="about_market">4 more units for free</string>
+    <string name="build_harbor">Harbor</string>
+    <string name="about_harbor">Food +3 a turn, for good</string>
+    <string name="build_school">School</string>
+    <string name="about_school">Research +5 a turn</string>
+    <string name="build_forge">Forge</string>
+    <string name="about_forge">Work +4 a turn, for good</string>
+    <string name="build_aqueduct">Aqueduct</string>
+    <string name="about_aqueduct">Room for 12 people, not 9</string>
+    <string name="tech_trade">Trade</string>
+    <string name="about_trade">Unlocks the Market</string>
+    <string name="tech_engineering">Engineering</string>
+    <string name="about_engineering">Unlocks the Aqueduct</string>
+    <string name="tech_education">Education</string>
+    <string name="about_education">Unlocks the School</string>
+    <string name="tech_machinery">Machinery</string>
+    <string name="about_machinery">Unlocks the Forge</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+</resources>

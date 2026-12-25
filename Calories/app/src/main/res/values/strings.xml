@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Calories</string>
+    <string name="menu">Menu</string>
+    <string name="save">OK Save</string>
+    <string name="edit">OK Edit</string>
+    <string name="erase">* Del</string>
+    <string name="total_goal">of %d kcal</string>
+    <string name="adding">+ %s</string>
+    <string name="empty">Type a number, then OK</string>
+    <string name="unnamed">Entry</string>
+    <string name="added">Added %s</string>
+    <string name="saved_foods">Saved foods</string>
+    <string name="history">History</string>
+    <string name="goal">Goal</string>
+    <string name="delete">Delete entry</string>
+    <string name="change_calories">Change calories</string>
+    <string name="change_name">Change name</string>
+    <string name="save_food">Save as food</string>
+    <string name="add_today">Add to today</string>
+    <string name="delete_food">Remove from saved</string>
+    <string name="calories">Calories</string>
+    <string name="name">Name</string>
+    <string name="goal_hint">Empty for no goal</string>
+    <string name="no_foods">No saved foods yet. Press OK on an entry, then choose Save as food.</string>
+    <string name="foods_title">Hold 1-9 to add</string>
+    <string name="foods_full">All 9 saved foods are in use</string>
+    <string name="no_history">Nothing logged yet</string>
+    <string name="confirm_delete">Delete %1$s, %2$d kcal?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="help">Help</string>
+    <string name="confirm_remove">Remove %s from saved foods?</string>
+    <string name="help_text">0-9: type calories, then OK\n*: erase a digit\nHold 1-9: add saved food\nUp / Down: choose an entry\nOK: change the entry\nSoft key: saved foods, history, goal</string>
+</resources>

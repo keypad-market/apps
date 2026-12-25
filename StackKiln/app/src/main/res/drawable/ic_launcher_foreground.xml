@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Three stacked glazed blocks: launchers on this phone draw icons at about 29px. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#1B1410"
+        android:pathData="M27,27H55V53H81V81H27Z" />
+    <path
+        android:fillColor="#D8452E"
+        android:pathData="M31,31H51V51H31Z" />
+    <path
+        android:fillColor="#2F6FD0"
+        android:pathData="M31,57H51V77H31Z" />
+    <path
+        android:fillColor="#4FA84A"
+        android:pathData="M57,57H77V77H57Z" />
+    <path
+        android:fillColor="#FFF6E0"
+        android:pathData="M37,37H45V45H37ZM31,64H51V70H31ZM64,57H70V77H64Z" />
+</vector>

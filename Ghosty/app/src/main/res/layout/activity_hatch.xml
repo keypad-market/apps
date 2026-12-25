@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <io.github.djmcc34.ghosty.GhostView
+        android:id="@+id/ghost"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:contentDescription="@string/ghost_description" />
+
+    <TextView
+        android:id="@+id/egg_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="@string/egg_hint"
+        android:textSize="16sp" />
+
+    <LinearLayout
+        android:id="@+id/choices"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/color_button"
+            style="@style/Choice" />
+
+        <Button
+            android:id="@+id/gender_button"
+            style="@style/Choice" />
+
+        <EditText
+            android:id="@+id/name_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/name_hint"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="textCapWords|textVisiblePassword"
+            android:maxLength="12"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/done_button"
+            style="@style/Choice"
+            android:text="@string/done" />
+    </LinearLayout>
+</LinearLayout>

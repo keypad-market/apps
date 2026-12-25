@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One bold mine: launchers on this phone draw icons at about 29px. The glint is a hole, so it also works as the monochrome icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M54,24V36M54,72V84M24,54H36M72,54H84M33,33L42,42M66,66L75,75M33,75L42,66M66,42L75,33"
+        android:strokeWidth="8"
+        android:strokeColor="#101820" />
+    <path
+        android:fillColor="#101820"
+        android:fillType="evenOdd"
+        android:pathData="M54,54m-21,0a21,21 0,1 1,42 0a21,21 0,1 1,-42 0M47,47m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+</vector>

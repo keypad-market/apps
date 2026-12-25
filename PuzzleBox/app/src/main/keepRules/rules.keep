@@ -1,0 +1,3 @@
+# The C code finds these by name.
+-keep class io.github.djmcc34.puzzlebox.Engine { *; }
+-keep class io.github.djmcc34.puzzlebox.Board { *; }

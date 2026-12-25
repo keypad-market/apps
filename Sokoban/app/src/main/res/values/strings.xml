@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Crate Pusher</string>
+    <string name="menu">Menu</string>
+    <string name="undo">* Undo</string>
+    <string name="restart"># Restart</string>
+    <string name="levels">Levels</string>
+    <string name="help">Help</string>
+    <string name="level">Level %d</string>
+    <string name="level_done">Level %1$d  ✓ %2$d</string>
+    <string name="moves">Moves %d</string>
+    <string name="moves_best">Moves %1$d (best %2$d)</string>
+    <string name="help_text">Push every box onto a ringed goal. You can push one box at a time, but never pull.\n\nD-pad or 2 4 6 8: move\n*: undo, as often as you like\n#: restart the level (* right after brings it back)\n\nA box on a goal has a check mark. A dot on you means you stand on a goal. The level list shows your fewest moves.</string>
+    <string name="solved">Solved!</string>
+    <string name="solved_keys">OK: next level</string>
+    <string name="solved_last">Last level! OK: levels</string>
+    <string name="confirm_lose">Leave this level? Your moves here will be lost.</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+</resources>

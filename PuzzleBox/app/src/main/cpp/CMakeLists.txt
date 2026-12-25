@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(puzzlebox C)
+file(GLOB PUZZLE_SOURCES puzzles/*.c)
+add_library(puzzlebox SHARED ${PUZZLE_SOURCES} android.c)
+target_include_directories(puzzlebox PRIVATE puzzles)
+target_compile_definitions(puzzlebox PRIVATE ANDROID COMBINED SMALL_SCREEN NO_PRINTING VIVID_COLOURS)
+target_compile_options(puzzlebox PRIVATE -O2 -w)
+target_link_libraries(puzzlebox log m)

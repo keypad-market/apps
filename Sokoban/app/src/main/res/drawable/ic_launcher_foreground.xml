@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Few, bold shapes: launchers on this phone draw icons at about 29px. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M28,28h52v52h-52z" android:fillColor="#5A3410" />
+    <path android:pathData="M32,32h44v44h-44zM32,32l44,44M76,32l-44,44" android:strokeWidth="7" android:strokeColor="#F2B179" />
+</vector>

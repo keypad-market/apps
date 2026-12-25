@@ -1,0 +1,19 @@
+# Build output and local settings
+build/
+.gradle/
+.kotlin/
+.cxx/
+.idea/
+.externalNativeBuild/
+captures/
+local.properties
+*.iml
+*.apk
+*.aab
+*.idsig
+.DS_Store
+# Never upload signing keys
+*.jks
+*.keystore
+*.p12
+keystore.properties

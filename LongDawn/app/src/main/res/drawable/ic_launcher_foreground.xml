@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A house in front of the rising sun, in pixels of 4 units: launchers on this phone draw icons at about 29px. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#1B1420"
+        android:pathData="M48,36h12v4h-12zM44,40h4v4h-4zM60,40h4v4h-4zM40,44h4v4h-4zM64,44h4v4h-4zM36,48h4v4h-4zM68,48h4v4h-4zM32,52h4v4h-4zM72,52h4v4h-4zM32,56h44v4h-44zM36,60h4v4h-4zM68,60h4v4h-4zM36,64h4v4h-4zM48,64h12v4h-12zM68,64h4v4h-4zM36,68h4v4h-4zM48,68h12v4h-12zM68,68h4v4h-4zM36,72h4v4h-4zM48,72h12v4h-12zM68,72h4v4h-4zM36,76h36v4h-36z" />
+    <path
+        android:fillColor="#E0452B"
+        android:pathData="M48,40h12v4h-12zM44,44h20v4h-20zM40,48h20v4h-20zM36,52h24v4h-24z" />
+    <path
+        android:fillColor="#A82C1A"
+        android:pathData="M60,48h8v4h-8zM60,52h12v4h-12z" />
+    <path
+        android:fillColor="#FFF7E3"
+        android:pathData="M40,60h24v4h-24zM40,64h8v4h-8zM60,64h4v4h-4zM40,68h8v4h-8zM60,68h4v4h-4zM40,72h8v4h-8zM60,72h4v4h-4z" />
+    <path
+        android:fillColor="#DCC9A4"
+        android:pathData="M64,60h4v4h-4zM64,64h4v4h-4zM64,68h4v4h-4zM64,72h4v4h-4z" />
+    <path
+        android:fillColor="#FFD541"
+        android:pathData="M44,24h20v4h-20zM36,28h36v4h-36zM32,32h16v4h-16zM60,32h16v4h-16zM32,36h12v4h-12zM64,36h12v4h-12zM28,40h12v4h-12zM68,40h12v4h-12zM28,44h12v4h-12zM68,44h12v4h-12zM28,48h8v4h-8zM72,48h8v4h-8zM28,52h4v4h-4zM76,52h4v4h-4zM28,56h4v4h-4zM76,56h4v4h-4zM28,60h8v4h-8zM72,60h8v4h-8zM28,64h8v4h-8zM72,64h8v4h-8z" />
+    <path
+        android:fillColor="#FFF3B0"
+        android:pathData="M48,32h12v4h-12zM44,36h4v4h-4zM60,36h4v4h-4zM40,40h4v4h-4zM64,40h4v4h-4z" />
+    <path
+        android:fillColor="#77B84C"
+        android:pathData="M20,68h16v4h-16zM72,68h16v4h-16zM0,72h36v4h-36zM72,72h36v4h-36zM0,76h36v4h-36zM72,76h36v4h-36zM0,80h108v4h-108z" />
+    <path
+        android:fillColor="#4C8A3A"
+        android:pathData="M0,84h108v4h-108zM0,88h108v4h-108zM0,92h108v4h-108zM0,96h108v4h-108zM0,100h108v4h-108zM0,104h108v4h-108z" />
+</vector>

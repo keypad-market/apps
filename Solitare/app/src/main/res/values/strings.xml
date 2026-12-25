@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Solitaire</string>
+    <string name="new_game">New game</string>
+    <string name="help">Help</string>
+    <string name="help_text">Arrows: move the frame\nOK or 5: pick up, put down\nBack: cancel\n1: draw   2: send up\n3: undo   0: new game</string>
+    <string name="confirm_new">Start a new game?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+</resources>

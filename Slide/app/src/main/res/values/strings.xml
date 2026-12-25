@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Slide Puzzle</string>
+    <string name="menu">Menu</string>
+    <string name="new_game">New game</string>
+    <string name="size">Size: %1$d × %1$d</string>
+    <string name="help">Help</string>
+    <string name="help_text">Put the tiles in order from 1, with the gap at the bottom right.\n\nD-pad or 2 4 6 8: slide a tile into the gap\n\nTiles in the right place are green with a bar. The clock starts with your first move.</string>
+    <string name="moves">Moves %s</string>
+    <string name="time">Time %s</string>
+    <string name="best">Best %s</string>
+    <string name="solved">Solved!</string>
+    <string name="solved_keys">OK: new game</string>
+    <string name="confirm_lose">Give up this puzzle?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+</resources>

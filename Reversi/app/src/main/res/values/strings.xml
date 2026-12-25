@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Reversi</string>
+    <string name="menu">Menu</string>
+    <string name="undo">* Undo</string>
+    <string name="hints"># Hints</string>
+    <string name="new_game">New game</string>
+    <string name="level">Level: %s</string>
+    <string name="easy">Easy</string>
+    <string name="medium">Medium</string>
+    <string name="hard">Hard</string>
+    <string name="mode">Mode: %s</string>
+    <string name="one_player">Computer</string>
+    <string name="two_players">2 players</string>
+    <string name="help">Help</string>
+    <string name="help_text">Trap the other side\'s discs between yours to flip them. The most discs at the end wins.\n\nEvery move must flip something. If you can\'t, your turn is skipped.\n\nAgainst the computer you are black and go first.\n\nD-pad: move\nOK: place a disc\n*: undo\n#: show or hide legal moves\n\nBlack discs are solid, white ones have a ring. A yellow square marks the last move.</string>
+    <string name="black_turn">Black to move</string>
+    <string name="white_turn">White to move</string>
+    <string name="thinking">Thinking…</string>
+    <string name="black_passed">Black can\'t move, go again</string>
+    <string name="white_passed">White can\'t move, go again</string>
+    <string name="black_wins">Black wins! OK: new game</string>
+    <string name="white_wins">White wins! OK: new game</string>
+    <string name="draw">Draw! OK: new game</string>
+    <string name="confirm_lose">Give up this game?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+</resources>

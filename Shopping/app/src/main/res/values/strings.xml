@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Shopping</string>
+    <string name="groceries">Groceries</string>
+    <string name="hardware">Hardware</string>
+    <string name="menu">Menu</string>
+    <string name="move">* Move</string>
+    <string name="hash_add"># Add</string>
+    <string name="moving">Up / Down moves it</string>
+    <string name="drop">OK Drop</string>
+    <string name="left">%d left</string>
+    <string name="empty">Nothing on this list</string>
+    <string name="empty_hint">Press OK to add</string>
+    <string name="add">Add</string>
+    <string name="added">Added %s</string>
+    <string name="done">Done</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save_regular">Save as regular</string>
+    <string name="forget_regular">Remove from regulars</string>
+    <string name="regulars">Regulars</string>
+    <string name="regulars_title">Add regulars</string>
+    <string name="no_regulars">No regulars yet. Pick an item, then Menu, Save as regular.</string>
+    <string name="clear_checked">Clear checked</string>
+    <string name="lists">Lists</string>
+    <string name="new_list">New list</string>
+    <string name="rename_list">Rename this list</string>
+    <string name="delete_list">Delete this list</string>
+    <string name="help">Help</string>
+    <string name="help_text">Up / Down: move\nOK: check or uncheck\nLeft / Right: change the quantity\n*: move an item, then OK to drop it\n#: add items\n\nWhile adding, OK adds the item and OK on an empty line finishes. Go down to pick a suggestion. Regulars are items you save to add again quickly. Each list has its own.</string>
+    <string name="confirm_delete">Delete %s?</string>
+    <plurals name="confirm_clear">
+        <item quantity="one">Remove %d checked item?</item>
+        <item quantity="other">Remove %d checked items?</item>
+    </plurals>
+    <string name="confirm_delete_list">Delete the list %s with its items and regulars?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+</resources>

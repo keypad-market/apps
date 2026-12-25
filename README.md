@@ -1,0 +1,59 @@
+# Apps for keypad phones
+
+The source code and APK files of the apps in [Keypad Market](https://github.com/keypad-market/keypad-market), a small app
+store for Android phones with a keypad and no touchscreen.
+
+**To install them, get [Keypad Market](https://github.com/keypad-market/keypad-market#install-it) first.** It installs and
+updates everything below. You can also download single APK files from the [releases](https://github.com/keypad-market/apps/releases).
+
+They need Android 11 or later. They are made for and tested on one phone, the TCL Flip 2 (240x320).
+
+| App | Kind | What it is |
+|---|---|---|
+| [Beat Hopper](BeatHopper) | Action | Jump, flip and fly to the beat in 6 musical levels, with practice mode. |
+| [Freedoom](Freedoom) | Action | Classic Doom shooter with free levels: 68 to fight through. |
+| [Ghosty](Ghosty) | Action | Hatch a pet ghost, feed it, play and explore dungeons. |
+| [Long Dawn](LongDawn) | Action | Found cities, explore and outlast six tribes. Turn by turn. |
+| [Pixel Depths](PixelDepths) | Action | Turn-based dungeon crawl. Every run is different. |
+| [Rising Tower](RisingTower) | Action | Hop up an endless tower before the lava catches you. |
+| [Yeti Run](YetiRun) | Action | Ski past trees and rocks, land tricks and outrun the yeti. |
+| [Chess](Chess) | Board & cards | Chess for two players or against the computer. |
+| [Reversi](Reversi) | Board & cards | Reversi against the computer or a friend. |
+| [Solitaire](Solitare) | Board & cards | Classic solitaire card game for keypad phones. |
+| [Yacht](Yacht) | Board & cards | Classic Yacht dice, solo or for 2 to 4 players. |
+| [2048](2048) | Puzzle | Slide and merge tiles to make 2048. |
+| [Crate Pusher](Sokoban) | Puzzle | Push boxes onto goals. 40 original levels. |
+| [Daily Word](DailyWord) | Puzzle | Guess the 5-letter word of the day in 6 tries. |
+| [Minesweeper](Minesweeper) | Puzzle | Classic Minesweeper for keypad phones. |
+| [Puzzle Box](PuzzleBox) | Puzzle | Ten logic puzzles: Bridges, Light Up, Towers and more. |
+| [Slide Puzzle](Slide) | Puzzle | Slide the number tiles into order: 3x3, 4x4 or 5x5. |
+| [Stack Kiln](StackKiln) | Puzzle | Falling clay blocks: join 4 of a glaze to fire them. |
+| [Sudoku](Sudoku) | Puzzle | Sudoku with easy, medium and hard puzzles for keypad phones. |
+| [Calories](Calories) | Tools | Simple daily calorie log with saved foods. |
+| [Countdown](Countdown) | Tools | Count the days to birthdays, bills and events. |
+| [Meditate](Meditate) | Tools | Meditation timer with a soft bell, even with the flip closed. |
+| [Picker](Picker) | Tools | Flip a coin, roll dice, or pick a number or list item. |
+| [Shopping](Shopping) | Tools | Shopping lists with quantities, regulars and suggestions. |
+| [Tally](Tally) | Tools | Count habits and goals, with streaks. |
+
+## Building
+
+Each folder is its own Android project. Open it in Android Studio, or run this in it:
+
+```
+gradlew assembleDebug
+```
+
+Pixel Depths uses `gradlew :android:assembleDebug`. Freedoom and Puzzle Box also need Android's NDK.
+
+## Licenses
+
+| App | License |
+|---|---|
+| Freedoom | GNU GPL version 2. Levels, art and sound: BSD, by the Freedoom contributors. See [its README](Freedoom/README.md) |
+| Pixel Depths | GNU GPL version 3 or later. A changed version of [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon). See [its notes](PixelDepths/PIXEL-DEPTHS.md) |
+| Puzzle Box | Puzzles from Simon Tatham's collection, MIT. See [the license](PuzzleBox/app/src/main/assets/LICENCE.txt) |
+| Daily Word | Word lists: see [the license](DailyWord/app/src/main/res/raw/licenses.txt) |
+
+The code of the other apps has no open source license: you may read it, but ask before reusing it.
+Libraries from AndroidX and Kotlin are under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).

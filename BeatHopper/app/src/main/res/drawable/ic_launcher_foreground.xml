@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The cube spinning over a spike: launchers on this phone draw icons at about 29px. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="45"
+        android:pivotY="42"
+        android:rotation="-15">
+        <path
+            android:fillColor="#FFC72C"
+            android:pathData="M29,35H61V58H29Z" />
+        <path
+            android:fillColor="#8CC63F"
+            android:pathData="M29,26H61V35H29Z" />
+        <path
+            android:fillColor="#101820"
+            android:pathData="M39,46a3,4 0,1 0,6 0a3,4 0,1 0,-6 0ZM50,46a3,4 0,1 0,6 0a3,4 0,1 0,-6 0Z" />
+    </group>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66,52L82,80H50ZM26,80H82V85H26Z" />
+</vector>

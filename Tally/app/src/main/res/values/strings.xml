@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Tally</string>
+    <string name="menu">Menu</string>
+    <string name="details">OK History</string>
+    <string name="undo">* Undo</string>
+    <string name="done">OK Done</string>
+    <string name="add">Add</string>
+    <string name="rename">Rename</string>
+    <string name="goal">Daily goal</string>
+    <string name="reorder">Move</string>
+    <string name="delete">Delete</string>
+    <string name="full">All 9 trackers are in use</string>
+    <string name="empty">No trackers yet</string>
+    <string name="empty_hint">Menu, then Add</string>
+    <string name="moving">Up / Down moves it</string>
+    <string name="name">Name</string>
+    <string name="counter">Counter (water, reps)</string>
+    <string name="habit">Daily yes / no</string>
+    <string name="goal_hint">Empty for no goal</string>
+    <string name="confirm_delete">Delete %s and its history?</string>
+    <string name="history_title">%1$s\nStreak %2$d, best %3$d</string>
+    <string name="streak">streak %d</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="help">Help</string>
+    <string name="help_text">Up / Down: choose a tracker\n1-9: count that tracker\n*: undo\nOK: history\nSoft key: add, rename, goal, move, delete</string>
+</resources>

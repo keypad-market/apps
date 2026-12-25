@@ -1,0 +1,40 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:9.4.1'
+    }
+}
+
+allprojects {
+
+    ext {
+        appName = 'Pixel Depths'
+        appPackageName = 'io.github.djmcc34.pixeldepths'
+        appDevEmail = '' //crashes of this version are not Evan's to fix
+
+        //Full releases gets +2 on version code, needed for an F-Droid quirk
+        appVersionCode = 940
+        appVersionName = '4.0.4.3'
+
+        appJavaCompatibility = JavaVersion.VERSION_11
+
+        appAndroidCompileSDK = 37   //Android 16
+        appAndroidMinSDK = 30       //Android 11, the phone this is for
+        appAndroidTargetSDK = 37    //Android 16
+
+        gdxVersion = '1.14.2'
+        gdxControllersVersion = '2.2.4'
+        robovmVersion = '2.3.26'
+    }
+    version = appVersionName
+
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://central.sonatype.com/repository/maven-snapshots/' }
+    }
+
+}

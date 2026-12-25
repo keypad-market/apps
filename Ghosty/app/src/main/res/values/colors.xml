@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="night">#FF14122B</color>
+    <color name="hunger">#FFFF8C28</color>
+    <color name="happiness">#FF7BD88F</color>
+    <color name="choice">#FF2A2650</color>
+    <color name="choice_selected">#FF7A5CD6</color>
+</resources>

@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Picker</string>
+    <string name="menu">Menu</string>
+    <string name="coin">Coin</string>
+    <string name="dice">Dice</string>
+    <string name="number">Number</string>
+    <string name="list">My lists</string>
+    <string name="heads">HEADS</string>
+    <string name="tails">TAILS</string>
+    <string name="ok_open">OK Open</string>
+    <string name="ok_flip">OK Flip</string>
+    <string name="ok_roll">OK Roll</string>
+    <string name="ok_pick">OK Pick</string>
+    <string name="ok_new_list">OK New list</string>
+    <string name="ok_add">OK Add</string>
+    <string name="ok_start_over">OK Start over</string>
+    <string name="press_ok">Press OK</string>
+    <string name="number_hint">Left / Right picks a box, then type a number. * erases.</string>
+    <plurals name="dice_count">
+        <item quantity="one">%d die</item>
+        <item quantity="other">%d dice</item>
+    </plurals>
+    <plurals name="choices">
+        <item quantity="one">%d choice. Press OK</item>
+        <item quantity="other">%d choices. Press OK</item>
+    </plurals>
+    <string name="from">From %d</string>
+    <string name="to">To %d</string>
+    <string name="total">Total %d</string>
+    <string name="repeats">Repeats</string>
+    <string name="no_repeat">No repeat</string>
+    <string name="list_left">My lists: %d left</string>
+    <string name="no_lists">No lists yet</string>
+    <string name="empty_list">This list is empty</string>
+    <string name="all_picked">Everything was picked</string>
+    <string name="add_to">Add to %s</string>
+    <string name="remove_from">Remove from %s</string>
+    <string name="start_over">Start over (no repeat)</string>
+    <string name="rename">Rename %s</string>
+    <string name="delete">Delete %s</string>
+    <string name="new_list">New list</string>
+    <string name="list_name">List name</string>
+    <string name="first_choice">First choice</string>
+    <string name="next_choice">Next choice (%d so far)</string>
+    <string name="help">Help</string>
+    <string name="help_text">1–4: open a mode from the home screen\nOK: flip, roll or pick\nBack: home\n\nDice: Up / Down sets how many, Left / Right the kind\n\nNumber: Left / Right picks a box, type a number or use Up / Down, * erases. Both ends can come up.\n\nMy lists: Up / Down picks a list, Left / Right turns repeats off or on. Menu edits the list. While adding, OK on an empty line finishes.</string>
+    <string name="confirm_delete">Delete the list %s?</string>
+    <string name="confirm_remove">Remove %s?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+</resources>

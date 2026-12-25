@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A battlemented tower over lava: launchers on this phone draw icons at about 29px. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#14101F"
+        android:pathData="M30,26H42V34H48V26H60V34H66V26H78V48H72V84H36V48H30Z" />
+    <path
+        android:fillColor="#FFE066"
+        android:pathData="M54,46L68,62H60V76H48V62H40Z" />
+</vector>

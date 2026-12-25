@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Beat Hopper</string>
+    <string name="tries">Try %d</string>
+    <string name="best">Best %d%%</string>
+    <string name="best_practice">Practice best %d%%</string>
+    <string name="finished">Level clear!</string>
+    <string name="loading">Making the music…</string>
+    <string name="play_hint">Press 5 to play</string>
+    <string name="menu_hint">Soft key: menu</string>
+    <string name="restart">Restart level</string>
+    <string name="level">Choose level</string>
+    <string name="level_line">%1$d. %2$s: %3$d%% (practice %4$d%%)</string>
+    <string name="practice_on">Practice: on</string>
+    <string name="practice_off">Practice: off</string>
+    <string name="view_upright">View: upright</string>
+    <string name="view_sideways">View: sideways</string>
+    <string name="timing">Timing: %+d ms</string>
+    <string name="offset_line">%+d ms</string>
+    <string name="delays">Sound %1$d ms, keys %2$d ms</string>
+    <string name="help">Help</string>
+    <string name="ok">OK</string>
+    <string name="help_text">5 or center: jump. Hold it to keep jumping. With wings: hold to rise, let go to sink.\nSoft key: pause, then menu.\n4 / 6 while paused: change level.\n\nJump on the beat. The melody plays where the jumps are.\n\nRings: jump, then press again when you reach the ring.\n\nPads throw you high by themselves. Arrow gates flip gravity: you run on the ceiling until the next gate. Leaf gates give you wings and take them away.\n\nPractice puts you back at the last flag instead of the start.\n\nSideways view shows more of what is coming: turn the phone to the left, keys on the right.\n\nIf jumps feel off the music, change Timing. Its title shows the delays measured on this phone, and the sound delay is already allowed for. Plus moves the level later, minus moves it earlier.</string>
+</resources>

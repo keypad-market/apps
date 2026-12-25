@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Sudoku</string>
+    <string name="menu">Menu</string>
+    <string name="notes">* Pencil</string>
+    <string name="undo"># Undo</string>
+    <string name="new_game">New game</string>
+    <string name="difficulty">Difficulty: %s</string>
+    <string name="check">Check</string>
+    <string name="restart">Restart</string>
+    <string name="easy">Easy</string>
+    <string name="medium">Medium</string>
+    <string name="hard">Hard</string>
+    <string name="generating">Making a puzzle…</string>
+    <string name="solved">Solved! Well done</string>
+    <string name="full_wrong">Not right yet: try Check</string>
+    <string name="no_mistakes">No mistakes so far</string>
+    <plurals name="mistakes">
+        <item quantity="one">%d mistake, struck out</item>
+        <item quantity="other">%d mistakes, struck out</item>
+    </plurals>
+    <string name="confirm_lose">Lose progress on this puzzle?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="help">Help</string>
+    <string name="ok">OK</string>
+    <string name="help_text">Arrows: move the frame\n1-9: write a number\n0: erase\nOK: highlight that number\n*: pencil notes\n#: undo\nAfter solving, OK: new puzzle</string>
+</resources>
