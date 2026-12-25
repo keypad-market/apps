@@ -1,6 +1,6 @@
 # Long Dawn: how it works
 
-State of version 1.3, 2026-12-24.
+State of version 1.4, 2026-12-25.
 If this file and the code disagree, the code is right.
 
 Long Dawn is a small Civ-like game, written from scratch. You found cities, explore, research, and fight or make
@@ -161,11 +161,12 @@ There is no fog: once a tile is explored, everything on it stays visible.
 | Left soft key | Menu: Learn, Peace, Dismiss a unit, Goals, Help, New game |
 | 1 | The whole world. Arrows jump 4 tiles, OK shows the place |
 | \* | Your next city |
-| # | One unit, or all of its kind on the tile |
-| 0 | Stay on guard, or wake up |
+| # | One unit, then everyone on the tile, then all of its kind |
+| 0 | Stay on guard, or wake the guards. Again: the next kind, and those before go back on guard |
 | Back | Let go of a unit or close a screen. With nothing to let go of, it leaves the game |
 
-Units of the same kind on a tile are selected, moved and skipped together. A unit sent far away keeps walking on later
+Units of the same kind on a tile are selected, moved and skipped together. Those on guard or out of moves stay behind;
+the info line then says "2 of 3, 1 resting". With # everyone on the tile goes; in a fight the strongest attack first. A unit sent far away keeps walking on later
 turns; OK on it stops it.
 
 ### The world

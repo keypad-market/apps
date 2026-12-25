@@ -142,6 +142,32 @@ class GameTest {
         assertEquals(home, guard.cell)
     }
 
+    @Test fun differentKindsCanGoTogetherButGuardsStay() {
+        val home = at(10, 10)
+        val game = world(listOf(Kind.WARRIOR, Kind.SPEARMAN, Kind.CATAPULT, Kind.WARRIOR).joinToString(" ") { piece(it, 0, home) } + " " + piece(Kind.WARRIOR, 0, at(10, 11)))
+        val (warrior, spearman, catapult, guard) = game.pieces.toList()
+        guard.guard = true
+        assertEquals(listOf(warrior, spearman, catapult), game.company(spearman))
+        assertEquals(listOf(spearman), game.mates(spearman))
+        assertTrue("only cities fear a catapult", game.strength(catapult, at(10, 12)) < game.strength(warrior, at(10, 12)))
+        for (piece in game.company(warrior)) game.send(piece, at(10, 12))
+        repeat(2) { game.endTurn() }
+        assertEquals(List(3) { at(10, 12) }, listOf(warrior, spearman, catapult).map { it.cell })
+        assertEquals(home, guard.cell)
+    }
+
+    @Test fun tellsHowManyOfTheSameKindStayBehind() {
+        val home = at(10, 10)
+        val game = world(List(3) { piece(Kind.WARRIOR, 0, home) }.joinToString(" ") + " " + piece(Kind.SCOUT, 0, home) + " " + piece(Kind.WARRIOR, 0, at(10, 11)))
+        val (tired, guard, ready) = game.pieces.toList()
+        assertEquals(0, game.resting(ready))
+        tired.moves = 0
+        guard.guard = true
+        assertEquals(2, game.resting(ready))
+        game.endTurn()
+        assertEquals("only the guard", 1, game.resting(ready))
+    }
+
     @Test fun guardsNeverAskForOrdersAndSurviveSaving() {
         val game = world(piece(Kind.WARRIOR, 0, at(10, 10), health = 2) + " " + piece(Kind.WARRIOR, 0, at(10, 10)))
         val (guard, other) = game.pieces.toList()

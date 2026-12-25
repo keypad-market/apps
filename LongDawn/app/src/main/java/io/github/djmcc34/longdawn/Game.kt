@@ -300,9 +300,15 @@ class Game private constructor(
     }
 
     /** The units that take orders together with [piece], itself included: same place, same kind, equally ready. */
-    fun mates(piece: Piece) = myPieces.filter {
-        it.cell == piece.cell && it.kind == piece.kind && it.target == -1 && !it.waiting && !it.guard && (it.moves > 0) == (piece.moves > 0)
+    fun mates(piece: Piece) = company(piece).filter { it.kind == piece.kind }
+
+    /** Like [mates], but of every kind. Ships and those on land can't go to the same places, so they never mix. */
+    fun company(piece: Piece) = myPieces.filter {
+        it.cell == piece.cell && it.kind.sails == piece.kind.sails && it.target == -1 && !it.waiting && !it.guard && (it.moves > 0) == (piece.moves > 0)
     }
+
+    /** How many of the same kind stay behind when [piece] and its mates go: on guard, still walking or out of moves. */
+    fun resting(piece: Piece) = myPieces.count { it.cell == piece.cell && it.kind == piece.kind } - mates(piece).size
 
     private fun walk(piece: Piece) {
         while (piece.moves > 0 && piece.target != -1) {
@@ -370,6 +376,9 @@ class Game private constructor(
     /** The tribe's unit the player would have to fight at a cell, or null. */
     fun tribePieceAt(cell: Int) = if (seen[cell]) defender(cell, PLAYER) else null
 
+    /** How hard [piece] hits whoever is at [cell]. */
+    fun strength(piece: Piece, cell: Int) = if (piece.kind == Kind.CATAPULT && cityAt(cell) != null) 8 else piece.kind.attack + bronze(piece)
+
     /** One round: the loser loses a point of health. Fighters shield the city, the city shields everybody else. */
     private fun attack(attacker: Piece, cell: Int) {
         val mine = attacker.owner == PLAYER
@@ -399,7 +408,7 @@ class Game private constructor(
         val defender = defender(cell, attacker.owner)
         val defense = (if (defender != null) defender.kind.defense + bronze(defender) + (if (city != null) 1 else 0) else if (city != null) 2 else 0) +
             (city?.bonus(Build.WALLS, 2) ?: 0)
-        val attack = if (attacker.kind == Kind.CATAPULT && city != null) 8 else attacker.kind.attack + bronze(attacker)
+        val attack = strength(attacker, cell)
         city?.hit = true
         defender?.hit = true
         if (random.nextInt(attack + defense) >= attack) {

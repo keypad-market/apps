@@ -42,6 +42,8 @@ class MainView(context: Context) : View(context) {
     /** The units that get the next order. They share a cell and a kind, so the first one speaks for all. */
     private var group = emptyList<Piece>()
     private val selected get() = group.firstOrNull()
+    /** The guards that 0 just woke; any other key forgets them, and then they are units like all others. */
+    private var woken = emptyList<Piece>()
 
     /** Top left cell of the visible part of the map. */
     private var topRow = 0
@@ -103,6 +105,7 @@ class MainView(context: Context) : View(context) {
     override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {
         val first = event.repeatCount == 0
         if (first) game.news.clear()
+        if (keyCode != KeyEvent.KEYCODE_0) woken = emptyList()
         still()
         when (keyCode) {
             KeyEvent.KEYCODE_DPAD_UP, KeyEvent.KEYCODE_2 -> move(-1, 0)
@@ -158,20 +161,36 @@ class MainView(context: Context) : View(context) {
         cursor = cities[(cities.indexOfFirst { it.cell == cursor } + 1) % cities.size].cell
     }
 
+    /** From all of a kind to one unit, to everyone here, and back to the kind. */
     private fun oneOrAll() {
-        group = if (group.size > 1) group.take(1) else selected?.let { game.mates(it) }.orEmpty()
+        val piece = selected ?: return
+        val mates = game.mates(piece)
+        val company = game.company(piece)
+        group = when {
+            group.size > mates.size -> mates
+            group.size > 1 -> group.take(1)
+            company.size > mates.size -> mates + (company - mates.toSet())
+            else -> mates
+        }
     }
 
+    /** Pressed again and again, goes through the guards one kind at a time and leaves the others on guard. */
     private fun guardOrWake() {
-        if (selected != null) {
-            for (piece in group) piece.guard = true
-            selectIdle()
-        } else take(guards().firstOrNull() ?: return) { it.guard }
+        val next = if (woken.isEmpty() && selected != null) emptyList() else nextGuards()
+        if (next.isEmpty() && selected == null) return
+        for (piece in woken.ifEmpty { group }) piece.guard = true
+        woken = next
+        if (next.isEmpty()) selectIdle() else take(next[0]) { it.guard }
         changed()
     }
 
-    /** Passengers before the ships they are on. */
-    private fun guards() = game.myPieces.filter { it.cell == cursor && it.guard }.sortedBy { it.kind.sails }
+    /** By kind, so passengers come before the ships they are on. */
+    private fun guards() = game.myPieces.filter { it.cell == cursor && it.guard }.sortedBy { it.kind }
+
+    private fun nextGuards(): List<Piece> {
+        val left = guards().filter { woken.isEmpty() || it.kind > woken[0].kind }
+        return left.filter { it.kind == left[0].kind }
+    }
 
     // === SECTION: Orders ===
 
@@ -191,7 +210,7 @@ class MainView(context: Context) : View(context) {
                 else -> Action.AIM
             }
             piece != null -> when {
-                game.route(piece, cursor).isEmpty() -> Action.NONE
+                group.all { game.route(it, cursor).isEmpty() } -> Action.NONE
                 game.tribeAt(cursor) != null -> Action.ATTACK
                 else -> Action.GO
             }
@@ -256,7 +275,8 @@ class MainView(context: Context) : View(context) {
     }
 
     private fun send() {
-        for (piece in group) game.send(piece, cursor)
+        // In a fight the strongest go first, so that the others meet weakened defenders.
+        for (piece in group.sortedByDescending { game.strength(it, cursor) }) game.send(piece, cursor)
         // Whoever has moves left goes on together.
         val ready = group.firstOrNull { it in game.pieces && it.idle }
         if (ready == null) return selectIdle()
@@ -623,8 +643,18 @@ class MainView(context: Context) : View(context) {
         if (game.isLost) return context.getString(R.string.lost)
         selected?.takeIf { it.cell == cursor }?.let {
             val all = game.mates(it).size
-            if (group.size > 1) return context.getString(R.string.group, group.size, resources.getStringArray(R.array.units_many)[it.kind.ordinal])
-            if (all > 1) return context.getString(R.string.one_of, all)
+            val everyone = game.company(it).size
+            val many = resources.getStringArray(R.array.units_many)[it.kind.ordinal]
+            if (woken.isNotEmpty() && nextGuards().isNotEmpty()) {
+                return context.getString(R.string.next_guard, if (group.size > 1) "${group.size} $many" else unitName(it.kind))
+            }
+            if (group.size > all) return context.getString(R.string.everyone, group.size, if (all > 1) many else unitName(it.kind))
+            val resting = if (it.kind.fights) game.resting(it) else 0
+            if (resting > 0 && group.size == all) return context.getString(R.string.some_rest, all, all + resting, resting)
+            if (group.size > 1) return context.getString(R.string.group, group.size, many)
+            if (all > 1) return if (everyone > all) context.getString(R.string.one_of_mixed, all, everyone) else context.getString(R.string.one_of, all)
+            // A settler has something more important to say.
+            if (everyone > 1 && it.kind != Kind.SETTLER) return context.getString(R.string.one_mixed, unitName(it.kind), everyone)
         }
         if (selected != null && action() == Action.CITY) return context.getString(R.string.aim_unit)
         game.tribeAt(cursor)?.let {
