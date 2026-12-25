@@ -65,7 +65,7 @@ private val NOTHING = Column(0, PIT)
  * [plan] has a letter per beat, see [SHAPES]; spaces are ignored. Between [ and ] the ground is made of
  * floating platforms over a floor of spikes. While gravity is flipped, the letters describe the ceiling.
  */
-class Level(val name: String, val bpm: Int, val root: Int, plan: String) {
+class Level(val name: String, val bpm: Int, val root: Int, plan: String, val groove: Groove = Groove.DISCO) {
     val beats = plan.filter { it !in " []" }
     private val columns = ArrayList<Column>()
     private val heights = IntArray(beats.length)
@@ -170,24 +170,28 @@ val LEVELS = listOf(
         "....s...s...s... ..u...u.s...v.v. ..[f.f.f.f.]..s... ..u.u.[f.n.]s.v..." +
             "..po...P..D..s.. ..W...m...m...E. ..s...u.[f.f.n.].. ..v.s.v.s.v.s.v." +
             "..F...s...s...F. ..s.s.u.[f.f.]v...",
+        Groove.DISCO,
     ),
     Level(
         "Stepping Up", 147, 55,
         "..s.d...s.d.u.u. ..[n.n.f.n.]s.d... ..D..s..P..s..D. ..uu.uu.[f.f.]s..." +
             "..W..l..m..t..E. ..[ffff]..vv.s.... ..F..s..s.d...F. ..po.po.s.P..D.." +
             "..[nnn.f.vv.]s.... ..D..d..s.d..v.. ..u.u.[ff.ff.]s...",
+        Groove.STRUT,
     ),
     Level(
         "Updraft", 150, 53,
         "..s...d...po.... ..P..D..P..s.D.. ..F..s..d..F.... ..ro...ro...s..." +
             "..[n.f.n.f.]R..... ..W..m..l..t..E. ..[f.ro.f.po.]s... ..F.s.u.v.d.F..." +
             "..D..s.P..D..d.. ..W.l.m.t.m.l.E. ..[nn.ro.nn.]d.... ..D..po.s.D..d..",
+        Groove.TIGHT,
     ),
     Level(
         "Offbeat", 150, 52,
         "..s.xy..d.xy.... ..u.xy.u.xy.[f.f.] ..ro.xy.ro.xy... ..[ff.nn.ff.]s.s.." +
             "..F.xy.d.xy.F... ..W..m.t..m.l.E. ..P..xy.D..dd... ..[ro.ro.nn.]xy..." +
             "..D..dd.xy.po.s. ..F.d.po.xy.s.F. ..W.l.t.l.t.m.E. ..[fnfn.ff.]xy.d..",
+        Groove.DISCO,
     ),
     Level(
         "Night Shift", 153, 50,
@@ -195,6 +199,7 @@ val LEVELS = listOf(
             "..F.dd.xy.ud.F.. ..W.m.l.m.t.m.E. ..D..gdg.P..xy.. ..[po.ro.nvnv.]..." +
             "..D..F.po.d.s.F. ..dd.ro.dd.po... ..W.lmt.m.tml.E. ..[ffnn.R.ff.]s..." +
             "..D..D..gg.xy.d.",
+        Groove.STRUT,
     ),
     Level(
         "Overdrive", 156, 48,
@@ -202,5 +207,6 @@ val LEVELS = listOf(
             "..W.lmt.tml.mm.E ..[ro.ro.po.ff.].. ..R..D..ro.xy.d. ..[fnfnfn.vvv.]..." +
             "..F.d.F.d.F.d.F. ..D..dxyd.gg.po. ..WLLmTTmLLmTT.E ..[R.ff.nn.ro.f].." +
             "..D..dd.xy.D..s. ..P..[ff]ro.dd....",
+        Groove.TIGHT,
     ),
 )

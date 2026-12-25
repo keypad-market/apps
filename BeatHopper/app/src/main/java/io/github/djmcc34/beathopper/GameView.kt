@@ -3,7 +3,6 @@ package io.github.djmcc34.beathopper
 import android.app.AlertDialog
 import android.content.Context
 import android.graphics.Canvas
-import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.Typeface
@@ -17,10 +16,8 @@ import kotlin.math.exp
 import kotlin.math.floor
 import kotlin.math.sin
 
-private val INK = Color.parseColor("#0E0B1A")
-private val GOLD = Color.parseColor("#FFC72C")
-private val LEAF = 0xFF8CC63F.toInt()
-private val SKIES = intArrayOf(0xFF1E3A6E.toInt(), 0xFF2B5B45.toInt(), 0xFF5A2A66.toInt(), 0xFF1C2140.toInt(), 0xFF6B1F2A.toInt(), 0xFF14505C.toInt())
+// === SECTION: Setup ===
+
 private val OFFSETS = List(11) { (it - 5) * 20 }
 
 /** Seconds the burst shows before the next try starts by itself. */
@@ -28,6 +25,18 @@ private const val BURST = 0.45f
 
 /** Units across the shorter side of the screen; the art is sized in these. */
 private const val UNITS = 240f
+
+/** How far the ground's shadow reaches, and how thick its light edge is. */
+private const val SHADOW = 4f
+private const val EDGE = 3f
+
+private const val INK = 0xFF2A1830.toInt()
+
+/** Darker versions for light paper. */
+private const val DEEP_GOLD = 0xFFEE9A00.toInt()
+private const val DEEP_LEAF = 0xFF4E8F2B.toInt()
+private const val DEEP_RED = 0xFFC2332F.toInt()
+private const val BEAM = 0xB0FFF6E4.toInt()
 
 class GameView(context: Context) : View(context), Choreographer.FrameCallback {
     private val prefs = context.getSharedPreferences("beathopper", Context.MODE_PRIVATE)
@@ -54,9 +63,21 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
     private var tall = 320f
     private var block = 18f
 
+    /** Where the cube runs, from the top of the screen. */
+    private var ground = 211f
+    private var backdrop: Backdrop? = null
+    private var paper = PAPERS[0]
+
+    /** Which way shadows fall: -1 while drawing upside down. */
+    private var down = 1f
+
     private val fill = Paint(Paint.ANTI_ALIAS_FLAG)
+    /** For the ground: with soft edges, thin lines would show between the columns. */
+    private val flat = Paint()
+    private val stroke = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE }
     private val text = Paint(Paint.ANTI_ALIAS_FLAG).apply { typeface = Typeface.DEFAULT_BOLD }
     private val spike = Path()
+    private val spikeLight = Path()
     private val percentTexts = Array(101) { "$it%" }
     private var triesText = ""
     private var bestText = ""
@@ -69,9 +90,15 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
         spike.lineTo(0f, -0.85f)
         spike.lineTo(0.42f, 0f)
         spike.close()
+        spikeLight.moveTo(-0.42f, 0f)
+        spikeLight.lineTo(0f, -0.85f)
+        spikeLight.lineTo(0f, 0f)
+        spikeLight.close()
         loadSong()
         updateTexts()
     }
+
+    // === SECTION: Playing ===
 
     private val bestKey get() = bestKey(practice, index)
     private val best get() = prefs.getInt(bestKey, 0)
@@ -202,6 +229,8 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
         if (!hasFocus) pause()
     }
 
+    // === SECTION: Keys ===
+
     override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {
         val first = event.repeatCount == 0
         when (keyCode) {
@@ -243,6 +272,8 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
         toStart()
         invalidate()
     }
+
+    // === SECTION: Menu ===
 
     private fun showMenu() {
         val items = arrayOf(
@@ -299,6 +330,8 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
             }.show()
     }
 
+    // === SECTION: Screen ===
+
     override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) = measure()
 
     private fun measure() {
@@ -307,6 +340,8 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
         wide = if (sideways) long else UNITS
         tall = if (sideways) UNITS else long
         block = if (sideways) 20f else 18f
+        ground = if (sideways) tall * 0.74f else tall * 0.66f
+        backdrop = Backdrop(wide, tall, ground, width / UNITS)
     }
 
     override fun onDraw(canvas: Canvas) {
@@ -317,20 +352,14 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
             canvas.translate(UNITS, 0f)
             canvas.rotate(90f)
         }
-        val ground = if (sideways) tall * 0.74f else tall * 0.66f
         val x = hopper.x
         val beat = hopper.beat
         val pulse = 1f - (beat - floor(beat))
 
-        // A new color each section.
-        canvas.drawColor(SKIES[(index + beat.toInt() / SECTION) % SKIES.size])
-        fill.color = 0x22FFFFFF
-        for (i in 0..6) {
-            // Bars in the distance move slowly and bounce on the beat.
-            val left = (i * 60f - x * 5).mod(420f) - 60
-            val height = 40 + i * 37 % 60 + pulse * 14
-            canvas.drawRect(left, ground - height, left + 40, ground, fill)
-        }
+        // New papers each section.
+        val section = (index + beat.toInt() / SECTION) % PAPERS.size
+        paper = PAPERS[section]
+        backdrop?.draw(canvas, section, x, pulse)
 
         val cubeAt = wide * 0.18f
         val first = floor(x - cubeAt / block).toInt()
@@ -345,8 +374,8 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
             if (i in 0 until hopper.level.length && i % BLOCKS_PER_BEAT == 0) {
                 when (hopper.level.beats[i / BLOCKS_PER_BEAT]) {
                     'F' -> drawGate(canvas, left, line, i)
-                    'W' -> drawWingGate(canvas, left, line, column.base, GOLD)
-                    'E' -> drawWingGate(canvas, left, line, column.base, LEAF)
+                    'W' -> drawWingGate(canvas, left, line, column.base, DEEP_GOLD)
+                    'E' -> drawWingGate(canvas, left, line, column.base, DEEP_LEAF)
                 }
             }
         }
@@ -378,9 +407,13 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
     private inline fun mirrored(canvas: Canvas, line: Float, ceiling: Int, draw: () -> Unit) {
         canvas.save()
         canvas.scale(1f, -1f, 0f, line - ceiling * block / 2)
+        down = -1f
         draw()
+        down = 1f
         canvas.restore()
     }
+
+    // === SECTION: Level ===
 
     private fun drawColumn(canvas: Canvas, i: Int, left: Float, line: Float, up: Boolean) {
         val column = hopper.level.column(i, up)
@@ -389,45 +422,57 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
             val top = line - column.ground * block
             // Far enough down to fill the screen from any height, also upside down.
             val bottom = top + 2 * tall
-            fill.color = INK
-            canvas.drawRect(left, top, right + 0.5f, bottom, fill)
-            fill.color = Color.WHITE
-            canvas.drawRect(left, top, right + 0.5f, top + 2, fill)
-            // White edges wherever the ground steps, so walls and pits stand out.
-            val before = hopper.level.column(i - 1, up).ground
+            flat.color = SHADE
+            if (up) canvas.drawRect(left, top - SHADOW, right, top, flat)
             val after = hopper.level.column(i + 1, up).ground
-            if (before < column.ground) canvas.drawRect(left, top, left + 2, minOf(bottom, line - before * block), fill)
-            if (after < column.ground) canvas.drawRect(right - 2, top, right, minOf(bottom, line - after * block), fill)
+            if (after < column.ground) {
+                canvas.drawRect(right, top + SHADOW * down, right + SHADOW, minOf(bottom, line - after * block) + minOf(0f, SHADOW * down), flat)
+            }
+            flat.color = paper.ground
+            canvas.drawRect(left, top, right, bottom, flat)
+            // Specks in the paper, different in each column but always the same.
+            fill.color = 0x14FFFFFF
+            val speck = i * 37 % 11
+            if (speck > 4) canvas.drawCircle(left + block / 2, top + 16 + i * 53 % 47, speck * 0.7f, fill)
+            flat.color = CREAM
+            canvas.drawRect(left, top, right, top + EDGE, flat)
             if (column.spike) drawSpike(canvas, left, top)
         }
         if (column.floats) {
             val top = line - column.slab * block
             val bottom = top + SLAB * block
-            fill.color = Color.WHITE
-            canvas.drawRect(left, top, right + 0.5f, bottom, fill)
-            fill.color = LEAF
-            val from = if (hopper.level.column(i - 1, up).slab == column.slab) left else left + 1.5f
-            val to = if (hopper.level.column(i + 1, up).slab == column.slab) right + 0.5f else right - 1.5f
-            canvas.drawRect(from, top + 2, to, bottom - 1.5f, fill)
+            val from = if (hopper.level.column(i - 1, up).slab == column.slab) left else left + 1
+            val to = if (hopper.level.column(i + 1, up).slab == column.slab) right else right - 1
+            flat.color = SHADE
+            canvas.drawRect(from + 3, top + 3 * down, to + 3, bottom + 3 * down, flat)
+            flat.color = paper.ground
+            canvas.drawRect(from, top, to, bottom, flat)
+            flat.color = CREAM
+            canvas.drawRect(from, top, to, top + EDGE, flat)
             if (column.slabSpike) drawSpike(canvas, left, top)
         }
         if (column.pad) {
             val top = line - column.top * block
+            fill.color = SHADE
+            canvas.drawArc(left + 3, top - 8 + 2 * down, right + 1, top + 8 + 2 * down, 180f, 180f, true, fill)
             fill.color = GOLD
-            canvas.drawArc(left + 1, top - 7, right - 1, top + 7, 180f, 180f, true, fill)
+            canvas.drawArc(left + 1, top - 8, right - 1, top + 8, 180f, 180f, true, fill)
         }
     }
 
+    /** Folded paper: the light side is cream, so that spikes stand out from every hill. */
     private fun drawSpike(canvas: Canvas, left: Float, top: Float) {
         canvas.save()
         canvas.translate(left + block / 2, top)
         canvas.scale(block, block)
-        fill.color = Color.WHITE
+        canvas.translate(0.11f, 0.11f * down)
+        fill.color = SHADE
         canvas.drawPath(spike, fill)
-        canvas.scale(0.55f, 0.55f)
-        canvas.translate(0f, -0.2f)
-        fill.color = INK
+        canvas.translate(-0.11f, -0.11f * down)
+        fill.color = RED
         canvas.drawPath(spike, fill)
+        fill.color = CREAM
+        canvas.drawPath(spikeLight, fill)
         canvas.restore()
     }
 
@@ -435,23 +480,23 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
     private fun drawCover(canvas: Canvas, i: Int, left: Float, line: Float) {
         val bottom = line - hopper.level.column(i).cap * block
         val right = left + block
-        fill.color = INK
-        canvas.drawRect(left, -tall, right + 0.5f, bottom, fill)
-        fill.color = Color.WHITE
-        canvas.drawRect(left, bottom - 2, right + 0.5f, bottom, fill)
-        val before = line - hopper.level.column(i - 1).cap * block
         val after = line - hopper.level.column(i + 1).cap * block
-        if (before < bottom) canvas.drawRect(left, maxOf(before, -tall), left + 2, bottom, fill)
-        if (after < bottom) canvas.drawRect(right - 2, maxOf(after, -tall), right, bottom, fill)
+        flat.color = SHADE
+        canvas.drawRect(left, bottom, right, bottom + SHADOW, flat)
+        if (after < bottom) canvas.drawRect(right, maxOf(after, -tall) + SHADOW, right + SHADOW, bottom + SHADOW, flat)
+        flat.color = paper.ground
+        canvas.drawRect(left, -tall, right, bottom, flat)
+        flat.color = CREAM
+        canvas.drawRect(left, bottom - EDGE, right, bottom, flat)
     }
 
     /** A beam across the corridor with arrows pointing the way the cube will fall. */
     private fun drawGate(canvas: Canvas, left: Float, line: Float, i: Int) {
         val up = hopper.level.column(i).flipped
         val floor = line - hopper.level.column(i).base * block
-        fill.color = 0x44FFFFFF
+        fill.color = BEAM
         canvas.drawRect(left, floor - ROOF * block, left + block, floor, fill)
-        fill.color = if (up) GOLD else LEAF
+        fill.color = if (up) DEEP_GOLD else DEEP_LEAF
         for (k in 0 until ROOF step 2) {
             canvas.save()
             canvas.translate(left + block / 2, floor - (k + 1) * block)
@@ -465,7 +510,7 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
     /** Where flying starts (gold) or ends (green). */
     private fun drawWingGate(canvas: Canvas, left: Float, line: Float, base: Int, color: Int) {
         val floor = line - base * block
-        fill.color = 0x44FFFFFF
+        fill.color = BEAM
         canvas.drawRect(left, floor - SKY * block, left + block, floor, fill)
         fill.color = color
         for (k in 0 until SKY step 2) {
@@ -476,35 +521,51 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
     }
 
     private fun drawRing(canvas: Canvas, x: Float, y: Float, pulse: Float) {
-        fill.color = Color.WHITE
-        canvas.drawCircle(x, y, block * (0.42f + pulse * 0.14f), fill)
-        fill.color = GOLD
-        canvas.drawCircle(x, y, block * 0.36f, fill)
-        fill.color = INK
-        canvas.drawCircle(x, y, block * 0.17f, fill)
+        val size = block * (0.4f + pulse * 0.1f)
+        stroke.strokeWidth = 7f
+        stroke.color = SHADE
+        canvas.drawCircle(x + 2, y + 2 * down, size, stroke)
+        stroke.color = CREAM
+        canvas.drawCircle(x, y, size, stroke)
+        stroke.strokeWidth = 4f
+        stroke.color = DEEP_GOLD
+        canvas.drawCircle(x, y, size, stroke)
     }
 
     private fun drawFlag(canvas: Canvas, x: Float, ground: Float) {
-        fill.color = Color.WHITE
+        fill.color = paper.ground
         canvas.drawRect(x - 1, ground - 40, x + 1, ground, fill)
-        fill.color = GOLD
+        fill.color = SHADE
+        canvas.drawRect(x + 3, ground - 38, x + 19, ground - 26, fill)
+        fill.color = LEAF
         canvas.drawRect(x + 1, ground - 40, x + 17, ground - 28, fill)
     }
+
+    // === SECTION: Cube ===
 
     private fun drawCube(canvas: Canvas, x: Float, y: Float) {
         val half = block * 0.45f
         if (burst >= 0f) {
-            for (i in 0 until 8) {
-                val angle = i * 0.785f
+            // Torn to scraps.
+            for (i in 0 until 9) {
+                val angle = i * 0.698f
                 val far = burst / BURST * block * 2.4f
-                val size = half * 0.5f * (1 - burst / BURST) + 1
-                val px = x + cos(angle) * far
-                val py = y - half + sin(angle) * far
-                fill.color = if (i % 2 == 0) GOLD else Color.WHITE
-                canvas.drawRect(px - size, py - size, px + size, py + size, fill)
+                val size = half * 0.6f * (1 - burst / BURST) + 1
+                canvas.save()
+                canvas.translate(x + cos(angle) * far, y - half + sin(angle) * far)
+                canvas.rotate(i * 40 + burst * 700)
+                fill.color = if (i % 3 == 0) GOLD else if (i % 3 == 1) CREAM else LEAF
+                canvas.drawRect(-size, -size, size, size, fill)
+                canvas.restore()
             }
             return
         }
+        canvas.save()
+        canvas.translate(x + 3, y - half + 3 * down)
+        canvas.rotate(hopper.turn)
+        fill.color = SHADE
+        canvas.drawRoundRect(-half, -half, half, half, 4f, 4f, fill)
+        canvas.restore()
         canvas.save()
         canvas.translate(x, y - half)
         canvas.rotate(hopper.turn)
@@ -512,58 +573,62 @@ class GameView(context: Context) : View(context), Choreographer.FrameCallback {
             // Leaf wings, raised while rising.
             fill.color = LEAF
             val lift = if (hopper.held) half * 0.7f else -half * 0.2f
-            canvas.drawOval(-half * 2.2f, -half * 0.3f - lift, -half * 0.7f, half * 0.4f - lift, fill)
-            canvas.drawOval(half * 0.7f, -half * 0.3f - lift, half * 2.2f, half * 0.4f - lift, fill)
+            canvas.drawOval(-half * 2.4f, -half * 0.4f - lift, -half * 0.7f, half * 0.5f - lift, fill)
+            canvas.drawOval(half * 0.7f, -half * 0.4f - lift, half * 2.4f, half * 0.5f - lift, fill)
         }
-        fill.color = Color.WHITE
-        canvas.drawRect(-half, -half, half, half, fill)
-        fill.color = GOLD
-        canvas.drawRect(-half + 1.5f, -half + 1.5f, half - 1.5f, half - 1.5f, fill)
+        fill.color = CREAM
+        canvas.drawRoundRect(-half, -half, half, half, 4f, 4f, fill)
         // Leaves along the top show which way up the cube is.
+        val inner = half - 1.5f
         fill.color = LEAF
-        canvas.drawRect(-half + 1.5f, -half + 1.5f, half - 1.5f, -half * 0.45f, fill)
-        fill.color = Color.WHITE
-        canvas.drawCircle(-half * 0.2f, half * 0.1f, half * 0.27f, fill)
-        canvas.drawCircle(half * 0.45f, half * 0.1f, half * 0.27f, fill)
+        canvas.drawRoundRect(-inner, -inner, inner, inner, 3f, 3f, fill)
+        fill.color = GOLD
+        canvas.drawRect(-inner, -half * 0.4f, inner, inner - 3, fill)
+        canvas.drawRoundRect(-inner, 0f, inner, inner, 3f, 3f, fill)
+        fill.color = 0xFFFFFFFF.toInt()
+        canvas.drawCircle(-half * 0.2f, half * 0.15f, half * 0.31f, fill)
+        canvas.drawCircle(half * 0.5f, half * 0.15f, half * 0.31f, fill)
         fill.color = INK
-        canvas.drawCircle(-half * 0.1f, half * 0.1f, half * 0.14f, fill)
-        canvas.drawCircle(half * 0.55f, half * 0.1f, half * 0.14f, fill)
+        canvas.drawCircle(-half * 0.1f, half * 0.15f, half * 0.18f, fill)
+        canvas.drawCircle(half * 0.6f, half * 0.15f, half * 0.18f, fill)
         canvas.restore()
     }
 
+    // === SECTION: Bar and panel ===
+
     private fun drawHud(canvas: Canvas) {
-        fill.color = INK
-        canvas.drawRect(0f, 0f, wide, 24f, fill)
-        write(canvas, triesText, 6f, 12f, 15f, Color.WHITE, Paint.Align.LEFT)
+        fill.color = SHADE
+        canvas.drawRect(0f, HEADER, wide, HEADER + 3, fill)
+        fill.color = paper.ground
+        canvas.drawRect(0f, 0f, wide, HEADER, fill)
+        write(canvas, triesText, 6f, 12f, 15f, CREAM, Paint.Align.LEFT)
         write(canvas, percentTexts[hopper.percent], wide - 6, 12f, 17f, GOLD, Paint.Align.RIGHT)
         val left = wide * 0.38f
         val length = wide * 0.38f
-        fill.color = Color.WHITE
-        canvas.drawRect(left, 8f, left + length, 16f, fill)
-        fill.color = INK
-        canvas.drawRect(left + 1, 9f, left + length - 1, 15f, fill)
+        fill.color = 0x44FFFFFF
+        canvas.drawRoundRect(left, 8f, left + length, 16f, 4f, 4f, fill)
         fill.color = GOLD
-        canvas.drawRect(left + 1, 9f, left + 1 + (length - 2) * hopper.x / hopper.level.length, 15f, fill)
+        canvas.drawRoundRect(left, 8f, left + maxOf(8f, length * hopper.x / hopper.level.length), 16f, 4f, 4f, fill)
     }
 
     private fun drawPanel(canvas: Canvas) {
         val top = 30f
         val middle = wide / 2
-        fill.color = Color.WHITE
-        canvas.drawRect(middle - 114, top, middle + 114, top + 100, fill)
-        fill.color = INK
-        canvas.drawRect(middle - 111, top + 3, middle + 111, top + 97, fill)
+        fill.color = SHADE
+        canvas.drawRoundRect(middle - 110, top + 4, middle + 118, top + 104, 8f, 8f, fill)
+        fill.color = CREAM
+        canvas.drawRoundRect(middle - 114, top, middle + 114, top + 100, 8f, 8f, fill)
         val title = when {
             hopper.done -> context.getString(R.string.finished)
             else -> hopper.level.name
         }
-        write(canvas, "◀", middle - 98, top + 20, 18f, Color.WHITE, Paint.Align.CENTER)
-        write(canvas, "▶", middle + 98, top + 20, 18f, Color.WHITE, Paint.Align.CENTER)
-        write(canvas, title, middle, top + 20, 21f, Color.WHITE, Paint.Align.CENTER)
-        write(canvas, bestText, middle, top + 43, 16f, Color.WHITE, Paint.Align.CENTER)
-        write(canvas, context.getString(R.string.menu_hint), middle, top + 62, 16f, Color.WHITE, Paint.Align.CENTER)
+        write(canvas, "◀", middle - 98, top + 20, 18f, INK, Paint.Align.CENTER)
+        write(canvas, "▶", middle + 98, top + 20, 18f, INK, Paint.Align.CENTER)
+        write(canvas, title, middle, top + 20, 21f, INK, Paint.Align.CENTER)
+        write(canvas, bestText, middle, top + 43, 16f, INK, Paint.Align.CENTER)
+        write(canvas, context.getString(R.string.menu_hint), middle, top + 62, 16f, INK, Paint.Align.CENTER)
         val hint = if (loading) R.string.loading else R.string.play_hint
-        write(canvas, context.getString(hint), middle, top + 83, 16f, GOLD, Paint.Align.CENTER)
+        write(canvas, context.getString(hint), middle, top + 83, 16f, DEEP_RED, Paint.Align.CENTER)
     }
 
     private fun write(canvas: Canvas, s: String, x: Float, centerY: Float, size: Float, color: Int, align: Paint.Align) {

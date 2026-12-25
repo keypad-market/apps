@@ -219,5 +219,6 @@ class HopperTest {
             assertTrue(song.any { abs(it.toInt()) > 8000 })
         }
         assertNotEquals(compose(LEVELS[0]).size, compose(LEVELS[1]).size)
+        assertEquals("every style is used", Groove.entries.toSet(), LEVELS.map { it.groove }.toSet())
     }
 }

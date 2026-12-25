@@ -1,4 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shape xmlns:android="http://schemas.android.com/apk/res/android">
-    <solid android:color="#5A2A66" />
-</shape>
+<!-- Paper hills, in the colors of the lagoon in Paper.kt. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#7CC2BC"
+        android:pathData="M0,0H108V108H0Z" />
+    <path
+        android:fillColor="#381A0A20"
+        android:pathData="M0,50C18,34 34,40 50,50S84,58 108,42V108H0Z" />
+    <path
+        android:fillColor="#4FA3A5"
+        android:pathData="M0,53C18,37 34,43 50,53S84,61 108,45V108H0Z" />
+    <path
+        android:fillColor="#381A0A20"
+        android:pathData="M0,66C16,72 30,64 46,60S84,54 108,70V108H0Z" />
+    <path
+        android:fillColor="#2F7C88"
+        android:pathData="M0,69C16,75 30,67 46,63S84,57 108,73V108H0Z" />
+</vector>

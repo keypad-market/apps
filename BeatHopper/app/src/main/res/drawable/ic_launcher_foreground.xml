@@ -1,25 +1,59 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The cube spinning over a spike: launchers on this phone draw icons at about 29px. -->
+<!-- The cube jumping over a spike, cut from paper: launchers on this phone draw icons at about 29px. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <path
+        android:fillColor="#1F3F56"
+        android:pathData="M0,78H108V108H0Z" />
+    <path
+        android:fillColor="#FFF6E4"
+        android:pathData="M0,76H108V80H0Z" />
+    <path
+        android:fillColor="#381A0A20"
+        android:pathData="M75,53L88,78H64Z" />
+    <path
+        android:fillColor="#E8433F"
+        android:pathData="M72,48L86,76H58Z" />
+    <path
+        android:fillColor="#FFF6E4"
+        android:pathData="M72,48V76H58Z" />
     <group
-        android:pivotX="45"
-        android:pivotY="42"
-        android:rotation="-15">
+        android:pivotX="44"
+        android:pivotY="46"
+        android:rotation="-14"
+        android:scaleX="0.94"
+        android:scaleY="0.94"
+        android:translateX="5"
+        android:translateY="5">
+        <path
+            android:fillColor="#381A0A20"
+            android:pathData="M31,28H57A5,5 0,0 1,62 33V59A5,5 0,0 1,57 64H31A5,5 0,0 1,26 59V33A5,5 0,0 1,31 28Z" />
+    </group>
+    <group
+        android:pivotX="44"
+        android:pivotY="46"
+        android:rotation="-14"
+        android:scaleX="0.94"
+        android:scaleY="0.94"
+        android:translateX="2"
+        android:translateY="1">
+        <path
+            android:fillColor="#FFF6E4"
+            android:pathData="M31,28H57A5,5 0,0 1,62 33V59A5,5 0,0 1,57 64H31A5,5 0,0 1,26 59V33A5,5 0,0 1,31 28Z" />
         <path
             android:fillColor="#FFC72C"
-            android:pathData="M29,35H61V58H29Z" />
+            android:pathData="M29,39H59V58A3,3 0,0 1,56 61H32A3,3 0,0 1,29 58Z" />
         <path
-            android:fillColor="#8CC63F"
-            android:pathData="M29,26H61V35H29Z" />
+            android:fillColor="#6FB83A"
+            android:pathData="M32,31H56A3,3 0,0 1,59 34V41H29V34A3,3 0,0 1,32 31Z" />
         <path
-            android:fillColor="#101820"
-            android:pathData="M39,46a3,4 0,1 0,6 0a3,4 0,1 0,-6 0ZM50,46a3,4 0,1 0,6 0a3,4 0,1 0,-6 0Z" />
+            android:fillColor="#FFFFFF"
+            android:pathData="M34,50a5.5,5.5 0,1 0,11 0a5.5,5.5 0,1 0,-11 0ZM47,50a5.5,5.5 0,1 0,11 0a5.5,5.5 0,1 0,-11 0Z" />
+        <path
+            android:fillColor="#2A1830"
+            android:pathData="M38,50a3.2,3.2 0,1 0,6.4 0a3.2,3.2 0,1 0,-6.4 0ZM51,50a3.2,3.2 0,1 0,6.4 0a3.2,3.2 0,1 0,-6.4 0Z" />
     </group>
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M66,52L82,80H50ZM26,80H82V85H26Z" />
 </vector>
