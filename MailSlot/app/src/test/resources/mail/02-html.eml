@@ -1,0 +1,23 @@
+Date: Fri, 25 Dec 2026 08:15:00 -0500
+MIME-Version: 1.0
+To: me@localhost
+From: City Library <news@citylibrary.example>
+Subject: Your book is due on Tuesday
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html><head><title>Not shown</title><style>p{color:red}</sty=
+le></head><body>
+<div style=3D"display: none">Preheader that nobody should see &zwnj;&nbsp;&=
+zwnj;&nbsp;</div>
+<script>alert("no")</script><!--[if mso]><p>Outlook only</p><![endif]-->
+<img src=3D"https://tracker.example/open.gif" width=3D"1" height=3D"1">
+<table><tr><td><h1>Hello&nbsp;reader,</h1></td></tr><tr><td><p>=E2=80=9CThe=
+ Long Winter=E2=80=9D is due back on <b>Tuesday</b>, December&nbsp;29. You =
+can keep it two more weeks:</p>
+<a href=3D"https://citylibrary.example/renew?id=3D1&amp;b=3D2"><span>Renew =
+my book</span></a></td></tr></table>
+<ul><li>Caf&eacute; open till 5</li><li>1 &lt; 2 &#8212; &#x1F4DA;</li></ul>
+<a href=3D"javascript:alert(1)">Bad link</a> <a href=3D"https://www.mybank.=
+example@evil.example/login">https://www.mybank.example</a>
+</body></html>

@@ -1,0 +1,188 @@
+<resources>
+    <string name="app_name">Mail Slot</string>
+    <string name="menu">Menu</string>
+    <string name="help">Help</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Lists -->
+    <string name="inbox">Inbox</string>
+    <string name="drafts">Drafts</string>
+    <string name="sent">Sent</string>
+    <string name="trash">Trash</string>
+    <string name="unread">%1$s · %2$d new</string>
+    <string name="load_older">Load older…</string>
+    <string name="unknown_sender">(unknown sender)</string>
+    <string name="no_subject">(no subject)</string>
+    <string name="to">To: %s</string>
+    <string name="welcome">Read your Gmail and Yahoo mail here.\n\nYou need an app password for it, made on a computer. Help, under Menu, says how.\n\nPress OK to add an account.</string>
+    <string name="not_loaded">No mail on the phone yet.\n\nPress OK or # to get it.</string>
+    <string name="empty">Nothing in here.\n\nPress OK or # to look again.</string>
+    <string name="ok_open">OK: open</string>
+    <string name="ok_older">OK: load older</string>
+    <string name="ok_get">OK: get mail</string>
+    <string name="ok_add">OK: add account</string>
+
+    <!-- What is happening -->
+    <string name="getting_mail">Getting mail… Back stops it.</string>
+    <string name="getting_older">Getting older mail… Back stops it.</string>
+    <string name="getting_message">Getting the message…</string>
+    <string name="signing_in">Signing in…</string>
+    <string name="problem_sign_in">The password was refused. Menu, Accounts, Change password shows what to do.</string>
+    <string name="problem_no_internet">Can\'t reach the mail server. Is the phone online?</string>
+    <string name="problem_slow">The mail server didn\'t answer in time.</string>
+    <string name="problem_unsafe">Stopped: the connection isn\'t safe. A wrong date on the phone or a Wi-Fi sign-in page can cause this.</string>
+    <string name="problem_gone">This is no longer on the server. # in the list looks again.</string>
+    <string name="problem_lost">The connection was lost.</string>
+    <string name="problem_not_saved">The phone couldn\'t save the file. Is it full?</string>
+    <string name="problem_other">The mail server gave an unexpected answer.</string>
+    <string name="tries_again"># tries again.</string>
+
+    <!-- Message -->
+    <string name="message">Message</string>
+    <string name="position">%1$d of %2$d</string>
+    <string name="link">Link</string>
+    <string name="goes_to">goes to: %s</string>
+    <string name="file">File: %s</string>
+    <string name="about">about %s</string>
+    <string name="confirm_download">%1$s\n\nAbout %2$s. It goes to Downloads on this phone.</string>
+    <string name="download">Download</string>
+    <string name="downloading">Downloading… Back stops it.</string>
+    <string name="downloaded_part">Downloading, %1$s of about %2$s. Back stops it.</string>
+    <string name="downloaded">%s is in Downloads now.</string>
+    <string name="open">Open</string>
+    <string name="no_app">Nothing on this phone can open this kind of file.</string>
+    <string name="cut">The rest is too long to show.</string>
+    <string name="no_text">(This message has no text.)</string>
+    <string name="ok_down">OK: page down</string>
+    <string name="ok_link">OK: open link</string>
+    <string name="ok_file">OK: open</string>
+    <string name="opening">Opening…</string>
+    <string name="pdf_password">This PDF has a password of its own. It can\'t be shown here, but it is in Downloads.</string>
+    <string name="pdf_broken">This PDF can\'t be shown. It may be damaged. It is in Downloads.</string>
+    <string name="ok_zoom">OK: zoom</string>
+    <string name="next_page">Next page</string>
+    <string name="page_before">Page before</string>
+    <string name="close">Close</string>
+    <string name="pdf_help">OK: larger, larger still, whole page\nArrows: move. Down at the end goes to the next page.\n#: next page\n*: page before\nBack: return to the message</string>
+    <string name="open_browser">Open in browser</string>
+    <string name="no_browser">There is no browser on this phone.</string>
+
+    <!-- Writing -->
+    <string name="write">Write</string>
+    <string name="reply">Reply</string>
+    <string name="to_label">To</string>
+    <string name="subject_label">Subject</string>
+    <string name="saved">Saved %s</string>
+    <string name="menu_send">Menu &gt; Send</string>
+    <string name="send">Send</string>
+    <string name="not_yet">Not yet</string>
+    <string name="attach">Attach a file</string>
+    <string name="ok_take_out">OK: take out</string>
+    <string name="confirm_take_out">Take %s out of this message?</string>
+    <string name="adding">Adding the file…</string>
+    <string name="too_big">Too big. All files in a message can be 17 MB together.</string>
+    <string name="keeps_place">Careful: this file tells where it was made, and the app can\'t take that out.</string>
+    <string name="not_added">The file couldn\'t be added.</string>
+    <string name="save_close">Save and close</string>
+    <string name="drop_quote">Leave out the original</string>
+    <string name="delete_draft">Delete draft</string>
+    <string name="nobody_yet">(no address yet)</string>
+    <string name="unsent_mark">"NOT SENT? "</string>
+    <string name="check_address">One of the addresses can\'t be right.</string>
+    <string name="empty_message">The message is still empty.</string>
+    <string name="confirm_send">Send to:\n%1$s\n\nSubject: %2$s\n\nFrom: %3$s</string>
+    <string name="may_be_double">This may have gone out already. Sending it again may deliver it twice.</string>
+    <string name="sending">Sending… You can go on.</string>
+    <string name="sending_files">Sending the files… Keep the phone open.</string>
+    <string name="still_sending">It is still being sent.</string>
+    <string name="was_sent_short">Sent.</string>
+    <string name="not_sent">\"%1$s\" was NOT sent. It is in Drafts.\n\n%2$s</string>
+    <string name="maybe_sent">\"%1$s\" may have been sent. The connection was lost at the very end, and nobody can tell from here.\n\nIt is in Drafts. Open it there to look in Sent, before you send it again.</string>
+    <string name="maybe_title">May have been sent</string>
+    <string name="look_in_sent">Look in Sent</string>
+    <string name="looking_in_sent">Looking in Sent… Back stops it.</string>
+    <string name="open_again">Open it again</string>
+    <string name="was_sent">It was sent: it is in the Sent folder. The draft is gone now.</string>
+    <string name="not_in_sent">It isn\'t in the Sent folder. That can take a few minutes, so wait a little and look again before you send it again.</string>
+    <plurals name="unsent">
+        <item quantity="one">%d message may not have been sent. See Menu, Folders, Drafts.</item>
+        <item quantity="other">%d messages may not have been sent. See Menu, Folders, Drafts.</item>
+    </plurals>
+    <plurals name="drafts_too">
+        <item quantity="one">%d draft will be deleted too.</item>
+        <item quantity="other">%d drafts will be deleted too.</item>
+    </plurals>
+    <string name="write_help">OK goes to the next field. In the text it makes a new line.\n\nPhotos and other files: Menu, Attach a file. OK on a file takes it out again. The place where a photo was taken is removed from it.\n\nSeveral addresses: put a comma or a space between them.\n\nEverything is saved by itself, in Drafts on this phone. Back erases letters, so leave with Menu, Save and close.\n\nTo send: Menu, Send. It asks first.</string>
+
+    <!-- Deleting -->
+    <string name="delete">Delete</string>
+    <string name="confirm_delete">Delete \"%s\"? It moves to the Trash.</string>
+    <string name="confirm_delete_draft">Delete this draft for good?</string>
+    <string name="deleting">Moving it to the Trash…</string>
+    <string name="moved_to_trash">Moved to the Trash.</string>
+    <string name="in_trash_already">It is in the Trash already. The mail service empties it by itself.</string>
+
+    <!-- Searching -->
+    <string name="search">Search</string>
+    <string name="search_in">Search %s</string>
+    <string name="words">Words</string>
+    <string name="ok_search">OK: search</string>
+    <string name="type_words">Type a word first.</string>
+    <string name="search_hint">Finds messages with all the words in the names or the subject. It looks in this folder, also at mail that isn\'t on the phone. After that, you can search the text too.</string>
+    <string name="search_text">Search the text too</string>
+    <string name="nothing_in_names">Nothing found in the names and subjects.\n\nPress OK to look in the text too.</string>
+    <string name="ok_text">OK: look in the text</string>
+    <string name="searching">Searching… Back stops it.</string>
+    <string name="found">\"%1$s\" in %2$s</string>
+    <string name="nothing_found">Nothing found.\n\nBack returns to the folder.</string>
+    <string name="ok_again">OK: search again</string>
+
+    <!-- Settings and the timed check -->
+    <string name="settings">Settings</string>
+    <string name="space_used">Saved mail: %s of 25 MB</string>
+    <string name="space_both">Mail: %1$s of 25 MB, drafts: %2$s</string>
+    <string name="check_setting">Check for mail: %s</string>
+    <string name="check_title">Check for new mail by itself</string>
+    <string name="check_off">off</string>
+    <string name="check_30">every 30 minutes</string>
+    <string name="check_60">every hour</string>
+    <string name="check_on">The app now looks for new mail by itself, in all accounts, and shows a notice. While the phone rests, Android may wait longer, even a few hours.\n\nWith two accounts, every 30 minutes takes about 1 MB of data a day and, by estimate, 1 to 3 percent of the battery. Every hour takes half of that.</string>
+    <string name="clear_cache">Clear cache</string>
+    <string name="confirm_clear">Remove the saved copies of mail from this phone? Nothing is deleted at Gmail or Yahoo, and your drafts stay.</string>
+    <string name="new_mail">New mail</string>
+    <string name="check_stopped">Mail check stopped</string>
+    <string name="check_refused">%s refused the password several times. Open Mail Slot to change it, then turn the check on again in Settings.</string>
+
+    <!-- Menu -->
+    <string name="refresh">Refresh</string>
+    <string name="folders">Folders</string>
+    <string name="accounts">Accounts</string>
+    <string name="add">Add an account</string>
+    <string name="change_password">Change password</string>
+    <string name="remove">Remove this account</string>
+    <string name="confirm_remove">Remove %s from this phone? Your mail stays on the server.</string>
+    <string name="which_service">Which service?</string>
+    <string name="help_text">Up / Down: move, or scroll\nLeft / Right: a page; in a message, the one before or after\nOK: open\n#: get new mail; in a message, reply\n*: delete. It asks first and moves to the Trash.\nBack: return. While typing, it erases; Menu, Cancel leaves.\n2 4 6 8 and 5 work like the arrows and OK.\n\nA dot means unread, a sheet of paper means files. Opening a message marks it as read on the server too.\n\nDrafts are kept on this phone only. Sent mail is saved by Gmail and Yahoo themselves.\n\nFiles are only downloaded when you ask, to Downloads. OK on a file opens it, if the phone can.\n\nThe app checks for mail by itself only if you turn that on in Settings.\n\nPictures are never loaded. A link shows where it really goes before it opens.\n\nAPP PASSWORDS\nMade on a computer.\nGmail: turn on 2-Step Verification, then go to myaccount.\u200Bgoogle.com/\u200Bapppasswords.\nYahoo: go to login.yahoo.com/\u200Baccount/\u200Bsecurity, then Create app password.\n\nMail Slot uses Eclipse Angus Mail (EPL 2.0): github.com/\u200Beclipse-ee4j/\u200Bangus-mail</string>
+
+    <!-- Adding an account -->
+    <string name="add_account">Add %s account</string>
+    <string name="new_password">%s password</string>
+    <string name="address">Address</string>
+    <string name="app_password">App password (%d of 16 letters)</string>
+    <string name="not_your_password">Not your normal password. Make one on a computer:</string>
+    <string name="password_hint">Spaces don\'t matter. If sign-in fails, what you typed stays here.</string>
+    <string name="sign_in">Sign in</string>
+    <string name="ok_next">OK: next</string>
+    <string name="ok_sign_in">OK: sign in</string>
+    <string name="type_address">Type your address first.</string>
+    <string name="type_password">Type the app password first.</string>
+    <string name="sign_in_failed">The password was refused. It is still here, so check it.</string>
+    <string name="server_said">The server said: %s</string>
+    <string name="sign_in_help_gmail">Gmail refused the address or the password.\n\n- Check each letter. App passwords have 16 letters and no digits.\n- Your normal Google password doesn\'t work here.\n- Changing your Google password cancels all app passwords. Make a new one.\n- App passwords need 2-Step Verification. They don\'t exist for work or school accounts, with Advanced Protection, or with security keys only.</string>
+    <string name="sign_in_help_yahoo">Yahoo refused the address or the password.\n\n- Check each letter. App passwords have 16 letters.\n- Your normal Yahoo password doesn\'t work here.\n- If you deleted the app password, make a new one.\n- Yahoo doesn\'t offer app passwords for every account. A browser that has been signed in for several days may help.</string>
+    <string name="get_password_gmail">On a computer:\n1. Turn on 2-Step Verification in your Google account.\n2. Go to myaccount.\u200Bgoogle.com/\u200Bapppasswords.\n3. Type a name, such as Flip phone, and create it.\n4. Type the 16 letters here. Google shows them only once.\n\nIt doesn\'t work for work or school accounts, with Advanced Protection, or with security keys only.</string>
+    <string name="get_password_yahoo">On a computer, in a browser that has been signed in to Yahoo for several days:\n1. Go to login.yahoo.com/\u200Baccount/\u200Bsecurity.\n2. Under External connections, choose Create app password.\n3. Type a name, such as Flip phone, and choose Generate password.\n4. Type the 16 letters here.\n\nYahoo doesn\'t offer this for every account.</string>
+</resources>

@@ -1,0 +1,15 @@
+# Angus Mail finds these by name at run time, so R8 can't see that they are used.
+-keep class org.eclipse.angus.mail.imap.IMAPStore { <init>(...); }
+-keep class org.eclipse.angus.mail.imap.IMAPSSLStore { <init>(...); }
+-keep class org.eclipse.angus.mail.imap.IMAPProvider { <init>(); }
+-keep class org.eclipse.angus.mail.imap.IMAPSSLProvider { <init>(); }
+-keep class org.eclipse.angus.mail.smtp.SMTPTransport { <init>(...); }
+-keep class org.eclipse.angus.mail.smtp.SMTPSSLTransport { <init>(...); }
+-keep class org.eclipse.angus.mail.smtp.SMTPProvider { <init>(); }
+-keep class org.eclipse.angus.mail.smtp.SMTPSSLProvider { <init>(); }
+-keep class org.eclipse.angus.mail.util.MailStreamProvider { <init>(); }
+-keep class org.eclipse.angus.mail.handlers.** { <init>(); }
+-keep class org.eclipse.angus.activation.*ProviderImpl { <init>(); }
+-dontwarn java.awt.**
+-dontwarn javax.security.sasl.**
+-dontwarn javax.security.auth.callback.**

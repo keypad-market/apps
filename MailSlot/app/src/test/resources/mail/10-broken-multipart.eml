@@ -1,0 +1,8 @@
+Date: Fri, 25 Dec 2026 08:15:00 -0500
+MIME-Version: 1.0
+To: me@localhost
+From: Broken <broken@mail.example>
+Subject: No boundary
+Content-Type: multipart/mixed
+
+Just text, though it claims to have parts.

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A letter going into a slot. Few, bold shapes: launchers on this phone draw icons at about 29px. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M31,28h46v40h-46z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M31,29l23,20l23,-20" android:strokeWidth="6" android:strokeColor="#00695C" />
+    <path android:pathData="M22,68h64v11h-64z" android:fillColor="#000000" />
+</vector>
