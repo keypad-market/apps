@@ -8,6 +8,7 @@ A reader for PDF, Word, Excel, CSV, text and pictures on the TCL Flip 2. Read ST
 - Plain Kotlin with tests: Pages.kt (cropping, zoom), Shelf.kt (saving), Kinds.kt (file types, encodings), Lines.kt (large text files),
   Xml.kt (safe unzipping and XML), Word.kt (Word file to a text file of blocks), Block.kt (reading those blocks), Excel.kt (one sheet to a text file
   of rows), Table.kt (writing and reading those rows, CSV), Formats.kt (Excel's number formats)
+- ../Shared is a module that Zip Tie also builds in: RowsView.kt (the list screen, FilesView is one) and Dialogs.kt. After a change there, build and test both
 - app/src/test/resources/excel.xlsx was made by Excel, and excel.tsv has what Excel showed in every cell: the test compares them
 - FileService.kt reads and draws in a process of its own without rights; Link.kt is the connection to it. ReaderView.kt shows PDFs and pictures,
   TextReader.kt text and Word files, TableReader.kt Excel and CSV

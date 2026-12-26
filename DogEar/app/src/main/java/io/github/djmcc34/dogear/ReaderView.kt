@@ -15,6 +15,15 @@ import android.os.Parcel
 import android.os.ParcelFileDescriptor
 import android.view.KeyEvent
 import android.view.View
+import io.github.djmcc34.shared.BACKGROUND
+import io.github.djmcc34.shared.DIM
+import io.github.djmcc34.shared.HEADER
+import io.github.djmcc34.shared.SELECTED
+import io.github.djmcc34.shared.ask
+import io.github.djmcc34.shared.choose
+import io.github.djmcc34.shared.tell
+import io.github.djmcc34.shared.turned
+import io.github.djmcc34.shared.write
 import java.io.File
 import kotlin.math.roundToInt
 

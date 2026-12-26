@@ -16,6 +16,13 @@ import android.text.style.ForegroundColorSpan
 import android.text.style.StyleSpan
 import android.view.KeyEvent
 import android.view.View
+import io.github.djmcc34.shared.DIM
+import io.github.djmcc34.shared.HEADER
+import io.github.djmcc34.shared.ask
+import io.github.djmcc34.shared.choose
+import io.github.djmcc34.shared.tell
+import io.github.djmcc34.shared.turned
+import io.github.djmcc34.shared.write
 import java.io.File
 import java.io.IOException
 import kotlin.concurrent.thread

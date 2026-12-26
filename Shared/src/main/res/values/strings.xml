@@ -1,0 +1,7 @@
+<resources>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancel</string>
+    <string name="menu">Menu</string>
+</resources>

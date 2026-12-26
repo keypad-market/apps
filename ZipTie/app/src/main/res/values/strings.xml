@@ -1,0 +1,121 @@
+<resources>
+    <string name="storage">Phone storage</string>
+    <string name="cancel">Cancel</string>
+    <string name="help">Help</string>
+    <string name="nothing" />
+
+    <string name="why_allow">Zip Tie shows the files on your phone, and unpacks and makes archives.\n\nFor that it needs your permission. Android asks for it next.</string>
+    <string name="go_on">Go on</string>
+    <string name="not_allowed">No permission for files</string>
+    <string name="ok_allow">OK: allow</string>
+    <string name="allow_in_settings">Android doesn\'t ask again. To allow it, open the phone\'s Settings and look for Privacy, Permission manager, Files and media.</string>
+
+    <string name="ok_open">OK: open</string>
+    <string name="selected">%1$d selected</string>
+    <string name="free">%1$s free</string>
+    <string name="empty">This folder is empty</string>
+    <string name="unknown_size">Size unknown</string>
+    <string name="locked_size">%1$s · password</string>
+    <plurals name="folder_items">
+        <item quantity="one">Folder · %1$d item</item>
+        <item quantity="other">Folder · %1$d items</item>
+    </plurals>
+    <plurals name="folder_files">
+        <item quantity="one">Folder · %1$d file · %2$s</item>
+        <item quantity="other">Folder · %1$d files · %2$s</item>
+    </plurals>
+    <plurals name="files">
+        <item quantity="one">%1$d file</item>
+        <item quantity="other">%1$d files</item>
+    </plurals>
+
+    <string name="extract">Extract</string>
+    <string name="extract_selected">Extract %1$d selected</string>
+    <string name="extract_all">Extract all</string>
+    <string name="open_in">Open in another app</string>
+    <string name="compress">Compress to a zip</string>
+    <string name="rename">Rename</string>
+    <string name="delete">Delete</string>
+    <string name="select_all">Select all</string>
+    <string name="select_none">Select none</string>
+    <string name="properties">Properties</string>
+    <string name="licenses">Licenses</string>
+
+    <string name="reading">Reading…</string>
+    <string name="opening">Opening…</string>
+    <string name="extracting">Extracting</string>
+    <string name="compressing">Compressing</string>
+    <string name="deleting">Deleting</string>
+    <string name="stopping">Stopping…</string>
+    <string name="file_of">File %1$d of %2$d</string>
+    <string name="bytes_of">\u0020· %1$s of %2$s</string>
+
+    <plurals name="extract_question">
+        <item quantity="one">Extract %1$d file?</item>
+        <item quantity="other">Extract %1$d files?</item>
+    </plurals>
+    <string name="to">To: %1$s</string>
+    <string name="needs">Needs %1$s</string>
+    <string name="needs_unknown">Size unknown</string>
+    <string name="space">, %1$s free</string>
+    <string name="one_there">“%1$s” is already there.</string>
+    <string name="some_there">%1$d of them are already there.</string>
+    <string name="keep_both">Keep both</string>
+    <string name="skip">Skip what is there</string>
+    <string name="replace">Replace what is there</string>
+    <plurals name="extracted">
+        <item quantity="one">%1$d file extracted to “%2$s”.</item>
+        <item quantity="other">%1$d files extracted to “%2$s”.</item>
+    </plurals>
+    <string name="skipped">%1$d skipped.</string>
+    <string name="not_extracted">Not extracted:</string>
+    <plurals name="links">
+        <item quantity="one">%1$d link was left out: links can lead anywhere on the phone.</item>
+        <item quantity="other">%1$d links were left out: links can lead anywhere on the phone.</item>
+    </plurals>
+    <plurals name="unsafe">
+        <item quantity="one">%1$d file was blocked: its name would put it outside of the folder.</item>
+        <item quantity="other">%1$d files were blocked: their names would put them outside of the folder.</item>
+    </plurals>
+    <plurals name="locked">
+        <item quantity="one">%1$d file has a password. Zip Tie can\'t unlock it.</item>
+        <item quantity="other">%1$d files have a password. Zip Tie can\'t unlock them.</item>
+    </plurals>
+
+    <string name="password">This has a password. Zip Tie can\'t unlock archives.\n\nUnpack it on a computer first.</string>
+    <string name="split">This is one part of a split archive. Zip Tie can only open archives that are a single file.\n\nJoin or unpack it on a computer first.</string>
+    <string name="unsupported">This was packed in a way that Zip Tie doesn\'t know.</string>
+    <string name="old_solid">This is an older kind of RAR where all files are packed as one (“solid”). Zip Tie can\'t open those.\n\nUnpack it on a computer first.</string>
+    <string name="too_large">Unpacking this takes more memory than this phone can spare.\n\nUnpack it on a computer first.</string>
+    <string name="too_many">There are more than 10,000 files in this. That is too many for Zip Tie.</string>
+    <string name="no_space">There isn\'t enough free space on the phone. 500 MB always stay free.</string>
+    <string name="no_space_numbers">This needs %1$s, but only %2$s can be used. 500 MB always stay free.</string>
+    <string name="died">This archive can\'t be read. It is damaged, or too much for this phone.</string>
+    <string name="not_archive">This isn\'t an archive that Zip Tie can open, or it is damaged.</string>
+    <string name="damaged">This archive is damaged.</string>
+    <string name="stopped">Stopped.</string>
+    <string name="failed">That didn\'t work. The file may be gone, or the phone doesn\'t allow it.</string>
+
+    <string name="no_apps">Zip Tie doesn\'t open apps: that would install them.</string>
+    <string name="archive_inside">This is an archive in an archive. Extract it first, then open it.</string>
+    <string name="no_app_for">No app on this phone can open this kind of file (%1$s).</string>
+
+    <string name="compress_name">Name of the zip</string>
+    <string name="rename_title">New name</string>
+    <string name="bad_name">A name can\'t have any of these: / \\ : * ? \" &lt; &gt; |</string>
+    <string name="name_taken">“%1$s” is already there. Choose another name.</string>
+    <string name="delete_one">Delete “%1$s” (%2$s)?\n\nThis can\'t be undone.</string>
+    <plurals name="delete_many">
+        <item quantity="one">Delete “%1$s” with %2$d file (%3$s)?\n\nThis can\'t be undone.</item>
+        <item quantity="other">Delete “%1$s” with %2$d files (%3$s)?\n\nThis can\'t be undone.</item>
+    </plurals>
+    <plurals name="not_deleted">
+        <item quantity="one">%1$d file or folder could not be deleted.</item>
+        <item quantity="other">%1$d files or folders could not be deleted.</item>
+    </plurals>
+    <string name="changed">Changed: %1$s</string>
+    <string name="whole_archive">All of %1$s:</string>
+    <string name="packed">%1$s, packed %2$s</string>
+
+    <string name="help_text">Up, down: move. Left, right: a page.\nOK: open\nBack: up a folder\n*: select\n#: select all or none\nSoft keys: menu\n\nZip Tie opens zip, tar, gz, tar.gz, rar and 7z, and makes zip. You see what is in an archive without unpacking it. OK on a file in it opens the file in another app, like Dog Ear.\n\nArchives are extracted to a folder with the same name, next to the archive. Nothing is replaced or deleted without asking you. Links, and names that lead out of that folder, are left out.\n\nKeep the phone open while it works: closed, it goes on only slowly or not at all.\n\nCan\'t be opened: archives with a password or in several parts, and older RAR files of the “solid” kind.</string>
+</resources>

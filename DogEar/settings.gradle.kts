@@ -24,3 +24,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "Dog Ear"
 include(":app")
+include(":shared")
+project(":shared").projectDir = file("../Shared")

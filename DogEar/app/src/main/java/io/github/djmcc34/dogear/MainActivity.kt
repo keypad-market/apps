@@ -16,6 +16,7 @@ import android.view.WindowInsets
 import android.webkit.MimeTypeMap
 import android.widget.FrameLayout
 import android.widget.Toast
+import io.github.djmcc34.shared.tell
 import kotlin.concurrent.thread
 
 private const val FILE_MANAGER = "com.jrdcom.filemanager"

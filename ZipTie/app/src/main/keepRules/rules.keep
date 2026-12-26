@@ -1,0 +1,2 @@
+# unpack.c finds these by name; methods called from C keep theirs with AGP's own rules.
+-keep class io.github.djmcc34.ziptie.UnpackService { native <methods>; }
