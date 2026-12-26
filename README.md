@@ -31,6 +31,7 @@ They need Android 11 or later. They are made for and tested on one phone, the TC
 | [Sudoku](Sudoku) | Puzzle | Sudoku with easy, medium and hard puzzles for keypad phones. |
 | [Calories](Calories) | Tools | Simple daily calorie log with saved foods. |
 | [Countdown](Countdown) | Tools | Count the days to birthdays, bills and events. |
+| [Dog Ear](DogEar) | Tools | Read PDF, Word, Excel, text and picture files. Offline. |
 | [Meditate](Meditate) | Tools | Meditation timer with a soft bell, even with the flip closed. |
 | [Picker](Picker) | Tools | Flip a coin, roll dice, or pick a number or list item. |
 | [Shopping](Shopping) | Tools | Shopping lists with quantities, regulars and suggestions. |

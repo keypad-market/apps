@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A page with a folded corner: launchers on this phone draw icons at about 29px. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,24H57V45H78V84H31Z" />
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M57,24L78,45H57Z" />
+    <path
+        android:fillColor="#101820"
+        android:pathData="M39,53H70V59H39ZM39,67H70V73H39Z" />
+</vector>
