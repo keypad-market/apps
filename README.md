@@ -37,6 +37,7 @@ They need Android 11 or later. They are made for and tested on one phone, the TC
 | [Picker](Picker) | Tools | Flip a coin, roll dice, or pick a number or list item. |
 | [Shopping](Shopping) | Tools | Shopping lists with quantities, regulars and suggestions. |
 | [Tally](Tally) | Tools | Count habits and goals, with streaks. |
+| [Translate](Translate) | Tools | Offline translator: English to and from 56 languages. |
 | [Unofficial TG for Keypads](UnofficialTelegram) | Tools | Chats and groups with the Telegram API. Not the official app. |
 | [Zip Tie](ZipTie) | Tools | Open, extract and make archives: zip, 7z, RAR and tar. Offline. |
 
@@ -48,8 +49,8 @@ Each folder is its own Android project. Open it in Android Studio, or run this i
 gradlew assembleDebug
 ```
 
-Pixel Depths uses `gradlew :android:assembleDebug`. Freedoom, Puzzle Box and Zip Tie also need Android's NDK.
-Dog Ear and Zip Tie share code in the [Shared](Shared) folder, so keep it next to them.
+Pixel Depths uses `gradlew :android:assembleDebug`. Freedoom, Puzzle Box, Translate and Zip Tie also need Android's NDK.
+Dog Ear, Translate and Zip Tie share code in the [Shared](Shared) folder, so keep it next to them.
 
 ## Licenses
 
@@ -61,6 +62,7 @@ Dog Ear and Zip Tie share code in the [Shared](Shared) folder, so keep it next t
 | Mail Slot | Uses [Eclipse Angus Mail](https://github.com/eclipse-ee4j/angus-mail), Eclipse Public License 2.0 |
 | Unofficial TG for Keypads | Uses [TDLib](https://github.com/tdlib/td), OpenSSL and SQLCipher. See [their licenses](UnofficialTelegram/app/src/main/assets/licenses.txt) |
 | Zip Tie | Uses [libarchive](https://github.com/libarchive/libarchive), liblzma, zstd and bzip2. See [their licenses](ZipTie/app/src/main/assets/licenses.txt) |
+| Translate | GNU GPL version 3 or later, with the code it uses from Shared. See [the license](Translate/LICENSE). Uses [slimt](https://github.com/DavidVentura/slimt) and other libraries, see [their licenses](Translate/app/src/main/assets/licenses.txt). It downloads language models by Mozilla, MPL 2.0 |
 | Daily Word | Word lists: see [the license](DailyWord/app/src/main/res/raw/licenses.txt) |
 
 The code of the other apps has no open source license: you may read it, but ask before reusing it.

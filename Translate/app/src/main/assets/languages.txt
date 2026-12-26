@@ -1,0 +1,396 @@
+L	af	Afrikaans
+F	to	lex	models/en-af/next26_CqoXSiBvSUq9Co3ePAYA1w/exported/lex.50.50.enaf.s2t.bin.gz	1667268	3193340	KrrAsMNEcP8V+g6bKhxhZQ==
+F	to	model	models/en-af/next26_CqoXSiBvSUq9Co3ePAYA1w/exported/model.enaf.intgemm.alphas.bin.gz	23561122	31561787	R44W/tpvyCWetFOmBuYihQ==
+F	to	vocab	models/en-af/next26_CqoXSiBvSUq9Co3ePAYA1w/exported/vocab.enaf.spm.gz	409344	809195	+S3mW0MoOb5/2V+ed8FSoQ==
+F	from	lex	models/af-en/next26_HIyjLJaNReijN0eJouAJBw/exported/lex.50.50.afen.s2t.bin.gz	2133684	4082680	oSE8DsNUcvy/aj+hiYP09w==
+F	from	model	models/af-en/next26_HIyjLJaNReijN0eJouAJBw/exported/model.afen.intgemm.alphas.bin.gz	23479680	31561787	MI5NQV8gnravLSc1dY2ttg==
+F	from	vocab	models/af-en/next26_HIyjLJaNReijN0eJouAJBw/exported/vocab.afen.spm.gz	408581	809319	uE7NhBjnBT9GRnWzybsmWw==
+L	sq	Albanian
+F	to	lex	models/en-sq/h1-2025_HIreYm8_RDymI1qFdn0V5Q/exported/lex.50.50.ensq.s2t.bin.gz	1599959	3303648	OxtQMcsZyZW46GfkljSttQ==
+F	to	model	models/en-sq/h1-2025_HIreYm8_RDymI1qFdn0V5Q/exported/model.ensq.intgemm.alphas.bin.gz	13366206	17141051	BWYF+iaWspZrJiYTlXqP0A==
+F	to	vocab	models/en-sq/h1-2025_HIreYm8_RDymI1qFdn0V5Q/exported/vocab.ensq.spm.gz	410650	820048	fMT3xObATEmUnCMcT0t5RA==
+F	from	lex	models/sq-en/h1-2025_I8xy7KMeQoe3mMEV3umzfQ/exported/lex.50.50.sqen.s2t.bin.gz	2165940	4256516	PFT6HDtQ3j6j2mqI27WPVA==
+F	from	model	models/sq-en/h1-2025_I8xy7KMeQoe3mMEV3umzfQ/exported/model.sqen.intgemm.alphas.bin.gz	12593638	17141051	mU0XSNMbHOqmwnD68yLdUA==
+F	from	vocab	models/sq-en/h1-2025_I8xy7KMeQoe3mMEV3umzfQ/exported/vocab.sqen.spm.gz	410423	820200	bqJHy83wVHV6bmDHkuX4dg==
+L	ar	Arabic
+F	to	lex	models/en-ar/retrain_base-memory_G3CmhwG_TZext3cys-udHg/exported/lex.50.50.enar.s2t.bin.gz	1639219	3139692	yjn/KK2eJx4/tdkvpGq1Iw==
+F	to	model	models/en-ar/retrain_base-memory_G3CmhwG_TZext3cys-udHg/exported/model.enar.intgemm.alphas.bin.gz	22857819	31561787	xfvn4hAZaVAFZjxzkucy+A==
+F	to	vocab	models/en-ar/retrain_base-memory_G3CmhwG_TZext3cys-udHg/exported/vocab.enar.spm.gz	418930	863591	ja5xs7KdRlkv7lGNb5TdtA==
+F	from	lex	models/ar-en/retrain_base-memory_X9fDxFreTOCslPKzb1CXTg/exported/lex.50.50.aren.s2t.bin.gz	2259861	4627200	BNe/3to/EVhLAg7s1IkEhQ==
+F	from	model	models/ar-en/retrain_base-memory_X9fDxFreTOCslPKzb1CXTg/exported/model.aren.intgemm.alphas.bin.gz	23224456	31561787	aZESYsPLtt7tGQKzhgB2qA==
+F	from	vocab	models/ar-en/retrain_base-memory_X9fDxFreTOCslPKzb1CXTg/exported/vocab.aren.spm.gz	416700	860035	v5gS/yaRzb4sPd8p8Rp/hw==
+L	eu	Basque
+F	to	lex	models/en-eu/eneu-baseline_IXuA7hOrQPCVZJOp6LIYVw/exported/lex.50.50.eneu.s2t.bin.gz	1638880	3149580	/L10ZK1/3EO7CoC7yn+Wvw==
+F	to	model	models/en-eu/eneu-baseline_IXuA7hOrQPCVZJOp6LIYVw/exported/model.eneu.intgemm.alphas.bin.gz	23068167	31561787	KP20xrV6IFj7yYLF/2mpww==
+F	to	vocab	models/en-eu/eneu-baseline_IXuA7hOrQPCVZJOp6LIYVw/exported/vocab.eneu.spm.gz	409774	820820	FpD8jlOZ7NPOCap/pgPRcA==
+F	from	lex	models/eu-en/euen-finetranslations_Blfz7PCVT4qOGYPj9q6oMg/exported/lex.50.50.euen.s2t.bin.gz	1896953	3738856	OyBkyw9yTGHPIi5L5cRZgA==
+F	from	model	models/eu-en/euen-finetranslations_Blfz7PCVT4qOGYPj9q6oMg/exported/model.euen.intgemm.alphas.bin.gz	23241057	31561787	A5pUX0RNIKRpXF8FRCWw2g==
+F	from	vocab	models/eu-en/euen-finetranslations_Blfz7PCVT4qOGYPj9q6oMg/exported/vocab.euen.spm.gz	412669	826064	uYVsLM1BevjOhdFoKk2hmA==
+L	be	Belarusian
+F	to	lex	models/en-be/next26-beam4_EsLoydFIQ42maj5NJ8d6Qg/exported/lex.50.50.enbe.s2t.bin.gz	1342392	2623776	2fZYYd7bPqptoy2dtYE3lQ==
+F	to	model	models/en-be/next26-beam4_EsLoydFIQ42maj5NJ8d6Qg/exported/model.enbe.intgemm.alphas.bin.gz	22851751	31561787	+/RCbfXgpRfbCEXu3R9q1g==
+F	to	vocab	models/en-be/next26-beam4_EsLoydFIQ42maj5NJ8d6Qg/exported/vocab.enbe.spm.gz	437794	941727	SRschGlsR9JgjF96kERHJQ==
+F	from	lex	models/be-en/next26-distil-bt_XYnREECUTc2uO371KfMnkA/exported/lex.50.50.been.s2t.bin.gz	2182133	4484400	20HgVDmS63bhavKdcf5DqQ==
+F	from	model	models/be-en/next26-distil-bt_XYnREECUTc2uO371KfMnkA/exported/model.been.intgemm.alphas.bin.gz	22664530	31561787	Rw2NLLFmHR5tffum15ClAA==
+F	from	vocab	models/be-en/next26-distil-bt_XYnREECUTc2uO371KfMnkA/exported/vocab.been.spm.gz	435603	937488	+piNN002AGGnnKo/H8IaXg==
+L	bn	Bengali
+F	to	lex	models/en-bn/h1-2025_TYlSskC_Sk6lBlfWRetXmg/exported/lex.50.50.enbn.s2t.bin.gz	1607697	3207488	1aLWw6kZnLYIPHqRg0BFcw==
+F	to	model	models/en-bn/h1-2025_TYlSskC_Sk6lBlfWRetXmg/exported/model.enbn.intgemm.alphas.bin.gz	12821521	17141051	yibQ7KAUnNBtuGo1QJTFxQ==
+F	to	vocab	models/en-bn/h1-2025_TYlSskC_Sk6lBlfWRetXmg/exported/vocab.enbn.spm.gz	437373	981226	ObmG4G9OSw8bsEEskssaLA==
+F	from	lex	models/bn-en/h1-2025_XcpBlhA1SyOJCH2UzoIMyQ/exported/lex.50.50.bnen.s2t.bin.gz	2264284	4793596	mf7zlIA0VVfPGpx+efogeg==
+F	from	model	models/bn-en/h1-2025_XcpBlhA1SyOJCH2UzoIMyQ/exported/model.bnen.intgemm.alphas.bin.gz	12665857	17141051	IWHpj7qbsq1O902Z/cNFhA==
+F	from	vocab	models/bn-en/h1-2025_XcpBlhA1SyOJCH2UzoIMyQ/exported/vocab.bnen.spm.gz	437571	981300	P80JXlIiusHKdoxdajJtaQ==
+L	bs	Bosnian
+F	to	lex	models/en-bs/hbs-topk10_HBBkp2ozSYaY9f7WVGRtpA/exported/lex.50.50.enbs.s2t.bin.gz	1682912	3214628	30+PRUWQcqSGBjATU5cKKA==
+F	to	model	models/en-bs/hbs-topk10_HBBkp2ozSYaY9f7WVGRtpA/exported/model.enbs.intgemm.alphas.bin.gz	22932779	31561787	tN1AK9DHbadQjP0NVngB3w==
+F	to	vocab	models/en-bs/hbs-topk10_HBBkp2ozSYaY9f7WVGRtpA/exported/vocab.enbs.spm.gz	412204	823444	YiB6GafTXFZNzH3NY3ufCA==
+F	from	lex	models/hbs-en/hbs_d85wHYN_SUmGIqekvLSNjA/exported/lex.50.50.hbsen.s2t.bin.gz	2578631	5155408	kZ18rqeUrxf6droKIuaMnQ==
+F	from	model	models/hbs-en/hbs_d85wHYN_SUmGIqekvLSNjA/exported/model.hbsen.intgemm.alphas.bin.gz	22949263	31561787	kKNuM38mkoeY10xKO69JGg==
+F	from	vocab	models/hbs-en/hbs_d85wHYN_SUmGIqekvLSNjA/exported/vocab.hbsen.spm.gz	410336	817335	67UIWNOwf0bwT0PIs0u9+w==
+L	bg	Bulgarian
+F	to	lex	models/en-bg/retrain_hr_eAF9fkYRScmBmvvfdT4XWw/exported/lex.50.50.enbg.s2t.bin.gz	1548577	3075948	IC8YUaD0f+xjrb0Cy7NnzQ==
+F	to	model	models/en-bg/retrain_hr_eAF9fkYRScmBmvvfdT4XWw/exported/model.enbg.intgemm.alphas.bin.gz	23432015	31561787	OSMSbwDdBAxnQLvUNgQseA==
+F	to	vocab	models/en-bg/retrain_hr_eAF9fkYRScmBmvvfdT4XWw/exported/vocab.enbg.spm.gz	434940	922482	CEmrKGoZm56FIzLaBdz6yQ==
+F	from	lex	models/bg-en/retrain_hr_WvwHu4k6TgmJ2YTvL4Mu2g/exported/lex.50.50.bgen.s2t.bin.gz	2187053	4355920	RKTJNpUG+lbUvVTkvDA+/A==
+F	from	model	models/bg-en/retrain_hr_WvwHu4k6TgmJ2YTvL4Mu2g/exported/model.bgen.intgemm.alphas.bin.gz	22399269	31561787	fM3TzUMrngIbfnYdnXkQKQ==
+F	from	vocab	models/bg-en/retrain_hr_WvwHu4k6TgmJ2YTvL4Mu2g/exported/vocab.bgen.spm.gz	434940	922482	wbIxQGV4UdvJy3LgvQDitg==
+L	ca	Catalan
+F	to	lex	models/en-ca/short-sentences_dqpjVFEaT2WLVB2nV0_H2g/exported/lex.50.50.enca.s2t.bin.gz	2085904	4344092	abXeBAHhQzKFoaBE1bAoGQ==
+F	to	model	models/en-ca/short-sentences_dqpjVFEaT2WLVB2nV0_H2g/exported/model.enca.intgemm.alphas.bin.gz	23174479	31561787	JlibtFSoLfbqa4Qn4U6oeQ==
+F	to	vocab	models/en-ca/short-sentences_dqpjVFEaT2WLVB2nV0_H2g/exported/vocab.enca.spm.gz	409866	810653	7921fJTzvYD45mXiepe2nA==
+F	from	lex	models/ca-en/target-side-dedup_xxxxxxxxRxSxxxxxxxxxxA/exported/lex.50.50.caen.s2t.bin.gz	2257590	4359552	4MmjGTBWqIUg2q+ESWu9Hg==
+F	from	model	models/ca-en/target-side-dedup_xxxxxxxxRxSxxxxxxxxxxA/exported/model.caen.intgemm.alphas.bin.gz	22787743	31561787	jye1flcGVfv9lOGXC+0oaQ==
+F	from	vocab	models/ca-en/target-side-dedup_xxxxxxxxRxSxxxxxxxxxxA/exported/vocab.caen.spm.gz	409662	810273	VRXb+mCHnVjTaJWxpbIzzQ==
+L	zh	Chinese (simplified)
+F	to	lex	models/en-zh/llmaat_finetune10M_qe8_f2_ByQcSxGXQRqGi-UTxYE43g/exported/lex.50.50.enzh.s2t.bin.gz	2536039	4485184	HH7Vi4t4eS8+65HA8Ug7XA==
+F	to	model	models/en-zh/llmaat_finetune10M_qe8_f2_ByQcSxGXQRqGi-UTxYE43g/exported/model.enzh.intgemm.alphas.bin.gz	33375922	43849787	IDakNXKE4DNdZxCZ7aNZwQ==
+F	to	vocab	models/en-zh/llmaat_finetune10M_qe8_f2_ByQcSxGXQRqGi-UTxYE43g/exported/srcvocab.enzh.spm.gz	407784	806952	0pGdoNKYO6gaA0JF93bZqg==
+F	to	target	models/en-zh/llmaat_finetune10M_qe8_f2_ByQcSxGXQRqGi-UTxYE43g/exported/trgvocab.enzh.spm.gz	425748	772004	yOTKfC2jW1W6m6HwsIFY0A==
+F	from	lex	models/zh-en/cjk_icu_base_LQeOIbF7Sbq3XA8lsRPotw/exported/lex.50.50.zhen.s2t.bin.gz	4824122	9220016	gNx40mkrpB809BW8dAukXw==
+F	from	model	models/zh-en/cjk_icu_base_LQeOIbF7Sbq3XA8lsRPotw/exported/model.zhen.intgemm.alphas.bin.gz	44369188	59504955	mbAPAumfo1tl45pbohyc8w==
+F	from	vocab	models/zh-en/cjk_icu_base_LQeOIbF7Sbq3XA8lsRPotw/exported/vocab.zhen.spm.gz	738862	1359697	XL/lRZjuOo5bjRP74dPUfQ==
+L	zh_hant	Chinese (traditional)
+F	to	lex	models/en-zh_hant/zh_hant_llmaat_finetune10M_qe8_f2_aQ8azdOMQOSBVjBDOVDIZQ/exported/lex.50.50.enzh_hant.s2t.bin.gz	2290215	4057188	NwsoFSrNXNztNa5v7qnkaQ==
+F	to	model	models/en-zh_hant/zh_hant_llmaat_finetune10M_qe8_f2_aQ8azdOMQOSBVjBDOVDIZQ/exported/model.enzh_hant.intgemm.alphas.bin.gz	33291007	43849787	VvSJx2pt5bp2j6c/DLKOQg==
+F	to	vocab	models/en-zh_hant/zh_hant_llmaat_finetune10M_qe8_f2_aQ8azdOMQOSBVjBDOVDIZQ/exported/srcvocab.enzh_hant.spm.gz	404976	803694	zdT+s+xzyvRBYa91CainZw==
+F	to	target	models/en-zh_hant/zh_hant_llmaat_finetune10M_qe8_f2_aQ8azdOMQOSBVjBDOVDIZQ/exported/trgvocab.enzh_hant.spm.gz	416659	751671	Dq3Z7mMQfJK8xOisuFGqYw==
+F	from	lex	models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/lex.50.50.zh_hanten.s2t.bin.gz	3268812	6385944	FdGjGrMCglS1TDrC6yv38A==
+F	from	model	models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/model.zh_hanten.intgemm.alphas.bin.gz	33653648	43849787	k2CgkgVcMeNd4IjkoxGEhg==
+F	from	vocab	models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/srcvocab.zh_hanten.spm.gz	423691	769669	VfvGR61tJOs+z+juGYNYPA==
+F	from	target	models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/trgvocab.zh_hanten.spm.gz	408143	812572	fiAW7jM1IxWXsILxLDdbcg==
+L	hr	Croatian
+F	to	lex	models/en-hr/hbs-topk10_PLHJ-5OxSNyWlwZM12Kghw/exported/lex.50.50.enhr.s2t.bin.gz	1713561	3232644	Cq9LTe/8L43gj3ZZQ2Hp2A==
+F	to	model	models/en-hr/hbs-topk10_PLHJ-5OxSNyWlwZM12Kghw/exported/model.enhr.intgemm.alphas.bin.gz	22758240	31561787	Bs1EjXlVCT8nhpOgW5Eu2Q==
+F	to	vocab	models/en-hr/hbs-topk10_PLHJ-5OxSNyWlwZM12Kghw/exported/vocab.enhr.spm.gz	410897	820766	jshSAVkjQ8NTXmwZggNn5A==
+F	from	lex	models/hbs-en/hbs_d85wHYN_SUmGIqekvLSNjA/exported/lex.50.50.hbsen.s2t.bin.gz	2578631	5155408	kZ18rqeUrxf6droKIuaMnQ==
+F	from	model	models/hbs-en/hbs_d85wHYN_SUmGIqekvLSNjA/exported/model.hbsen.intgemm.alphas.bin.gz	22949263	31561787	kKNuM38mkoeY10xKO69JGg==
+F	from	vocab	models/hbs-en/hbs_d85wHYN_SUmGIqekvLSNjA/exported/vocab.hbsen.spm.gz	410336	817335	67UIWNOwf0bwT0PIs0u9+w==
+L	cs	Czech
+F	to	lex	models/en-cs/retrain_hr_F_JF0vqvSjSwn3caQQcicA/exported/lex.50.50.encs.s2t.bin.gz	1896925	3572436	Q2LvxQ8PSoKz0vWJwPh+Vw==
+F	to	model	models/en-cs/retrain_hr_F_JF0vqvSjSwn3caQQcicA/exported/model.encs.intgemm.alphas.bin.gz	23192301	31561787	xrXoVmGPXXEaX3JSLh7x3A==
+F	to	vocab	models/en-cs/retrain_hr_F_JF0vqvSjSwn3caQQcicA/exported/vocab.encs.spm.gz	412691	815154	FSDBBV4pj9s528Zmom4A3w==
+F	from	lex	models/cs-en/retrain_hr_EwWhUov8TP6D_oolATvbUA/exported/lex.50.50.csen.s2t.bin.gz	2493702	4990588	u0VBs1/IzrJjCwVZdZD9vQ==
+F	from	model	models/cs-en/retrain_hr_EwWhUov8TP6D_oolATvbUA/exported/model.csen.intgemm.alphas.bin.gz	22830296	31561787	Eq2dj7PxvGULTMi2hgRyGA==
+F	from	vocab	models/cs-en/retrain_hr_EwWhUov8TP6D_oolATvbUA/exported/vocab.csen.spm.gz	412691	815154	geeCp2oOm301FiaNHyY9bg==
+L	da	Danish
+F	to	lex	models/en-da/spring-2024_XUm0Ij8WSfabkKeKA_Xv_g/exported/lex.50.50.enda.s2t.bin.gz	1582768	3864788	+Ta/KkooLfXxXoxgToeEXQ==
+F	to	model	models/en-da/spring-2024_XUm0Ij8WSfabkKeKA_Xv_g/exported/model.enda.intgemm.alphas.bin.gz	12723889	17141051	1MM7PGw+QywRULr4uG9Ysg==
+F	to	vocab	models/en-da/spring-2024_XUm0Ij8WSfabkKeKA_Xv_g/exported/vocab.enda.spm.gz	398818	795349	i5fXOzMGogNMZhAOzQUkcg==
+F	from	lex	models/da-en/spring-2024_U1vVpsWWT-K4L9pRfP1K1g/exported/lex.50.50.daen.s2t.bin.gz	2170970	4489412	3jxxgd1JHWndtbPYLaDDAQ==
+F	from	model	models/da-en/spring-2024_U1vVpsWWT-K4L9pRfP1K1g/exported/model.daen.intgemm.alphas.bin.gz	12525769	17141051	wE/w7Y7KZ+Tz2+atIeH8Ug==
+F	from	vocab	models/da-en/spring-2024_U1vVpsWWT-K4L9pRfP1K1g/exported/vocab.daen.spm.gz	399344	796018	L9zGSx59ciDzbOlviHvAjw==
+L	nl	Dutch
+F	to	lex	models/en-nl/retrain_hr_fix_names_fR8XhBiBQniIbi4I_ebJ2Q/exported/lex.50.50.ennl.s2t.bin.gz	2155034	4030624	9DZqiM5wsCKx5sBMKHkUJw==
+F	to	model	models/en-nl/retrain_hr_fix_names_fR8XhBiBQniIbi4I_ebJ2Q/exported/model.ennl.intgemm.alphas.bin.gz	23386633	31561787	+Hp811z6gY8YdC4Ulj9whw==
+F	to	vocab	models/en-nl/retrain_hr_fix_names_fR8XhBiBQniIbi4I_ebJ2Q/exported/vocab.ennl.spm.gz	410222	807708	7QPWArIROJbvJO844iIKpA==
+F	from	lex	models/nl-en/retrain_hr_JbTCb42HREGvK8d6aOCjFQ/exported/lex.50.50.nlen.s2t.bin.gz	2616098	4862412	8gSlHDYjK75i0yD1Y3XytQ==
+F	from	model	models/nl-en/retrain_hr_JbTCb42HREGvK8d6aOCjFQ/exported/model.nlen.intgemm.alphas.bin.gz	22647743	31561787	ZLElc0uzDh/tEjd6rqynkQ==
+F	from	vocab	models/nl-en/retrain_hr_JbTCb42HREGvK8d6aOCjFQ/exported/vocab.nlen.spm.gz	410222	807708	XZNqO6mNKqaSVft4KHVR/g==
+L	et	Estonian
+F	to	lex	models/en-et/retrain_hr_GubU3EaMRY2VkR8p1dPUNw/exported/lex.50.50.enet.s2t.bin.gz	1865410	3488368	YtYOeuYpJ308to3lgxKzIA==
+F	to	model	models/en-et/retrain_hr_GubU3EaMRY2VkR8p1dPUNw/exported/model.enet.intgemm.alphas.bin.gz	22951751	31561787	4XrNjOq3y9CsKYf42mPoYg==
+F	to	vocab	models/en-et/retrain_hr_GubU3EaMRY2VkR8p1dPUNw/exported/vocab.enet.spm.gz	414262	817574	kpsgHkAMJ6pEiNOLEG8iZQ==
+F	from	lex	models/et-en/retrain_hr_RNXxp-Q9Q4GRExCoMAT77Q/exported/lex.50.50.eten.s2t.bin.gz	2321326	4625968	FK8hH9fUknxB0DRJF15HTg==
+F	from	model	models/et-en/retrain_hr_RNXxp-Q9Q4GRExCoMAT77Q/exported/model.eten.intgemm.alphas.bin.gz	22785077	31561787	dLigi7Djp2yJRoSk+QOxJg==
+F	from	vocab	models/et-en/retrain_hr_RNXxp-Q9Q4GRExCoMAT77Q/exported/vocab.eten.spm.gz	414262	817574	OvUXdntsxMbJGKi7oo0F7Q==
+L	fi	Finnish
+F	to	lex	models/en-fi/retrain_hr_b45LsGaNQFyDRhHAvBbKrA/exported/lex.50.50.enfi.s2t.bin.gz	1875557	3490092	P+FdOHr8SxOOtpO0QJ/Hwg==
+F	to	model	models/en-fi/retrain_hr_b45LsGaNQFyDRhHAvBbKrA/exported/model.enfi.intgemm.alphas.bin.gz	22580027	31561787	qR4+Ji1C5h/CyAg1Pnw0XQ==
+F	to	vocab	models/en-fi/retrain_hr_b45LsGaNQFyDRhHAvBbKrA/exported/vocab.enfi.spm.gz	414280	818770	NM2iAVs8P/1IvG9ZpEMGKw==
+F	from	lex	models/fi-en/retrain_hr_C7-zSzS7Tm6zkOfVP7k0Gw/exported/lex.50.50.fien.s2t.bin.gz	2580517	5195132	hua5AMOG13yFvfJqZ4ELBA==
+F	from	model	models/fi-en/retrain_hr_C7-zSzS7Tm6zkOfVP7k0Gw/exported/model.fien.intgemm.alphas.bin.gz	22935246	31561787	u6Cc+ONHrMNhQV+fi2W8/A==
+F	from	vocab	models/fi-en/retrain_hr_C7-zSzS7Tm6zkOfVP7k0Gw/exported/vocab.fien.spm.gz	414280	818770	XNlcg8VZ61xwTdt2XDAmaQ==
+L	fr	French
+F	to	lex	models/en-fr/retrain_hr_NLIxDbE1TBGyOTI-zwZagw/exported/lex.50.50.enfr.s2t.bin.gz	2297334	4372936	ctqtLj1gXO6Z09c1DgFzdQ==
+F	to	model	models/en-fr/retrain_hr_NLIxDbE1TBGyOTI-zwZagw/exported/model.enfr.intgemm.alphas.bin.gz	23045432	31561787	sK28Qm1+/PlpJYsPtFkakg==
+F	to	vocab	models/en-fr/retrain_hr_NLIxDbE1TBGyOTI-zwZagw/exported/vocab.enfr.spm.gz	409706	814404	JsvhKgDzseJfweoj8u4HTA==
+F	from	lex	models/fr-en/retrain_hr_EFgIftH_RrCyzl5gjemVNg/exported/lex.50.50.fren.s2t.bin.gz	2649934	4824120	VkyDeBY9+lBZg0jEZEvzQg==
+F	from	model	models/fr-en/retrain_hr_EFgIftH_RrCyzl5gjemVNg/exported/model.fren.intgemm.alphas.bin.gz	23175075	31561787	yBInAdDkQ0lQlLidQKkb8w==
+F	from	vocab	models/fr-en/retrain_hr_EFgIftH_RrCyzl5gjemVNg/exported/vocab.fren.spm.gz	409706	814404	ieUaZZmjrCpfHbypXq9fpw==
+L	gl	Galician
+F	to	lex	models/en-gl/engl-finetranslations_d_vpGU94Qz-VGUAvC-QW1w/exported/lex.50.50.engl.s2t.bin.gz	1598079	3007680	C3ivJiMAfqbOeF8zpElx4g==
+F	to	model	models/en-gl/engl-finetranslations_d_vpGU94Qz-VGUAvC-QW1w/exported/model.engl.intgemm.alphas.bin.gz	23427851	31561787	tD9DOOkGVlkRvOnDEmSaLg==
+F	to	vocab	models/en-gl/engl-finetranslations_d_vpGU94Qz-VGUAvC-QW1w/exported/vocab.engl.spm.gz	410563	827026	/peLb6d785w8i51xXOzV5Q==
+F	from	lex	models/gl-en/gl-finetranslations_M9yGl6Y4Q5ysCI8bqEZfTQ/exported/lex.50.50.glen.s2t.bin.gz	2191952	4367596	2Qy3ym8FCe1mHuLYA1qKqQ==
+F	from	model	models/gl-en/gl-finetranslations_M9yGl6Y4Q5ysCI8bqEZfTQ/exported/model.glen.intgemm.alphas.bin.gz	23054964	31561787	GbSBp/AHI2yRX0O74Tk+zA==
+F	from	vocab	models/gl-en/gl-finetranslations_M9yGl6Y4Q5ysCI8bqEZfTQ/exported/vocab.glen.spm.gz	410400	827023	3Scx+0cbr7Vqxh5oE5xMXQ==
+L	de	German
+F	to	lex	models/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/exported/lex.50.50.ende.s2t.bin.gz	2314750	4347672	lA4dqml9xk+4K9fUeM5IMg==
+F	to	model	models/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/exported/model.ende.intgemm.alphas.bin.gz	22992073	31561787	uAfd5QcG1VfWmzk4AMAsMA==
+F	to	vocab	models/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/exported/vocab.ende.spm.gz	413879	810073	oZLZ3QHDIfMGqNqFjAjKrg==
+F	from	lex	models/de-en/retrain_hr2_WZOW24i4QJmIib61LeHfwg/exported/lex.50.50.deen.s2t.bin.gz	2626658	4945796	fm4Ee5/pV2gDQ0LxgmbkbA==
+F	from	model	models/de-en/retrain_hr2_WZOW24i4QJmIib61LeHfwg/exported/model.deen.intgemm.alphas.bin.gz	22403755	31561787	cqQ4lgvdQ5MZvNOnmQwlCQ==
+F	from	vocab	models/de-en/retrain_hr2_WZOW24i4QJmIib61LeHfwg/exported/vocab.deen.spm.gz	413879	810073	kY7YvNDZLO/Y4IljzPi8Zw==
+L	el	Greek
+F	to	lex	models/en-el/spring-2024_Y3ThG3XkTxG4ROUQK2LpVg/exported/lex.50.50.enel.s2t.bin.gz	1352643	2856724	4EBpIvgQyJjDF11cMThclg==
+F	to	model	models/en-el/spring-2024_Y3ThG3XkTxG4ROUQK2LpVg/exported/model.enel.intgemm.alphas.bin.gz	12808027	17141051	e+8UEF+5z4N6GeWTbXKimQ==
+F	to	vocab	models/en-el/spring-2024_Y3ThG3XkTxG4ROUQK2LpVg/exported/vocab.enel.spm.gz	419275	896168	hf8xF1qEAWE4XPA7YOHfew==
+F	from	lex	models/el-en/spring-2024_RJucgx7LRMKB9E4oSSzdtA/exported/lex.50.50.elen.s2t.bin.gz	1851246	4295860	dETd6CWX2sHXjRfP5BTl7Q==
+F	from	model	models/el-en/spring-2024_RJucgx7LRMKB9E4oSSzdtA/exported/model.elen.intgemm.alphas.bin.gz	12696541	17141051	ZMiNYZSeNPGFzoKHgaPG4w==
+F	from	vocab	models/el-en/spring-2024_RJucgx7LRMKB9E4oSSzdtA/exported/vocab.elen.spm.gz	419174	894960	ZMmxa8VbbV7K+PWeWMJXFw==
+L	gu	Gujarati
+F	to	lex	models/en-gu/h1-2025_Na2-WpCIR1Sdy17l-XDeLA/exported/lex.50.50.engu.s2t.bin.gz	1529098	3179500	Y0+HL46b46ERgKJ9TnuRNA==
+F	to	model	models/en-gu/h1-2025_Na2-WpCIR1Sdy17l-XDeLA/exported/model.engu.intgemm.alphas.bin.gz	12657911	17141051	bifpSrJgIYtDrJ6BBWWjkw==
+F	to	vocab	models/en-gu/h1-2025_Na2-WpCIR1Sdy17l-XDeLA/exported/vocab.engu.spm.gz	434881	965095	c5a7reBW6yhVm/wIsyHLSg==
+F	from	lex	models/gu-en/h1-2025_AbHCTUgSSguJ1-Pq-XLnVA/exported/lex.50.50.guen.s2t.bin.gz	2028621	4197836	bItKhZK4MFFukfCSk/k67g==
+F	from	model	models/gu-en/h1-2025_AbHCTUgSSguJ1-Pq-XLnVA/exported/model.guen.intgemm.alphas.bin.gz	12917932	17141051	W9GppYZgbN2AN0GKwFIzTQ==
+F	from	vocab	models/gu-en/h1-2025_AbHCTUgSSguJ1-Pq-XLnVA/exported/vocab.guen.spm.gz	435011	965143	Yg1ineuiWKrVSH4Hmaxtnw==
+L	he	Hebrew
+F	to	lex	models/en-he/h1-2025_QtanzRiDRISacRVw4WzWYQ/exported/lex.50.50.enhe.s2t.bin.gz	1567190	3066048	MyIksJXHZsAFKPcv0p/XmA==
+F	to	model	models/en-he/h1-2025_QtanzRiDRISacRVw4WzWYQ/exported/model.enhe.intgemm.alphas.bin.gz	12979964	17141051	3Rf8htZluv3PvHpEoRj9xw==
+F	to	vocab	models/en-he/h1-2025_QtanzRiDRISacRVw4WzWYQ/exported/vocab.enhe.spm.gz	411686	845017	a1XjAGE1FqtvS/0cys7ViQ==
+F	from	lex	models/he-en/h1-2025_IZKPrf3xQaKu56F3zmH0cw/exported/lex.50.50.heen.s2t.bin.gz	2232949	4636028	37MowJVvQFCrjLeR2MOG9g==
+F	from	model	models/he-en/h1-2025_IZKPrf3xQaKu56F3zmH0cw/exported/model.heen.intgemm.alphas.bin.gz	12999905	17141051	4+WhpbR5GxUteyGtFJoDkw==
+F	from	vocab	models/he-en/h1-2025_IZKPrf3xQaKu56F3zmH0cw/exported/vocab.heen.spm.gz	411769	845177	ZdjYx40paQSku+o3mwGwJg==
+L	hi	Hindi
+F	to	lex	models/en-hi/h1-2025_KoJuCNf_Q42R2Bz6j2jlOQ/exported/lex.50.50.enhi.s2t.bin.gz	1690062	3504820	diHB7CFurSP5I2AXNfv9rg==
+F	to	model	models/en-hi/h1-2025_KoJuCNf_Q42R2Bz6j2jlOQ/exported/model.enhi.intgemm.alphas.bin.gz	12736263	17141051	72i9hEte0zAjJYaazK9DUw==
+F	to	vocab	models/en-hi/h1-2025_KoJuCNf_Q42R2Bz6j2jlOQ/exported/vocab.enhi.spm.gz	430026	925360	fDOKjSWKRQA6R6SVOtuFtQ==
+F	from	lex	models/hi-en/h1-2025_IcUQD-GbSJWB6WV08oDoEw/exported/lex.50.50.hien.s2t.bin.gz	2319675	4605984	XmStqqh0GMjpbExFk+NYUw==
+F	from	model	models/hi-en/h1-2025_IcUQD-GbSJWB6WV08oDoEw/exported/model.hien.intgemm.alphas.bin.gz	12752013	17141051	W5+xG0z6sqHkzyl4pgOHjQ==
+F	from	vocab	models/hi-en/h1-2025_IcUQD-GbSJWB6WV08oDoEw/exported/vocab.hien.spm.gz	430096	925436	Cs7eJVbOwEsYU2/e8ELWJA==
+L	hu	Hungarian
+F	to	lex	models/en-hu/next26_Tzv045N-SASkA8X287pEqg/exported/lex.50.50.enhu.s2t.bin.gz	1794658	3419024	RD/b+xjoOzJZiU//9zgx7g==
+F	to	model	models/en-hu/next26_Tzv045N-SASkA8X287pEqg/exported/model.enhu.intgemm.alphas.bin.gz	22889950	31561787	ztoSjTXZdcybU2LtKVtiJg==
+F	to	vocab	models/en-hu/next26_Tzv045N-SASkA8X287pEqg/exported/vocab.enhu.spm.gz	421527	832855	STLUWs3fL/EVNGCqC18kxQ==
+F	from	lex	models/hu-en/next26_ehk9UNnTTNCsQ0eZhWcNXg/exported/lex.50.50.huen.s2t.bin.gz	2433968	4847184	5mJhgnB/lfgTXSJJw7JjnA==
+F	from	model	models/hu-en/next26_ehk9UNnTTNCsQ0eZhWcNXg/exported/model.huen.intgemm.alphas.bin.gz	22582446	31561787	7sF3P3vDlWUObLF5aEa81A==
+F	from	vocab	models/hu-en/next26_ehk9UNnTTNCsQ0eZhWcNXg/exported/vocab.huen.spm.gz	421716	832895	x9vkXJAN2s6aBlG4Ix1lvw==
+L	is	Icelandic
+F	to	lex	models/en-is/docmt-vocab_EkZBaZqDS5Cce_lC2BpxlA/exported/lex.50.50.enis.s2t.bin.gz	1977789	3837564	uFZaLbJCT310wbcbVWS5Gw==
+F	to	model	models/en-is/docmt-vocab_EkZBaZqDS5Cce_lC2BpxlA/exported/model.enis.intgemm.alphas.bin.gz	22588003	31561787	UaFOng2V7FjEcsvdUfI4Xg==
+F	to	vocab	models/en-is/docmt-vocab_EkZBaZqDS5Cce_lC2BpxlA/exported/vocab.enis.spm.gz	413543	809991	HidINOHJI+sioyiHYIXgng==
+F	from	lex	models/is-en/docmt-vocab_I4Fy2MnOQHSOT4SYlCjPWw/exported/lex.50.50.isen.s2t.bin.gz	2012853	3951884	Ckku5sBh6tu8yGS6MWKVvQ==
+F	from	model	models/is-en/docmt-vocab_I4Fy2MnOQHSOT4SYlCjPWw/exported/model.isen.intgemm.alphas.bin.gz	23229378	31561787	8ENJW+yKdkBp68HEcgx3QQ==
+F	from	vocab	models/is-en/docmt-vocab_I4Fy2MnOQHSOT4SYlCjPWw/exported/vocab.isen.spm.gz	412304	808315	L47yJHKh3Zl5EaHhgKNigg==
+L	id	Indonesian
+F	to	lex	models/en-id/spring-2024_bbjDBFoDTNGSUo2if3ET_A/exported/lex.50.50.enid.s2t.bin.gz	1734565	3515428	CqkG/0xXOra3W57pFAwqlA==
+F	to	model	models/en-id/spring-2024_bbjDBFoDTNGSUo2if3ET_A/exported/model.enid.intgemm.alphas.bin.gz	12503257	17141051	KryqfVRKZSuVR0ZyO9+kuQ==
+F	to	vocab	models/en-id/spring-2024_bbjDBFoDTNGSUo2if3ET_A/exported/vocab.enid.spm.gz	379806	773211	lUlQ6F6uQW6O1Fc/J/kiuA==
+F	from	lex	models/id-en/spring-2024_Yl0wXq-iQE6G9PpA3AQfcg/exported/lex.50.50.iden.s2t.bin.gz	1818222	4050348	UuFMy/bjiEzqPHTwfNUvxQ==
+F	from	model	models/id-en/spring-2024_Yl0wXq-iQE6G9PpA3AQfcg/exported/model.iden.intgemm.alphas.bin.gz	13010657	17141051	DzcL9o8lho+dgY01IzMG+A==
+F	from	vocab	models/id-en/spring-2024_Yl0wXq-iQE6G9PpA3AQfcg/exported/vocab.iden.spm.gz	379859	772941	RvkSWJ8w4XWKT1Jxh2lF6w==
+L	it	Italian
+F	to	lex	models/en-it/retrain_hr_fix_names_GPSr_u8PSmC9fOx1ZDCHoA/exported/lex.50.50.enit.s2t.bin.gz	2209348	4133192	/AGUSDFGGYXrB4yBuKs73Q==
+F	to	model	models/en-it/retrain_hr_fix_names_GPSr_u8PSmC9fOx1ZDCHoA/exported/model.enit.intgemm.alphas.bin.gz	23892889	31561787	RHPdLlWZrylQ2DkV4oz5mw==
+F	to	vocab	models/en-it/retrain_hr_fix_names_GPSr_u8PSmC9fOx1ZDCHoA/exported/vocab.enit.spm.gz	407598	812724	ed2vYgDwfy6/siBVJpC/tA==
+F	from	lex	models/it-en/retrain_hr_d1nPDwVeSD6t-HdtWA4xNg/exported/lex.50.50.iten.s2t.bin.gz	2532929	4713616	cXq7yOd8F4ob0B3H4zoC7A==
+F	from	model	models/it-en/retrain_hr_d1nPDwVeSD6t-HdtWA4xNg/exported/model.iten.intgemm.alphas.bin.gz	23301774	31561787	gkZ2hnbinS2vVLQzvkIXow==
+F	from	vocab	models/it-en/retrain_hr_d1nPDwVeSD6t-HdtWA4xNg/exported/vocab.iten.spm.gz	407598	812724	m6pO3rOsv55XP4CbzLMGJw==
+L	ja	Japanese
+F	to	lex	models/en-ja/llmaat_finetune10M_qe8_f2_ApiGGQIwTKuF9i_k3n9Q2Q/exported/lex.50.50.enja.s2t.bin.gz	2341409	4128360	sbitJZ01IaJDERZfZoesWQ==
+F	to	model	models/en-ja/llmaat_finetune10M_qe8_f2_ApiGGQIwTKuF9i_k3n9Q2Q/exported/model.enja.intgemm.alphas.bin.gz	33052218	43849787	lqlZHdwsHZuNSLpRqpCSag==
+F	to	vocab	models/en-ja/llmaat_finetune10M_qe8_f2_ApiGGQIwTKuF9i_k3n9Q2Q/exported/srcvocab.enja.spm.gz	404352	796275	bCaHoZDo68RbTl7CUV8MIQ==
+F	to	target	models/en-ja/llmaat_finetune10M_qe8_f2_ApiGGQIwTKuF9i_k3n9Q2Q/exported/trgvocab.enja.spm.gz	431278	827144	1GI8zeCyYLGPycprteYpGA==
+F	from	lex	models/ja-en/cjk_icu_base_U4VUAW3STh-bF0Sr-dX69g/exported/lex.50.50.jaen.s2t.bin.gz	4819431	9346816	5i4BXkioqv1PXxPNOqWDBA==
+F	from	model	models/ja-en/cjk_icu_base_U4VUAW3STh-bF0Sr-dX69g/exported/model.jaen.intgemm.alphas.bin.gz	43084737	59504955	t0JDxbK7DlVUiHWIpERoTg==
+F	from	vocab	models/ja-en/cjk_icu_base_U4VUAW3STh-bF0Sr-dX69g/exported/vocab.jaen.spm.gz	746616	1443222	dqP+7+lTm5WFps5Ldn4jvw==
+L	kn	Kannada
+F	to	lex	models/en-kn/h1-2025_DDVsjRwsQ8GL3-JAiAmmfQ/exported/lex.50.50.enkn.s2t.bin.gz	1416160	2808304	f8P5ij3kKCVQ5oqEKLSD/g==
+F	to	model	models/en-kn/h1-2025_DDVsjRwsQ8GL3-JAiAmmfQ/exported/model.enkn.intgemm.alphas.bin.gz	13009213	17141051	R9d57auva9wRPUCYKRTJVg==
+F	to	vocab	models/en-kn/h1-2025_DDVsjRwsQ8GL3-JAiAmmfQ/exported/vocab.enkn.spm.gz	450046	1065180	cdziy7zoGw1gFN5xR7+meA==
+F	from	lex	models/kn-en/h1-2025_Ql24XjW0Sp-zWsmLrV5TGQ/exported/lex.50.50.knen.s2t.bin.gz	2128860	4655776	bvI+cD6VpLTkUhTJ8dkpuA==
+F	from	model	models/kn-en/h1-2025_Ql24XjW0Sp-zWsmLrV5TGQ/exported/model.knen.intgemm.alphas.bin.gz	13077357	17141051	GPc5W+UI+ryBA/g/2d7VfA==
+F	from	vocab	models/kn-en/h1-2025_Ql24XjW0Sp-zWsmLrV5TGQ/exported/vocab.knen.spm.gz	450324	1065636	OCqW9NhEFQb3/2XIMdipNg==
+L	ko	Korean
+F	to	lex	models/en-ko/cjk_hplt2_Fzrv_XPwTs6KVNkktUeuOA/exported/lex.50.50.enko.s2t.bin.gz	3697379	6676356	r9V0FmbhYCgeyjAH/AvCwA==
+F	to	model	models/en-ko/cjk_hplt2_Fzrv_XPwTs6KVNkktUeuOA/exported/model.enko.intgemm.alphas.bin.gz	45488445	59504955	nfQp8IpU/wSBr07VImzSFw==
+F	to	vocab	models/en-ko/cjk_hplt2_Fzrv_XPwTs6KVNkktUeuOA/exported/vocab.enko.spm.gz	706904	1406926	+oEiGjzLRFBY/Firu+SVqg==
+F	from	lex	models/ko-en/cjk_icu_base_BnKgBdd0Rzq87oUYN3L9-A/exported/lex.50.50.koen.s2t.bin.gz	4380580	8617080	kvndXnXJymrm8LZEuLEp/A==
+F	from	model	models/ko-en/cjk_icu_base_BnKgBdd0Rzq87oUYN3L9-A/exported/model.koen.intgemm.alphas.bin.gz	43140465	59504955	77+uH4t9OiFY9e2Pp2s4VA==
+F	from	vocab	models/ko-en/cjk_icu_base_BnKgBdd0Rzq87oUYN3L9-A/exported/vocab.koen.spm.gz	706864	1410063	So2fjRo3FQSphDA+Oo/Rbw==
+L	lv	Latvian
+F	to	lex	models/en-lv/h1-2025_L9sajlF2TCKfEzDro4tK3Q/exported/lex.50.50.enlv.s2t.bin.gz	1725879	3359096	/nwbZpZK6bHlIbIXhnL2bw==
+F	to	model	models/en-lv/h1-2025_L9sajlF2TCKfEzDro4tK3Q/exported/model.enlv.intgemm.alphas.bin.gz	23727668	31561787	PGTdWPBNXbmA2yYTVtkuTw==
+F	to	vocab	models/en-lv/h1-2025_L9sajlF2TCKfEzDro4tK3Q/exported/vocab.enlv.spm.gz	407540	816287	T7TQk0znQBeyogwkds1q6Q==
+F	from	lex	models/lv-en/spring-2024_fkUrjGNcQiWrTQ5BcYbkgg/exported/lex.50.50.lven.s2t.bin.gz	2131786	4214476	kWIbbuQTZxQDRy2ccYneFg==
+F	from	model	models/lv-en/spring-2024_fkUrjGNcQiWrTQ5BcYbkgg/exported/model.lven.intgemm.alphas.bin.gz	12689153	17141051	I7JGW7sVCsauSOWllXJkzA==
+F	from	vocab	models/lv-en/spring-2024_fkUrjGNcQiWrTQ5BcYbkgg/exported/vocab.lven.spm.gz	407237	815278	vMm6yZQ+0Zrxsf4mhF4A+g==
+L	lt	Lithuanian
+F	to	lex	models/en-lt/h1-2025_CpawQ31iTrmnax9Xi0DkBw/exported/lex.50.50.enlt.s2t.bin.gz	1769752	3421640	yBQ8zb0BoOpJtlyWXYdb6w==
+F	to	model	models/en-lt/h1-2025_CpawQ31iTrmnax9Xi0DkBw/exported/model.enlt.intgemm.alphas.bin.gz	22865642	31561787	qROn7k4PN3CM322rQp4RrA==
+F	to	vocab	models/en-lt/h1-2025_CpawQ31iTrmnax9Xi0DkBw/exported/vocab.enlt.spm.gz	403356	806827	EnXDv+rjjx0zHX3kvMWWZA==
+F	from	lex	models/lt-en/spring-2024_aAroslw9Ru-c5cam6SvLBg/exported/lex.50.50.lten.s2t.bin.gz	2308876	4724124	SlDjKptc/wCSAAiG/b50CQ==
+F	from	model	models/lt-en/spring-2024_aAroslw9Ru-c5cam6SvLBg/exported/model.lten.intgemm.alphas.bin.gz	12571257	17141051	Qm5XmbTn+vco+lrPXChUHw==
+F	from	vocab	models/lt-en/spring-2024_aAroslw9Ru-c5cam6SvLBg/exported/vocab.lten.spm.gz	403960	807623	f7pvQLreUjadrDSEZF7WtA==
+L	ms	Malay
+F	to	lex	models/en-ms/h1-2025_Ba76abX1Qtums6Vbv95tzg/exported/lex.50.50.enms.s2t.bin.gz	2044118	3936428	HLmJgEQwIkX1V1CL5rV/ig==
+F	to	model	models/en-ms/h1-2025_Ba76abX1Qtums6Vbv95tzg/exported/model.enms.intgemm.alphas.bin.gz	13039668	17141051	v1QCrtLu21tJgk2NAOFiUQ==
+F	to	vocab	models/en-ms/h1-2025_Ba76abX1Qtums6Vbv95tzg/exported/vocab.enms.spm.gz	404033	802440	1Auk0O5opPbLvOikB8v9UA==
+F	from	lex	models/ms-en/h1-2025_afzwIUAqQRWx5PtvozOHnw/exported/lex.50.50.msen.s2t.bin.gz	2141259	4371896	AgUJYiU0qMwfTmLZX8BK7Q==
+F	from	model	models/ms-en/h1-2025_afzwIUAqQRWx5PtvozOHnw/exported/model.msen.intgemm.alphas.bin.gz	12538542	17141051	YYx9LN9AiMwUz5vJTYy60w==
+F	from	vocab	models/ms-en/h1-2025_afzwIUAqQRWx5PtvozOHnw/exported/vocab.msen.spm.gz	403877	802191	ku8585i3bJu9D1BFyhHEsQ==
+L	ml	Malayalam
+F	to	lex	models/en-ml/h1-2025_UylcthuMRoelqd6lsCbXJw/exported/lex.50.50.enml.s2t.bin.gz	1275347	2532960	3FedxMs1Ta9jePtPLbFZvQ==
+F	to	model	models/en-ml/h1-2025_UylcthuMRoelqd6lsCbXJw/exported/model.enml.intgemm.alphas.bin.gz	12570038	17141051	JUDO5hIkb6FnAkMD44vigg==
+F	to	vocab	models/en-ml/h1-2025_UylcthuMRoelqd6lsCbXJw/exported/vocab.enml.spm.gz	454768	1109000	i5dEMXIlpp+D2l4Pz0XajQ==
+F	from	lex	models/ml-en/h1-2025_Ahkzk6jNTAut7rz6laKkGQ/exported/lex.50.50.mlen.s2t.bin.gz	2296381	5017972	N7uK/X/z/eL8A4XQxtluVQ==
+F	from	model	models/ml-en/h1-2025_Ahkzk6jNTAut7rz6laKkGQ/exported/model.mlen.intgemm.alphas.bin.gz	12792306	17141051	JGZJkpBMbNVK2wufWdeI6g==
+F	from	vocab	models/ml-en/h1-2025_Ahkzk6jNTAut7rz6laKkGQ/exported/vocab.mlen.spm.gz	454911	1109047	ehrEamM0vLxnFgHYKJGrGg==
+L	mr	Marathi
+F	to	lex	models/en-mr/indictrans2-teacher_YxWwPatgTHy0imIiIafh5A/exported/lex.50.50.enmr.s2t.bin.gz	1401383	2731352	kaXkn5Pk+Qck2+pX99Yrig==
+F	to	model	models/en-mr/indictrans2-teacher_YxWwPatgTHy0imIiIafh5A/exported/model.enmr.intgemm.alphas.bin.gz	22896929	31561787	fvQU1OgVBRQ/sRByq4Pafw==
+F	to	vocab	models/en-mr/indictrans2-teacher_YxWwPatgTHy0imIiIafh5A/exported/vocab.enmr.spm.gz	443275	1009700	OrNEB7CxDNuY2pIVsx8OHA==
+F	from	lex	models/mr-en/indictrans2_TZJkvk4_Qy6353ek8nD7cw/exported/lex.50.50.mren.s2t.bin.gz	2327949	4534544	uqq5ldnLXdGHVFaW19vfPA==
+F	from	model	models/mr-en/indictrans2_TZJkvk4_Qy6353ek8nD7cw/exported/model.mren.intgemm.alphas.bin.gz	22289099	31561787	NW2gYDkwX3y6Qc3eJm0yWw==
+F	from	vocab	models/mr-en/indictrans2_TZJkvk4_Qy6353ek8nD7cw/exported/vocab.mren.spm.gz	443184	1009482	jE7FaGeLCYgjrK2as+FDNA==
+L	nb	Norwegian
+F	to	lex	models/en-nb/h1-2025_A0d8NsivR6Szy2dI4Nz6FQ/exported/lex.50.50.ennb.s2t.bin.gz	2193397	4234572	zUoPiDwigSkmO0BQZ5X34Q==
+F	to	model	models/en-nb/h1-2025_A0d8NsivR6Szy2dI4Nz6FQ/exported/model.ennb.intgemm.alphas.bin.gz	12713727	17141051	mfaSdf9MTUU7ui7VCYguOg==
+F	to	vocab	models/en-nb/h1-2025_A0d8NsivR6Szy2dI4Nz6FQ/exported/vocab.ennb.spm.gz	409037	802190	N6OGnWv3rq7bdP3H4DpwQg==
+F	from	lex	models/nb-en/h1-2025_YKogHXi6Q4es3P7fEWEaBw/exported/lex.50.50.nben.s2t.bin.gz	2308582	4517876	IvIxSxnvlknRMDYaedR5ig==
+F	from	model	models/nb-en/h1-2025_YKogHXi6Q4es3P7fEWEaBw/exported/model.nben.intgemm.alphas.bin.gz	13193689	17141051	VDxdfj23E3dRF2hnMRW+fA==
+F	from	vocab	models/nb-en/h1-2025_YKogHXi6Q4es3P7fEWEaBw/exported/vocab.nben.spm.gz	409135	802367	hPcggGmRmIMm6fBsIHYtmg==
+L	fa	Persian
+F	to	lex	models/en-fa/h1-2025_c_TYU1BOTByxOnnkAunO7g/exported/lex.50.50.enfa.s2t.bin.gz	1728367	3631332	/8OHd3n6mxzbyawEVDs5gA==
+F	to	model	models/en-fa/h1-2025_c_TYU1BOTByxOnnkAunO7g/exported/model.enfa.intgemm.alphas.bin.gz	13058508	17141051	rjWetLTwvYX8VimCEvHIcQ==
+F	to	vocab	models/en-fa/h1-2025_c_TYU1BOTByxOnnkAunO7g/exported/vocab.enfa.spm.gz	416223	843133	bPFs6oJx976W52FcEYMy9w==
+F	from	lex	models/fa-en/h1-2025_dyvKzoMQToKWHx7bbP-TtQ/exported/lex.50.50.faen.s2t.bin.gz	1939291	3896420	FF3+wTTgNenZ4zBOqNsb+A==
+F	from	model	models/fa-en/h1-2025_dyvKzoMQToKWHx7bbP-TtQ/exported/model.faen.intgemm.alphas.bin.gz	13071390	17141051	Z/KBs948o8Nyt6tL7dkBhQ==
+F	from	vocab	models/fa-en/h1-2025_dyvKzoMQToKWHx7bbP-TtQ/exported/vocab.faen.spm.gz	416123	843153	ngAYxjmLkcbm7sqk055PxQ==
+L	pl	Polish
+F	to	lex	models/en-pl/retrain_hr_fix_names_YmTlfuUsSKCbUp75UXaUuw/exported/lex.50.50.enpl.s2t.bin.gz	1874327	3540052	gZb7b5HNblRQIZWRIgSqqQ==
+F	to	model	models/en-pl/retrain_hr_fix_names_YmTlfuUsSKCbUp75UXaUuw/exported/model.enpl.intgemm.alphas.bin.gz	22577447	31561787	BsOd1v4k9dUid1NtLdndPQ==
+F	to	vocab	models/en-pl/retrain_hr_fix_names_YmTlfuUsSKCbUp75UXaUuw/exported/vocab.enpl.spm.gz	413194	821612	zpFOhJDSRL6r1h6YaN0vaA==
+F	from	lex	models/pl-en/retrain_hr_HLLa6ZwsSomB0kyBr7Iz6w/exported/lex.50.50.plen.s2t.bin.gz	2489764	4964208	Kk3M/+2QmkWPWCZ24GDjaQ==
+F	from	model	models/pl-en/retrain_hr_HLLa6ZwsSomB0kyBr7Iz6w/exported/model.plen.intgemm.alphas.bin.gz	22630393	31561787	szDgrDKmMZGcKAaSOuij4A==
+F	from	vocab	models/pl-en/retrain_hr_HLLa6ZwsSomB0kyBr7Iz6w/exported/vocab.plen.spm.gz	413194	821612	NtAncLeZK8DqTZrXs9Y8bA==
+L	pt	Portuguese
+F	to	lex	models/en-pt/retrain_hr_fix_names_Vnb0RUXTTd67hR-oLHM3eg/exported/lex.50.50.enpt.s2t.bin.gz	2117608	3970340	tZSWyCMz4u4PFhIfDx4/Qw==
+F	to	model	models/en-pt/retrain_hr_fix_names_Vnb0RUXTTd67hR-oLHM3eg/exported/model.enpt.intgemm.alphas.bin.gz	23340019	31561787	kRzdRWZSiMRHVT2+fkWMHg==
+F	to	vocab	models/en-pt/retrain_hr_fix_names_Vnb0RUXTTd67hR-oLHM3eg/exported/vocab.enpt.spm.gz	408686	816726	FMvqpvp736rZnYmXmErsGQ==
+F	from	lex	models/pt-en/retrain_hr_drxrs5bGSsOWvfK9lyZISw/exported/lex.50.50.pten.s2t.bin.gz	2487847	4634492	UkPAWMJIoPLGvGHwFzwLmQ==
+F	from	model	models/pt-en/retrain_hr_drxrs5bGSsOWvfK9lyZISw/exported/model.pten.intgemm.alphas.bin.gz	22700409	31561787	IFN39khQyYERdYHTX2i4XA==
+F	from	vocab	models/pt-en/retrain_hr_drxrs5bGSsOWvfK9lyZISw/exported/vocab.pten.spm.gz	408686	816726	qSVjCrrTIAlTkfH4mYY8QQ==
+L	ro	Romanian
+F	to	lex	models/en-ro/spring-2024_Ov3G4D_DRJa-4qTlILkPhg/exported/lex.50.50.enro.s2t.bin.gz	1846074	3739880	QW6kAhKMJoshpCdjnqfapw==
+F	to	model	models/en-ro/spring-2024_Ov3G4D_DRJa-4qTlILkPhg/exported/model.enro.intgemm.alphas.bin.gz	12207487	17141051	n7dIAKQ18ONGu8dSU1ohZg==
+F	to	vocab	models/en-ro/spring-2024_Ov3G4D_DRJa-4qTlILkPhg/exported/vocab.enro.spm.gz	397137	801522	gycubXpiab+4bU4VI3TYdg==
+F	from	lex	models/ro-en/spring-2024_RwH0W_MDRK2BmZA6VzAmBg/exported/lex.50.50.roen.s2t.bin.gz	2159556	4691708	GzEd7395W7BO8ksgm6A4xQ==
+F	from	model	models/ro-en/spring-2024_RwH0W_MDRK2BmZA6VzAmBg/exported/model.roen.intgemm.alphas.bin.gz	12722200	17141051	iZx+VULQU1jd3ziHikpmIQ==
+F	from	vocab	models/ro-en/spring-2024_RwH0W_MDRK2BmZA6VzAmBg/exported/vocab.roen.spm.gz	396717	800832	clexNboEv45sgbGJbmVLOw==
+L	ru	Russian
+F	to	lex	models/en-ru/student_base_AYqN3ysXRp2EGkEqeaA5Rg/exported/lex.50.50.enru.s2t.bin.gz	1348215	2768468	vDsfHEiDIk5FlYH/D4qd5w==
+F	to	model	models/en-ru/student_base_AYqN3ysXRp2EGkEqeaA5Rg/exported/model.enru.intgemm.alphas.bin.gz	30698731	42992955	xeGgdrzvhJhHj0ga4+mqDQ==
+F	to	vocab	models/en-ru/student_base_AYqN3ysXRp2EGkEqeaA5Rg/exported/vocab.enru.spm.gz	419005	904455	LRYvnRNzzSyzuquVHIAMcQ==
+F	from	lex	models/ru-en/next26_RSpwfHrcSUC_rKTnhOEXzw/exported/lex.50.50.ruen.s2t.bin.gz	2139703	4397908	2dmh4vpiwsHuP/WF9IWyLQ==
+F	from	model	models/ru-en/next26_RSpwfHrcSUC_rKTnhOEXzw/exported/model.ruen.intgemm.alphas.bin.gz	22805722	31561787	droHlX895JJfXi6bwg4Rtg==
+F	from	vocab	models/ru-en/next26_RSpwfHrcSUC_rKTnhOEXzw/exported/vocab.ruen.spm.gz	441622	952371	WjOD0rA0RJSCEiMk6xZqNw==
+L	sr	Serbian
+F	to	lex	models/en-sr/hbs-topk10_KZK68xhrQWWeK6xcMRtd9A/exported/lex.50.50.ensr.s2t.bin.gz	1289317	2542096	cI2tmDYgqwBlKPbT4IATlA==
+F	to	model	models/en-sr/hbs-topk10_KZK68xhrQWWeK6xcMRtd9A/exported/model.ensr.intgemm.alphas.bin.gz	23014587	31561787	M3eDuZp7V/jiC5xUrMZjmw==
+F	to	vocab	models/en-sr/hbs-topk10_KZK68xhrQWWeK6xcMRtd9A/exported/vocab.ensr.spm.gz	433623	922599	feRLgE4txmEkTUMfSf+rJw==
+F	from	lex	models/hbs-en/hbs_d85wHYN_SUmGIqekvLSNjA/exported/lex.50.50.hbsen.s2t.bin.gz	2578631	5155408	kZ18rqeUrxf6droKIuaMnQ==
+F	from	model	models/hbs-en/hbs_d85wHYN_SUmGIqekvLSNjA/exported/model.hbsen.intgemm.alphas.bin.gz	22949263	31561787	kKNuM38mkoeY10xKO69JGg==
+F	from	vocab	models/hbs-en/hbs_d85wHYN_SUmGIqekvLSNjA/exported/vocab.hbsen.spm.gz	410336	817335	67UIWNOwf0bwT0PIs0u9+w==
+L	sk	Slovak
+F	to	lex	models/en-sk/h1-2025_NbGVkenLTPiss8w800509A/exported/lex.50.50.ensk.s2t.bin.gz	1708788	3356348	Zg/XbGp8wL60QqDU6GVlvQ==
+F	to	model	models/en-sk/h1-2025_NbGVkenLTPiss8w800509A/exported/model.ensk.intgemm.alphas.bin.gz	22902983	31561787	UHLX5RFkBRfTkfZMjZtHpg==
+F	to	vocab	models/en-sk/h1-2025_NbGVkenLTPiss8w800509A/exported/vocab.ensk.spm.gz	405652	808888	GpXCuI4BMwcyRb3t5QR/RA==
+F	from	lex	models/sk-en/spring-2024_TD01UwWXRKacv3wnYeVKbg/exported/lex.50.50.sken.s2t.bin.gz	2348184	4913324	0bZToCl4LtzLaRiwQDfUdg==
+F	from	model	models/sk-en/spring-2024_TD01UwWXRKacv3wnYeVKbg/exported/model.sken.intgemm.alphas.bin.gz	12821519	17141051	Pj5ULu7kYjt+ahXd1BeRcQ==
+F	from	vocab	models/sk-en/spring-2024_TD01UwWXRKacv3wnYeVKbg/exported/vocab.sken.spm.gz	405122	808082	jXSiYIR0G6nBVjPRcR9cTQ==
+L	sl	Slovenian
+F	to	lex	models/en-sl/h1-2025_Ph0DK4RhRMe7z4cLk-f7eg/exported/lex.50.50.ensl.s2t.bin.gz	1741316	3428300	udZym9/3mD34Q89pBd1yYQ==
+F	to	model	models/en-sl/h1-2025_Ph0DK4RhRMe7z4cLk-f7eg/exported/model.ensl.intgemm.alphas.bin.gz	22669559	31561787	iZlAM82bqXtWNpH5ThYyDg==
+F	to	vocab	models/en-sl/h1-2025_Ph0DK4RhRMe7z4cLk-f7eg/exported/vocab.ensl.spm.gz	398763	803212	ISqXT3DaAIHVj/KWxktJtA==
+F	from	lex	models/sl-en/h1-2025_TCeLyjkQRL2YbTXrUhTlAg/exported/lex.50.50.slen.s2t.bin.gz	2138548	4320484	XVSG7L9lPBYhz6ctxFmYAQ==
+F	from	model	models/sl-en/h1-2025_TCeLyjkQRL2YbTXrUhTlAg/exported/model.slen.intgemm.alphas.bin.gz	23730414	31561787	Ztr+W/HlHk4AaLu+CcFFKQ==
+F	from	vocab	models/sl-en/h1-2025_TCeLyjkQRL2YbTXrUhTlAg/exported/vocab.slen.spm.gz	398535	803078	nuEQssK5M5saYvD1s3DLQA==
+L	es	Spanish
+F	to	lex	models/en-es/retrain_hr_fix_names_CUAEXUHoQum_cFqh-ZAryw/exported/lex.50.50.enes.s2t.bin.gz	2265250	4198436	DKMXWGlvGNaEco4vcje63Q==
+F	to	model	models/en-es/retrain_hr_fix_names_CUAEXUHoQum_cFqh-ZAryw/exported/model.enes.intgemm.alphas.bin.gz	22698792	31561787	BWV6pEwrxfHReXqEGTgSiQ==
+F	to	vocab	models/en-es/retrain_hr_fix_names_CUAEXUHoQum_cFqh-ZAryw/exported/vocab.enes.spm.gz	409312	816054	YJkmYv+J9CqDYqXkgceU2A==
+F	from	lex	models/es-en/retrain_hr_HbNjJ60BTwmVTbhfFxuduA/exported/lex.50.50.esen.s2t.bin.gz	2543246	4636248	DOgoSJ/aJ17SqbfLnVJA8g==
+F	from	model	models/es-en/retrain_hr_HbNjJ60BTwmVTbhfFxuduA/exported/model.esen.intgemm.alphas.bin.gz	23288494	31561787	dfHZVEqTyQ2Pqcse4/uECg==
+F	from	vocab	models/es-en/retrain_hr_HbNjJ60BTwmVTbhfFxuduA/exported/vocab.esen.spm.gz	409312	816054	k1FbdqjL4SJTeObhp37IRw==
+L	sv	Swedish
+F	to	lex	models/en-sv/spring-2024_bQQme71PS4eZRDl3NM-kgA/exported/lex.50.50.ensv.s2t.bin.gz	1921270	3948180	1SLSzh7RH5rJ4G/y77fgLQ==
+F	to	model	models/en-sv/spring-2024_bQQme71PS4eZRDl3NM-kgA/exported/model.ensv.intgemm.alphas.bin.gz	12775086	17141051	NrF3ms+iXcs87ISi9czxxw==
+F	to	vocab	models/en-sv/spring-2024_bQQme71PS4eZRDl3NM-kgA/exported/vocab.ensv.spm.gz	398384	793868	zMne+Hg6TprVhiKztAezsQ==
+F	from	lex	models/sv-en/spring-2024_ObaRXwXeSW6HA_-J5_dE-g/exported/lex.50.50.sven.s2t.bin.gz	2165215	4645680	JbDympfqP8UdOPd5S4Rtxw==
+F	from	model	models/sv-en/spring-2024_ObaRXwXeSW6HA_-J5_dE-g/exported/model.sven.intgemm.alphas.bin.gz	12847259	17141051	PdmTnKzq5ay5j7Zt+D2Mqw==
+F	from	vocab	models/sv-en/spring-2024_ObaRXwXeSW6HA_-J5_dE-g/exported/vocab.sven.spm.gz	397625	793049	xF2tT7FFHvck2BqLGAjzWA==
+L	tl	Tagalog
+F	to	lex	models/en-tl/next26-nllb-bc09_DGa0cH2-QKOhfrPkVbnJFQ/exported/lex.50.50.entl.s2t.bin.gz	1412886	2782328	CZQlF4F1s9GdLKx/BL56GA==
+F	to	model	models/en-tl/next26-nllb-bc09_DGa0cH2-QKOhfrPkVbnJFQ/exported/model.entl.intgemm.alphas.bin.gz	23500661	31561787	jtidw5PxVj4GxiL8j32p9A==
+F	to	vocab	models/en-tl/next26-nllb-bc09_DGa0cH2-QKOhfrPkVbnJFQ/exported/vocab.entl.spm.gz	408817	812108	BoYGTUUOHT7JFreDjvR60w==
+F	from	lex	models/tl-en/next26-nllb-bc09_d-OV7HWbQLiAMXe-r1_EoA/exported/lex.50.50.tlen.s2t.bin.gz	2546344	4952652	nRzoJ47vwRLXpFlAEa5U3g==
+F	from	model	models/tl-en/next26-nllb-bc09_d-OV7HWbQLiAMXe-r1_EoA/exported/model.tlen.intgemm.alphas.bin.gz	23110247	31561787	bYSpFB/iyyP7/E+HLFmuVg==
+F	from	vocab	models/tl-en/next26-nllb-bc09_d-OV7HWbQLiAMXe-r1_EoA/exported/vocab.tlen.spm.gz	408906	814564	hTleJqWErSDEvC9bazE04w==
+L	ta	Tamil
+F	to	lex	models/en-ta/next26-nobcbpcc_RgO3iURPQH2EjhUm533NWA/exported/lex.50.50.enta.s2t.bin.gz	1434399	2746824	lX74nAl0iFHo16VKABxSMw==
+F	to	model	models/en-ta/next26-nobcbpcc_RgO3iURPQH2EjhUm533NWA/exported/model.enta.intgemm.alphas.bin.gz	23206004	31561787	BAd2NZ/sgIZaGfMuLUncrQ==
+F	to	vocab	models/en-ta/next26-nobcbpcc_RgO3iURPQH2EjhUm533NWA/exported/vocab.enta.spm.gz	449763	1097357	OOFqjfa3qCCCsLrIhu02UQ==
+F	from	lex	models/ta-en/next26_dwRqBIcMSDG7drW2_xDIMA/exported/lex.50.50.taen.s2t.bin.gz	2410364	4940884	MAZhvD9QL/fT0qh5uJdVQA==
+F	from	model	models/ta-en/next26_dwRqBIcMSDG7drW2_xDIMA/exported/model.taen.intgemm.alphas.bin.gz	23526938	31561787	H/dh6nzgsSjlCOrm+yMPtQ==
+F	from	vocab	models/ta-en/next26_dwRqBIcMSDG7drW2_xDIMA/exported/vocab.taen.spm.gz	451486	1104678	LSjhAhn++SO9qNXzpgUJ9Q==
+L	te	Telugu
+F	to	lex	models/en-te/h1-2025_J_7yoPHaRJqsevUR512RsQ/exported/lex.50.50.ente.s2t.bin.gz	1434105	2832156	pcTnj8+pOtHsoWSIAQGLpg==
+F	to	model	models/en-te/h1-2025_J_7yoPHaRJqsevUR512RsQ/exported/model.ente.intgemm.alphas.bin.gz	12590862	17141051	bO7rti0lUtgv4dK3y/Vy5A==
+F	to	vocab	models/en-te/h1-2025_J_7yoPHaRJqsevUR512RsQ/exported/vocab.ente.spm.gz	448838	1056424	Qx6IoRnLw9X3qOcQ/lSoiA==
+F	from	lex	models/te-en/h1-2025_YEapi_rWRsSUVTqbBTqupw/exported/lex.50.50.teen.s2t.bin.gz	2209444	4815756	50I5sPoNAQ/gRHNOMMjTZQ==
+F	from	model	models/te-en/h1-2025_YEapi_rWRsSUVTqbBTqupw/exported/model.teen.intgemm.alphas.bin.gz	13202063	17141051	tJcc39LY6I1mDQU0D2YyAg==
+F	from	vocab	models/te-en/h1-2025_YEapi_rWRsSUVTqbBTqupw/exported/vocab.teen.spm.gz	448555	1056197	YYxXJATRNcZG1ur6lx2zVw==
+L	th	Thai
+F	to	lex	models/en-th/new-opuscleaner-en-th-onestage-topk10_WIvJuHhrSyiXLtJBJOUrsA/exported/lex.50.50.enth.s2t.bin.gz	1601933	3016612	3KZH5AmJDrVGJ0eHFQBCcg==
+F	to	model	models/en-th/new-opuscleaner-en-th-onestage-topk10_WIvJuHhrSyiXLtJBJOUrsA/exported/model.enth.intgemm.alphas.bin.gz	22976729	31561787	D7CGJkcaPGn7CrO42DWgYg==
+F	to	vocab	models/en-th/new-opuscleaner-en-th-onestage-topk10_WIvJuHhrSyiXLtJBJOUrsA/exported/vocab.enth.spm.gz	450379	993517	hPEVAV8zWyFC/Zg14U+3hA==
+F	from	lex	models/th-en/new-opuscleaner-en-th_aIiNAAZbRny4ODcYGOMlEA/exported/lex.50.50.then.s2t.bin.gz	2239323	4487056	9S+dUW/ERIuRdZ4S0H2Ciw==
+F	from	model	models/th-en/new-opuscleaner-en-th_aIiNAAZbRny4ODcYGOMlEA/exported/model.then.intgemm.alphas.bin.gz	22974117	31561787	AmOK81lAFM7Ngp8nwX5sKg==
+F	from	vocab	models/th-en/new-opuscleaner-en-th_aIiNAAZbRny4ODcYGOMlEA/exported/vocab.then.spm.gz	451231	995429	V1E2zQY38XhO5UDpHyBV8A==
+L	tr	Turkish
+F	to	lex	models/en-tr/spring-2024_LiFGeNrEQpKdNlziG2qP_A/exported/lex.50.50.entr.s2t.bin.gz	1546258	3261300	DrEpkwUmcTGkre9ES6LuNA==
+F	to	model	models/en-tr/spring-2024_LiFGeNrEQpKdNlziG2qP_A/exported/model.entr.intgemm.alphas.bin.gz	13159314	17141051	OUJFJssd8XEf5NmR8ust2Q==
+F	to	vocab	models/en-tr/spring-2024_LiFGeNrEQpKdNlziG2qP_A/exported/vocab.entr.spm.gz	395473	798793	oHungg3iHFBvBbzBFESvdg==
+F	from	lex	models/tr-en/statmt_xxxxxxxxRxSxxxxxxxxxxA/exported/lex.50.50.tren.s2t.bin.gz	2470683	4662492	zm5HR0alht9bYGIQlCMPpg==
+F	from	model	models/tr-en/statmt_xxxxxxxxRxSxxxxxxxxxxA/exported/model.tren.intgemm.alphas.bin.gz	12362908	17140836	QGce1dSNwO7RiJBfyUIfcw==
+F	from	vocab	models/tr-en/statmt_xxxxxxxxRxSxxxxxxxxxxA/exported/vocab.tren.spm.gz	409060	811353	I6y43GVroX1wKuY8vy22sA==
+L	uk	Ukrainian
+F	to	lex	models/en-uk/docmt-vocab_a2OVwdI-Sg-SBZ_0Joqb0w/exported/lex.50.50.enuk.s2t.bin.gz	1564122	3054364	6Ek2riFY+nINc5cGrjGJtA==
+F	to	model	models/en-uk/docmt-vocab_a2OVwdI-Sg-SBZ_0Joqb0w/exported/model.enuk.intgemm.alphas.bin.gz	22864374	31561787	XpOTqs8cb385c6Qkr0Hm+A==
+F	to	vocab	models/en-uk/docmt-vocab_a2OVwdI-Sg-SBZ_0Joqb0w/exported/vocab.enuk.spm.gz	436850	922077	JUD/hz2x9w9NZoqrMT35Dg==
+F	from	lex	models/uk-en/spring-2024_WEPBsc-zQWSDn34b5KFscw/exported/lex.50.50.uken.s2t.bin.gz	1790588	3914120	OFlQy+Cc9oIVsyZWXxypgA==
+F	from	model	models/uk-en/spring-2024_WEPBsc-zQWSDn34b5KFscw/exported/model.uken.intgemm.alphas.bin.gz	12677432	17141051	a+Z7Jgmm6G4dteZVhjVBhw==
+F	from	vocab	models/uk-en/spring-2024_WEPBsc-zQWSDn34b5KFscw/exported/vocab.uken.spm.gz	415266	886410	jWFbDa6ZgXJ+Me5sLHO5ew==
+L	ur	Urdu
+F	to	lex	models/en-ur/indictrans2_SUOSu0mESlOMc6IkS5_3sQ/exported/lex.50.50.enur.s2t.bin.gz	1498625	3067772	eaIRUsV5L5fBcdNhAMLbvQ==
+F	to	model	models/en-ur/indictrans2_SUOSu0mESlOMc6IkS5_3sQ/exported/model.enur.intgemm.alphas.bin.gz	22684591	31561787	+PmPeU9XXXHrU/U5rGSXzg==
+F	to	vocab	models/en-ur/indictrans2_SUOSu0mESlOMc6IkS5_3sQ/exported/vocab.enur.spm.gz	417745	842549	ZDcAptkjDqwsejuRUAwOZw==
+F	from	lex	models/ur-en/indictrans2-bt_UkKC_Ph4SVqxtSbkfmVM2g/exported/lex.50.50.uren.s2t.bin.gz	1833159	3518528	uGAhtwKiq25aQ7F8XbAq8Q==
+F	from	model	models/ur-en/indictrans2-bt_UkKC_Ph4SVqxtSbkfmVM2g/exported/model.uren.intgemm.alphas.bin.gz	22876447	31561787	0wdklwxUCR3x0TB8/MrWXQ==
+F	from	vocab	models/ur-en/indictrans2-bt_UkKC_Ph4SVqxtSbkfmVM2g/exported/vocab.uren.spm.gz	418061	843115	IV/jDqg442Nl/D9Q8kz11A==
+L	ug	Uyghur
+F	to	lex	models/en-ug/davidv-hymt2_xxxxxxxxRxSxxxxxxxxxxA/exported/lex.50.50.enug.s2t.bin.gz	990376	2044456	xXmj14s8vIXqWWBATcwL+w==
+F	to	model	models/en-ug/davidv-hymt2_xxxxxxxxRxSxxxxxxxxxxA/exported/model.enug.intgemm.alphas.bin.gz	24223157	31561635	Bm98ixSGOiBu64bjpjAgMw==
+F	to	vocab	models/en-ug/davidv-hymt2_xxxxxxxxRxSxxxxxxxxxxA/exported/vocab.enug.spm.gz	406290	869060	9QDVLqXmYEoaUtKK/Frk0w==
+F	from	lex	models/ug-en/davidv-hymt2_xxxxxxxxRxSxxxxxxxxxxA/exported/lex.50.50.ugen.s2t.bin.gz	1702175	3452416	0sJCxNrdKpeCKVdio0RKQA==
+F	from	model	models/ug-en/davidv-hymt2_xxxxxxxxRxSxxxxxxxxxxA/exported/model.ugen.intgemm.alphas.bin.gz	23536190	31561635	s8vlaTip0LHraWhzSK8ujg==
+F	from	vocab	models/ug-en/davidv-hymt2_xxxxxxxxRxSxxxxxxxxxxA/exported/vocab.ugen.spm.gz	406295	869060	xUmZg/oOgr3MutPB8Ggwxw==
+L	vi	Vietnamese
+F	to	lex	models/en-vi/test_prompsit_Ep8JhBQ3QRizDT91JVy8KQ/exported/lex.50.50.envi.s2t.bin.gz	2246027	4597684	Q7zj7ioOvzbDmk0z/dOXQQ==
+F	to	model	models/en-vi/test_prompsit_Ep8JhBQ3QRizDT91JVy8KQ/exported/model.envi.intgemm.alphas.bin.gz	24244705	31561787	BLSLIoHBulfU9LHRxWkZ8A==
+F	to	vocab	models/en-vi/test_prompsit_Ep8JhBQ3QRizDT91JVy8KQ/exported/vocab.envi.spm.gz	400183	785200	zgrn9Sg6HgM+WPDMfmybOA==
+F	from	lex	models/vi-en/spring-2024_Nc0SHbrgQaiFt4_FmKBXOA/exported/lex.50.50.vien.s2t.bin.gz	1887658	3910184	c5HRON8y+vrP4f09qeTuvw==
+F	from	model	models/vi-en/spring-2024_Nc0SHbrgQaiFt4_FmKBXOA/exported/model.vien.intgemm.alphas.bin.gz	12914609	17141051	nhQBrZua/s6SNsfXbV/HXw==
+F	from	vocab	models/vi-en/spring-2024_Nc0SHbrgQaiFt4_FmKBXOA/exported/vocab.vien.spm.gz	375643	757250	jtNHXQD9V4Q5RgRGnoMgAw==

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An A that becomes an ñ: launchers on this phone draw icons at about 29px. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#101820"
+        android:fillType="evenOdd"
+        android:pathData="M31,34H40L52,74H43.5L41,65H30L27.500,74H19ZM35.500,44L32,58H39Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,74V46H67V49C69,46.500 72,45 76,45C82,45 86,49 86,56V74H78V57C78,54 76.500,52 73.500,52C70,52 67,54 67,58V74Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5.500"
+        android:pathData="M61,39C64,33 68,33 72,36C76,39 80,39 84,33" />
+</vector>

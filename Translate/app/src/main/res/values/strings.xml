@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu">Menu</string>
+    <string name="english">English</string>
+    <string name="direction">%1$s → %2$s</string>
+    <string name="write_in">Write in %s</string>
+    <string name="star_swap">* swap</string>
+    <string name="ok_translate">OK: translate</string>
+    <string name="ok_edit">OK: edit text</string>
+    <string name="back_cancel">Back: cancel</string>
+    <string name="working">Translating…</string>
+    <string name="star_saved">★ saved</string>
+    <string name="pound_save"># save</string>
+    <string name="cannot_translate">This didn’t work. If it happens again, delete %s under Languages and download it again.</string>
+
+    <string name="languages">Languages</string>
+    <string name="free">%s free</string>
+    <string name="on_phone">On phone · %s</string>
+    <string name="to_download">Download · %s</string>
+    <string name="unfinished">Unfinished · %s</string>
+    <string name="in_use">IN USE</string>
+    <string name="get">GET</string>
+    <string name="ok_use">OK: use</string>
+    <string name="ok_download">OK: download</string>
+    <string name="delete_it">Delete %s</string>
+    <string name="delete_question">Delete %1$s? This frees %2$s. You can download it again.</string>
+    <string name="getting">Getting %s</string>
+    <string name="bytes_of">%1$d of %2$d MB</string>
+    <string name="cancel">Cancel</string>
+    <string name="stopping">Stopping…</string>
+    <string name="no_space">Not enough space. This needs %1$s, and %2$s can be used.</string>
+    <string name="no_connection">The download stopped: no connection, or it was lost. Choose the language again to go on from there.</string>
+    <string name="damaged">A file arrived damaged and was not used. Choose the language again to get that file again.</string>
+    <string name="missing">Mozilla doesn’t have this file any more, or can’t send it now. Try again later, or look for a newer version of this app.</string>
+
+    <string name="history">History</string>
+    <string name="favorites">Favorites</string>
+    <string name="nothing">–</string>
+    <string name="ok_open">OK: open</string>
+    <string name="no_history">Nothing translated yet</string>
+    <string name="no_favorites">No favorites yet</string>
+    <string name="favorite">Add to favorites</string>
+    <string name="unfavorite">Remove from favorites</string>
+    <string name="copy">Copy result</string>
+    <string name="clear">Clear text</string>
+    <string name="delete">Delete</string>
+    <string name="remove_question">Delete “%s”?</string>
+    <string name="clear_history">Clear history</string>
+    <string name="clear_question">Clear the history? Favorites stay.</string>
+    <string name="not_saved">This couldn’t be saved. The phone may be full.</string>
+
+    <string name="licenses">Licenses</string>
+    <string name="help">Help</string>
+    <string name="help_text">"Translates between English and the languages you download. After that it works without internet, and nothing you write leaves the phone.
+
+WRITING
+OK takes the word from the keyboard. OK again translates.
+* swaps the two languages.
+Back erases. On an empty page it leaves.
+
+RESULT
+Up and Down scroll.
+OK goes back to your text.
+* swaps and gives an empty page, so that someone can answer.
+# adds it to the favorites, or removes it.
+Copy is in the menu.
+
+LANGUAGES
+OK downloads a language, or uses it.
+# deletes it.
+Each one works to and from English. A stopped download goes on where it was.
+
+HISTORY AND FAVORITES
+OK opens, # deletes. The last 100 are kept, and favorites until you delete them.
+
+The first translation takes a few seconds longer. Translations can be wrong: check what matters.
+
+The language models are made by Mozilla for Firefox. This app is not from Mozilla."</string>
+</resources>
