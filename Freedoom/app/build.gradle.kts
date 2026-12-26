@@ -12,8 +12,8 @@ android {
         applicationId = "io.github.djmcc34.freedoom"
         minSdk = 30
         targetSdk = 37
-        versionCode = 4
-        versionName = "1.2.1"
+        versionCode = 5
+        versionName = "1.2.2"
         ndk {
             // The only processor type of the phone this is for.
             abiFilters += "armeabi-v7a"

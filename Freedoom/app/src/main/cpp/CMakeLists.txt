@@ -8,4 +8,6 @@ target_compile_definitions(freedoom PRIVATE DOOMGENERIC_RESX=320 DOOMGENERIC_RES
 target_compile_definitions(freedoom PRIVATE exit=_exit)
 # The engine is 1993 C; its own warnings are not ours to fix.
 target_compile_options(freedoom PRIVATE -O2 -w -fsigned-char -fno-strict-aliasing -fwrapv -Wno-implicit-function-declaration -Wno-int-conversion)
+# Else the name of this PC's user is in the APK.
+target_compile_options(freedoom PRIVATE -ffile-prefix-map=${CMAKE_CURRENT_SOURCE_DIR}=.)
 target_link_libraries(freedoom android log aaudio)
