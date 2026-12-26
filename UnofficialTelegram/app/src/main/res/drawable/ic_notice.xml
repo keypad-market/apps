@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The bubble with keys from the app's icon. Android only uses its shape. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="54"
+    android:viewportHeight="54">
+    <group android:translateX="-27" android:translateY="-29">
+        <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M37,31 H71 A8,8 0 0 1 79,39 V61 A8,8 0 0 1 71,69 H37 A8,8 0 0 1 29,61 V39 A8,8 0 0 1 37,31 Z M38,38 H44 A2,2 0 0 1 46,40 V46 A2,2 0 0 1 44,48 H38 A2,2 0 0 1 36,46 V40 A2,2 0 0 1 38,38 Z M51,38 H57 A2,2 0 0 1 59,40 V46 A2,2 0 0 1 57,48 H51 A2,2 0 0 1 49,46 V40 A2,2 0 0 1 51,38 Z M64,38 H70 A2,2 0 0 1 72,40 V46 A2,2 0 0 1 70,48 H64 A2,2 0 0 1 62,46 V40 A2,2 0 0 1 64,38 Z M38,52 H44 A2,2 0 0 1 46,54 V60 A2,2 0 0 1 44,62 H38 A2,2 0 0 1 36,60 V54 A2,2 0 0 1 38,52 Z M51,52 H57 A2,2 0 0 1 59,54 V60 A2,2 0 0 1 57,62 H51 A2,2 0 0 1 49,60 V54 A2,2 0 0 1 51,52 Z M64,52 H70 A2,2 0 0 1 72,54 V60 A2,2 0 0 1 70,62 H64 A2,2 0 0 1 62,60 V54 A2,2 0 0 1 64,52 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M38,68 V82 L54,68 Z" />
+    </group>
+</vector>

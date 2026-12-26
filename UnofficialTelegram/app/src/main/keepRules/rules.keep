@@ -1,0 +1,2 @@
+# TDLib's native code looks these up by name.
+-keep class org.drinkless.tdlib.** { *; }

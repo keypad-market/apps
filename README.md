@@ -37,6 +37,7 @@ They need Android 11 or later. They are made for and tested on one phone, the TC
 | [Picker](Picker) | Tools | Flip a coin, roll dice, or pick a number or list item. |
 | [Shopping](Shopping) | Tools | Shopping lists with quantities, regulars and suggestions. |
 | [Tally](Tally) | Tools | Count habits and goals, with streaks. |
+| [Unofficial TG for Keypads](UnofficialTelegram) | Tools | Chats and groups with the Telegram API. Not the official app. |
 
 ## Building
 
@@ -56,6 +57,7 @@ Pixel Depths uses `gradlew :android:assembleDebug`. Freedoom and Puzzle Box also
 | Pixel Depths | GNU GPL version 3 or later. A changed version of [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon). See [its notes](PixelDepths/PIXEL-DEPTHS.md) |
 | Puzzle Box | Puzzles from Simon Tatham's collection, MIT. See [the license](PuzzleBox/app/src/main/assets/LICENCE.txt) |
 | Mail Slot | Uses [Eclipse Angus Mail](https://github.com/eclipse-ee4j/angus-mail), Eclipse Public License 2.0 |
+| Unofficial TG for Keypads | Uses [TDLib](https://github.com/tdlib/td), OpenSSL and SQLCipher. See [their licenses](UnofficialTelegram/app/src/main/assets/licenses.txt) |
 | Daily Word | Word lists: see [the license](DailyWord/app/src/main/res/raw/licenses.txt) |
 
 The code of the other apps has no open source license: you may read it, but ask before reusing it.

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="full_name">Unofficial TG for Keypads</string>
+    <string name="about">This app uses the Telegram API and is part of the Telegram ecosystem. It is not the official app.</string>
+    <string name="menu">Menu</string>
+    <string name="help">Help</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Login -->
+    <string name="welcome">Welcome</string>
+    <string name="needs_other">You need Telegram on another phone or computer to log in.</string>
+    <string name="logged_out">You are logged out. Nothing from your account is left on this phone.</string>
+    <string name="use_qr">Log in with a QR code</string>
+    <string name="use_number">Log in with a phone number</string>
+    <string name="ok_choose">OK: choose</string>
+    <string name="ok_next">OK: next</string>
+    <string name="ok_number">OK: use number</string>
+    <string name="starting">One moment…</string>
+    <string name="log_in">Log in</string>
+    <string name="renews">renews by itself</string>
+    <string name="getting_code">Getting a code from Telegram…</string>
+    <string name="scan_where">On your other phone, in Telegram:</string>
+    <string name="scan_path">Settings &gt; Devices &gt; Link Device</string>
+    <string name="number">Your phone number</string>
+    <string name="number_hint">With the country code, like +1 555 010 0123. It is the number of your Telegram account.</string>
+    <string name="code">Login code</string>
+    <string name="code_length">Login code, %1$d digits</string>
+    <string name="email">Login email</string>
+    <string name="email_hint">Telegram wants an email address to send login codes to.</string>
+    <string name="email_code_hint">Telegram sent the code to %1$s.</string>
+    <string name="password">Two-step password</string>
+    <string name="password_hint">The extra password you made for Telegram.</string>
+    <string name="password_your_hint">Your hint: %1$s</string>
+    <string name="checking">Checking…</string>
+    <string name="other_way">Send the code another way</string>
+    <string name="no_account">This number has no Telegram account. Make one in the official app first.</string>
+    <string name="needs_premium">For this number Telegram wants a purchase first. That only works in the official app.</string>
+    <string name="login_help">With a QR code: open Telegram on your other phone, go to Settings, Devices, and scan the code on this screen.\n\nWith a phone number: Telegram sends a code to your other phone or computer, not in a text message.\n\nIf you have a two-step password, you type it here afterwards.\n\nTelegram allows only a few tries a day.</string>
+
+    <!-- Connection -->
+    <string name="no_network">no network</string>
+    <string name="connecting">connecting…</string>
+    <string name="updating">updating…</string>
+
+    <!-- Chats -->
+    <string name="chats">Chats</string>
+    <string name="unread">%1$d unread</string>
+    <string name="ok_open">OK: open</string>
+    <string name="loading">Loading…</string>
+    <string name="no_chats">No chats yet.</string>
+    <string name="left_out">Not shown: %1$d channels, bots or secret chats.</string>
+    <string name="archived">Archived: %1$d.</string>
+    <string name="you">You: %1$s</string>
+    <string name="online">online</string>
+    <plurals name="members">
+        <item quantity="one">%1$d member</item>
+        <item quantity="other">%1$d members</item>
+    </plurals>
+    <string name="empty_chat">No messages here.</string>
+    <string name="forwarded">Forwarded from %1$s</string>
+    <string name="reply_older">&gt; an older message</string>
+    <string name="sending">sending</string>
+    <string name="sent">sent</string>
+    <string name="read">read</string>
+    <string name="edited">edited</string>
+    <string name="not_sent">NOT SENT</string>
+    <string name="write">Write</string>
+    <string name="reply">Reply</string>
+    <string name="delete">Delete</string>
+    <string name="draft">Draft: %1$s</string>
+    <string name="ok_write">OK: write</string>
+    <string name="ok_react">OK: react</string>
+    <string name="ok_sheet">OK: react, reply</string>
+    <string name="nothing_possible">You can\'t react or reply to this message.</string>
+    <string name="ok_again">OK: send again</string>
+    <string name="cannot_write">You can\'t write in this chat.</string>
+    <string name="cannot_reply">You can\'t reply to this message.</string>
+    <string name="cannot_delete">You can\'t delete this message.</string>
+    <string name="not_sent_why">Not sent. %1$s</string>
+    <string name="send_again">Send it again?</string>
+    <string name="confirm_delete">Delete \"%1$s\"?\n\n%2$s</string>
+    <string name="delete_mine_only">It is deleted only for you. The others keep it.</string>
+    <string name="delete_all_group">For everyone: it also disappears for all %1$d members. You can\'t undo it.</string>
+    <string name="delete_all_private">For everyone: it also disappears for %1$s. You can\'t undo it.</string>
+    <string name="keep_it">No, keep it</string>
+    <string name="delete_for_me">Delete for me only</string>
+    <string name="delete_for_all">Delete for everyone</string>
+
+    <!-- Photos and voice messages -->
+    <string name="open_photo">Open photo</string>
+    <string name="play">Play</string>
+    <string name="photo">Photo</string>
+    <string name="voice">Voice message</string>
+    <string name="back">Back</string>
+    <string name="ok_photo">OK: open, react</string>
+    <string name="ok_voice">OK: play, react</string>
+    <string name="ok_larger">OK: larger</string>
+    <string name="ok_whole">OK: whole photo</string>
+    <string name="ok_pause">OK: pause</string>
+    <string name="ok_play">OK: play</string>
+    <string name="ok_retry">OK: try again</string>
+    <string name="voice_keys">Left and right: 5 seconds</string>
+    <string name="loading_percent">Loading… %1$d%%</string>
+    <string name="cannot_open">This file can\'t be opened.</string>
+
+    <!-- Search and settings -->
+    <string name="search">Search</string>
+    <string name="search_chat">Search this chat</string>
+    <string name="search_all">Search chats and messages</string>
+    <string name="search_in">Search in %1$s</string>
+    <string name="search_hint">Type a name or some words.</string>
+    <string name="ok_search">OK: search</string>
+    <string name="search_help">Type a name or some words, then press OK.\n\nTelegram finds whole words and beginnings of words. Channels, bots and secret chats aren\'t shown.</string>
+    <string name="searching">Searching…</string>
+    <string name="found_nothing">Nothing found for \"%1$s\".</string>
+    <string name="found_hidden">Not shown: %1$d in channels, bots or other chats.</string>
+    <string name="a_chat">chat</string>
+    <string name="me">You</string>
+    <string name="settings">Settings</string>
+    <string name="space">Photos and voice messages: %1$s of at most 100 MB. The oldest go first.\n\nChats and texts: %2$s\nNotifications: %3$s</string>
+    <string name="clear_cache">Clear cache</string>
+    <string name="cache_cleared">The photos and voice messages are gone from this phone. They are downloaded again when you open them.</string>
+
+    <!-- Notifications. The costs are estimates: see STATUS.md -->
+    <string name="notices">Notifications</string>
+    <string name="notices_ask">How should this app look for new messages? The more often, the more data and battery it uses.</string>
+    <string name="every_always">Always connected</string>
+    <string name="every_5">Every 5 minutes</string>
+    <string name="every_15">Every 15 minutes</string>
+    <string name="every_30">Every 30 minutes</string>
+    <string name="every_off">Off</string>
+    <string name="cost_always" formatted="false">Messages come within seconds.\nData: 10 to 20 MB a month\nBattery: up to 30% a day on mobile data</string>
+    <string name="cost_5" formatted="false">Up to 5 minutes late.\nData: 10 to 90 MB a month\nBattery: 5 to 10% a day on mobile data</string>
+    <string name="cost_15" formatted="false">Up to 15 minutes late.\nData: 3 to 30 MB a month\nBattery: 2 to 3% a day on mobile data</string>
+    <string name="cost_30" formatted="false">Up to 30 minutes late.\nData: 2 to 15 MB a month\nBattery: 1 to 2% a day on mobile data</string>
+    <string name="cost_all">Estimates. Your messages come on top, also from busy groups.\n\nIf Android asks, choose Allow.</string>
+    <string name="turn_on">Turn on</string>
+    <string name="new_messages">New messages</string>
+    <string name="without_sound">Without sound</string>
+    <string name="connected_why">For new messages. Change it in Settings.</string>
+
+    <!-- Writing -->
+    <string name="ok_send">OK: send</string>
+    <string name="send">Send</string>
+    <string name="new_line">New line</string>
+    <string name="no_reply">Not as a reply</string>
+    <string name="keep_close">Keep the text and close</string>
+    <string name="message">Message</string>
+    <string name="reply_to">&gt; %1$s: %2$s</string>
+    <string name="reply_to_older">&gt; an older message</string>
+    <string name="write_help">OK: take the word, then send\nBack: erase. When it is empty: back to the chats\nUp: to the messages, to read, reply or delete\n\nText you don\'t send is kept with the chat. Telegram also shows it on your other devices.\n\nWhile you type, others can see that you are typing, like in the official app.</string>
+
+    <string name="log_out">Log out</string>
+    <string name="confirm_log_out">Log out? Everything from your account is removed from this phone. Your chats stay in Telegram.</string>
+    <string name="confirm_log_out_offline">There is no connection. Remove everything from this phone anyway?\n\nTelegram will still list this phone under Settings, Devices. End it there with your other phone.</string>
+    <string name="help_text">Up and down: move\nLeft and right: move faster\nOK: open a chat; on a message: react, reply, open a photo, play a voice message\nDown at the last message, or a number: write\nBack: go back\nBoth soft keys: menu, with search, delete and settings\n\nMessages are marked as read when you see them, and others can see that you are online, like in the official app.\n\nChannels, bots, secret chats and archived chats aren\'t shown. Photos and voice messages are downloaded only when you open them. Stickers, videos, files and calls are named, but don\'t open.\n\nWhen the app isn\'t on the screen, it doesn\'t use the connection, unless you turn on notifications in Settings. If Android doesn\'t let the app run in the background, they can come an hour late. Muted chats stay quiet.\n\nThis app uses the Telegram API. It is not the official app.</string>
+</resources>
