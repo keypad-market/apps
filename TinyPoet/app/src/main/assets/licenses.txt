@@ -1,0 +1,34 @@
+TINY POET
+Everything runs on the phone. The app has no permission to use the internet.
+
+THE POET
+A small character model (about 2.7 million numbers) trained for this app from scratch. It learned only from poems in the public domain: books of English poetry by poets who died in 1955 or earlier, taken from the free ebook collection at gutenberg.org. No translations, and no books with an editor. The full list of books is in docs/sources.csv in the app's source code.
+
+THE LIST OF OFFENSIVE WORDS
+Words the poet never writes. Made from two lists, joined and with some mild words taken out (hell, damn and others that classic poems use):
+
+1. List of Dirty, Naughty, Obscene, and Otherwise Bad Words, by Shutterstock, https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words. License: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+
+2. profanity-list by David Sojevic, https://github.com/dsojevic/profanity-list. License: MIT, below.
+
+MIT License
+
+Copyright (c) 2021 David Sojevic
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
