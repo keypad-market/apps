@@ -135,7 +135,8 @@ class MainActivity : Activity(), TermView.Keys, Shell.Watcher {
             add(R.string.menu_copy, ::copy)
         }
         add(R.string.menu_size, ::size)
-        if (!linux.installed && screens.none { it is SetupView }) add(R.string.setup, ::offerSetup)
+        if (!linux.complete && screens.none { it is SetupView }) add(R.string.setup, ::offerSetup)
+        if (screens.lastOrNull() is SetupView) add(R.string.not_now, ::stopSetup)
         if (!allowed) add(R.string.menu_files, ::askFiles)
         if (Shell.running && screens.isEmpty()) {
             add(R.string.menu_leave, ::leave)
@@ -192,11 +193,15 @@ class MainActivity : Activity(), TermView.Keys, Shell.Watcher {
 
     private var install: Linux.Install? = null
 
-    private fun offerSetup() = show(SetupView(this, ::setUp, ::stopSetup, ::menu))
+    private fun offerSetup() {
+        show(SetupView(this, ::setUp, ::stopSetup, ::menu))
+        if (linux.installed) setUp() // only ssh and git are missing: nothing to ask
+    }
 
     private fun setUp() {
         val view = screens.lastOrNull() as? SetupView ?: return
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+        val fresh = !linux.installed
         install = linux.Install { now ->
             view.install = now
             if (now.problem != null) quiet()
@@ -205,9 +210,11 @@ class MainActivity : Activity(), TermView.Keys, Shell.Watcher {
                 install = null
                 screens.remove(view)
                 frame.removeView(view)
-                // The Android shell from before makes room for the new one.
-                Shell.session?.finishIfRunning()
-                begin()
+                if (fresh) {
+                    // The Android shell from before makes room for the new one.
+                    Shell.session?.finishIfRunning()
+                    begin()
+                }
                 term.requestFocus()
                 tell(this, getString(if (now.withoutPackages) R.string.ready_without else R.string.ready))
             }

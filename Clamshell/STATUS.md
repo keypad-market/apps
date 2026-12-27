@@ -1,7 +1,7 @@
 # Clamshell: status
 
 ## Where we are
-Version 1.0, first version. Published 2026-12-26. The name: a flip phone is a clamshell, and a terminal runs a shell.
+Version 1.1: setting up ssh and git can be tried again, and "not now" can be seen. 1.0 published 2026-12-26. The name: a flip phone is a clamshell, and a terminal runs a shell.
 
 ## Choices
 - Packages: the first of the three ways, Termux's own packages with proot, because it works well: unchanged packages, apt, nothing to rebuild
@@ -16,6 +16,8 @@ Version 1.0, first version. Published 2026-12-26. The name: a flip phone is a cl
 - The second question for risky commands comes when they are picked; the command line itself is never watched
 - SSH hosts are kept in a file for ssh, so scp, sftp and git know them too. There is no field for passwords
 - A command that looks as if it holds a password isn't saved, nor put in bash's history. It is a guess by its form
+- If ssh and git fail to arrive (the network breaks during that step), Menu offers setting up again, and only they are fetched. "Not now" is also in the
+  Menu of the setup screen; in 1.0 the text was too long, and its last line, "Back: not now", was off the screen
 - Letter size 10 to start with: 40 letters in a line
 
 ## Measured on the phone (optimized)
@@ -44,6 +46,9 @@ Version 1.0, first version. Published 2026-12-26. The name: a flip phone is a cl
 ## Store text
 A real terminal for the keypad: bash, ssh, git and thousands of Termux packages, with ready-made commands to pick by number.
 Category: Tools
+
+## Release notes 1.1
+If ssh and git don't arrive, Menu, Set up Linux tools gets just them again. The setup screen shows how to skip it: Back, or Menu, Not now.
 
 ## Release notes 1.0
 A terminal made for number keys. # opens ready-made commands, * the keys your phone doesn't have. Set up the Linux tools (31 MB) for bash, ssh, git, nano and apt.

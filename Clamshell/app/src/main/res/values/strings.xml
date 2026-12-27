@@ -8,6 +8,7 @@
     <string name="ok_open">OK: open</string>
     <string name="ok_line">OK: to the line</string>
     <string name="ok_done">OK: done</string>
+    <string name="not_now">Not now: Android’s shell</string>
     <string name="ok_get">OK: get them</string>
     <string name="ok_retry">OK: try again</string>
     <string name="back_close">Back: close</string>
@@ -44,7 +45,7 @@
     <string name="allow_in_settings">Android doesn’t ask again. You can allow it in Settings, Privacy, Permission manager, Files and media.</string>
 
     <string name="setup">Set up Linux tools</string>
-    <string name="setup_text">Clamshell can get the Linux tools of the Termux project: bash, nano, curl, ssh, git, and thousands of packages with apt.\n\nThis downloads %d MB, then about 15 MB for ssh and git. It takes 200 MB on the phone and a few minutes, best on Wi-Fi.\n\nWithout them you get Android’s own small shell.\n\nBack: not now. It stays in the Menu.</string>
+    <string name="setup_text">Clamshell can get the Linux tools of the Termux project: bash, nano, curl, ssh, git, and thousands of packages with apt.\n\nThis downloads %d MB, then 15 MB for ssh and git: 200 MB on the phone, a few minutes, best on Wi-Fi.\n\nWithout them: Android’s small shell. Back: not now.</string>
     <string name="step_download">Download</string>
     <string name="step_unpack">Unpack</string>
     <string name="step_prepare">Prepare</string>
@@ -56,7 +57,7 @@
     <string name="setup_failed">This didn’t work.</string>
     <string name="stop_setup">Stop? What was downloaded is kept for next time.</string>
     <string name="ready">Ready. Type a command, or press # for a list of them.</string>
-    <string name="ready_without">Ready, but ssh and git didn’t arrive. Later, type: apt install openssh git</string>
+    <string name="ready_without">Ready, but ssh and git didn’t arrive. Try again later: Menu, Set up Linux tools.</string>
     <string name="needs_linux">This needs the Linux tools: Menu, Set up Linux tools.</string>
 
     <string name="commands">Commands</string>

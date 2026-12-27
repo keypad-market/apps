@@ -231,7 +231,7 @@ class SetupView(context: Context, private val start: () -> Unit, private val lat
         if (event.repeatCount > 0) return true
         when (keyCode) {
             KeyEvent.KEYCODE_DPAD_CENTER, KeyEvent.KEYCODE_ENTER -> if (waiting) start()
-            KeyEvent.KEYCODE_BACK -> later()
+            KeyEvent.KEYCODE_BACK, KeyEvent.KEYCODE_DEL -> later()
             KeyEvent.KEYCODE_SOFT_LEFT, KeyEvent.KEYCODE_SOFT_RIGHT, KeyEvent.KEYCODE_MENU -> menu()
             else -> return super.onKeyDown(keyCode, event)
         }

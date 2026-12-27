@@ -25,6 +25,8 @@ class Linux(private val context: Context) {
     private val libs: String = context.applicationInfo.nativeLibraryDir
     val home = File(files, "home").apply { mkdirs() }
     val installed get() = usr.isDirectory
+    /** With ssh and git too: the first packages can fail on their own, then setting up is offered again for them. */
+    val complete get() = installed && File(usr, "bin/git").exists() && File(usr, "bin/ssh").exists()
 
     /** A program and its arguments, to run in Termux's surroundings. [usr] is another place than usual while installing. */
     fun command(vararg program: String, at: File = usr) = arrayOf(

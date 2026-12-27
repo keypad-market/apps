@@ -12,8 +12,8 @@ android {
         applicationId = "io.github.djmcc34.clamshell"
         minSdk = 30
         targetSdk = 29 // as Zip Tie: from 30 on Android hides the files in Download and the other shared folders
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
         manifestPlaceholders["label"] = "Clamshell"
         ndk {
             // The only processor type of the phone this is for.
