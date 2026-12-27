@@ -1,0 +1,11 @@
+<resources>
+    <string name="map_legend">The lamp is you. Brown doors are still closed, white ones lead back.\nL: the Great Lamp.  !: foes you ran from.\nWith the Surveyor, behind doors: ! foes, $ chest, \? something odd, z quiet, - nothing.</string>
+    <string name="lesson_explore">Pick a door with the arrows and open it with OK. Each new room burns 1 oil. Find the Great Lamp before yours is empty.</string>
+    <string name="lesson_fight">Under each foe you see what it will do. All your dice lie open. The yellow hero acts now: left and right pick a die, up and down what to do with it, OK does it. Then the next hero takes one of the dice that are left. A red -2 is the hurt that is coming: guard, or strike the foe down first.</string>
+    <string name="lesson_event">Odd things happen down here. Below each choice you see what the die must show, and who of you is good at it.</string>
+    <string name="lesson_chest">Chests are worth a try. A 1 or 2 is a needle in the finger.</string>
+    <string name="lesson_quiet">Rest when you are hurt, or fill the lamp. Between fights, the menu has bandages and herbs, too.</string>
+    <string name="lesson_gear">Gear stays with one hero. Think of who strikes and who stands in front.</string>
+    <string name="lesson_last">This is the end of a run. In the real Lampworks a keeper sits here. Heal first, from the menu, then go in.</string>
+    <string name="help_text">EXPLORING\nArrows: pick a door\nOK: go through it\n#: walk to the nearest closed door\n\nFIGHTING\nLeft, right: pick a die\nUp, down: what to do with it\nOK: do it\nBack: another target\n\nALWAYS\n1 to 4: show a hero\n*: the dice log\nSoft keys: menu\nBack: leave. Everything is saved, always.\n\nWhile choosing a party, * tells about the selected one.\n\nThe front row can be hit by everybody. The back row strikes 1 less. If the first two have fallen, the others are in front.</string>
+</resources>

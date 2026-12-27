@@ -8,6 +8,11 @@ import android.widget.TextView
 
 private enum class Phase { FIGHT, ROLLING, LAST_CHANCE, CHOICE, OVER }
 
+/** How the last run ended, for the ghost to talk about at home. */
+class Homecoming(val situation: Situation, val rooms: Int)
+
+var homecoming: Homecoming? = null
+
 /** One run through the dungeon. It is saved after every turn; the ghost itself only when the run ends. */
 class DungeonActivity : Activity() {
 
@@ -282,12 +287,14 @@ class DungeonActivity : Activity() {
         // Load again, because time has passed since the run started.
         pet = loadPet()!!.cameHome(roomsCleared, loot, beatBoss)
         savePet(pet)
+        homecoming = Homecoming(if (beatBoss) Situation.BOSS else Situation.HOME, roomsCleared)
         dungeonView.show(pet, null)
         endRun(text)
     }
 
     private fun knockOut() {
         savePet(loadPet()!!.knockedOut())
+        homecoming = Homecoming(Situation.KNOCKOUT, room)
         endRun(getString(R.string.knocked_out, pet.name))
     }
 

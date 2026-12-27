@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu">Menu</string>
+    <string name="type_word">Type a word</string>
+    <string name="home_heading">Today and last looked up</string>
+    <string name="of_the_day">word of the day</string>
+    <string name="base_form">base form</string>
+    <string name="spelling">spelling?</string>
+    <string name="did_you_mean">Did you mean</string>
+    <string name="not_found">Not found. Try another spelling.</string>
+    <string name="ok_open">OK: open</string>
+    <string name="down_list">Down: the list</string>
+    <string name="nothing" />
+    <string name="ok_word">OK: %s</string>
+    <string name="star_save">* save</string>
+    <string name="star_saved">★ saved</string>
+
+    <string name="via">%1$s: a form of %2$s</string>
+    <string name="form_of">Form of</string>
+    <string name="see_also">See also</string>
+    <string name="synonyms">Same:</string>
+    <string name="antonyms">Opposite:</string>
+    <string name="similar">Similar:</string>
+    <string name="no_article">There is no article about “%s”.</string>
+    <string name="same_word">You are already reading about “%s”.</string>
+
+    <string name="search">Search</string>
+    <string name="word_of_the_day">Word of the day</string>
+    <string name="history">History</string>
+    <string name="favorites">Favorites</string>
+    <string name="favorite">Save as favorite</string>
+    <string name="unfavorite">Remove from favorites</string>
+    <string name="no_history">No words yet</string>
+    <string name="no_favorites">* saves a word here</string>
+    <string name="remove">Remove this word</string>
+    <string name="remove_question">Remove “%s” from this list?</string>
+    <string name="clear_history">Clear the history</string>
+    <string name="clear_question">Clear the whole history? Favorites stay.</string>
+    <string name="not_saved">This couldn’t be saved. Is the phone full?</string>
+    <string name="licenses">Licenses</string>
+    <string name="help">Help</string>
+    <string name="help_text">SEARCH\nType a word. OK opens the first one, Down goes to the list. Back erases.\n\nARTICLE\nArrows: choose a word\nOK: look that word up\n2 and 8: a page up or down\n*: save as favorite\n#: new search\nBack: where you were\n\nIN A LIST\n#: remove the word\n\nEverything is on the phone. The app never goes online.</string>
+</resources>

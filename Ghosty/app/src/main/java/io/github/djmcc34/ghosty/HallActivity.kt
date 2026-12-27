@@ -59,6 +59,6 @@ class HallActivity : Activity() {
         findViewById<TextView>(R.id.hall_title).text =
             getString(R.string.hall_title, index + 1, hall.size)
         findViewById<TextView>(R.id.hall_details).text =
-            getString(R.string.hall_details, pet.name, kind, pet.ageInDays(retiredAt), pet.wins)
+            getString(R.string.hall_details, pet.name, kind, pet.ageInDays(retiredAt), pet.wins, pet.favorite.label)
     }
 }

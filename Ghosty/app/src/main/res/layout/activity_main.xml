@@ -52,6 +52,22 @@
             android:progressTint="@color/happiness" />
     </LinearLayout>
 
+    <!-- Always takes its place, so the ghost does not jump when it speaks. -->
+    <TextView
+        android:id="@+id/speech"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="6dp"
+        android:layout_marginTop="4dp"
+        android:accessibilityLiveRegion="polite"
+        android:background="@drawable/speech_background"
+        android:gravity="center"
+        android:lines="2"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="2dp"
+        android:textSize="@dimen/speech_text"
+        android:visibility="invisible" />
+
     <io.github.djmcc34.ghosty.GhostView
         android:id="@+id/ghost"
         android:layout_width="match_parent"

@@ -1,0 +1,9 @@
+# id | name | health | strike | own move | what it says about the class
+smith | Smith | 10 | 0 | Break | Break, with a 5 or 6: 3 through armor, and the armor is gone.
+door | Doorkeeper | 12 | 0 | Hold | Guards 1 better. Hold: everybody blocks half the die, rounded up.
+wick | Wick | 9 | 0 | Flare | Flare burns 1 oil: half the die, rounded up, and 1 more, to all foes. Brings 3 oil.
+mender | Mender | 9 | 0 | Bind | Bind, for 1 of 6 herbs: heals half the die, rounded up, and 2 more. A 6 raises the fallen.
+sling | Slinger | 7 | 0 | Trick | Strikes as well from the back. Trick, with an odd die: 1 through armor, and its blows are 1 weaker.
+lock | Locksmith | 8 | 0 | Slip | Slip, with a 1 or 2: 2 through armor. Good with chests and traps.
+ring | Ringer | 11 | 0 | Toll | Toll rolls the other dice again, and all blows are 1 weaker.
+survey | Surveyor | 9 | 0 | Point | Point, with 2 or more: 1 through armor, and each later blow at that foe does 1 more. Sees what is behind doors.

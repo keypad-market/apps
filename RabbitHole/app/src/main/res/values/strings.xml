@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu">Menu</string>
+    <string name="type_here">Search: %s</string>
+    <string name="ok_open">OK: open</string>
+    <string name="down_list">Down: the list</string>
+    <string name="searching">Searching…</string>
+    <string name="random">Random article</string>
+    <string name="random_note">Somewhere down the hole</string>
+    <string name="read_before">Read before</string>
+    <string name="everywhere">Search in all texts</string>
+    <string name="everywhere_note">for “%s”</string>
+    <string name="no_title">No article starts like this</string>
+    <string name="nothing_found">Nothing found</string>
+    <string name="found_in_text">Found in the text of</string>
+
+    <string name="loading">Loading…</string>
+    <string name="missing">There is no such article in this language.</string>
+    <string name="busy">Wikipedia is busy. Try again in %d seconds.</string>
+    <string name="slow">The connection is too slow. Try again later.</string>
+    <string name="unsafe">No safe connection. Is the date of the phone right? Some Wi-Fi networks want you to sign in first.</string>
+    <string name="bad_answer">Wikipedia gave an answer that this app doesn’t understand (%s).</string>
+    <string name="too_big">This article is too big for this phone.</string>
+    <string name="offline">No connection. Saved articles can still be read: Menu, Saved articles.</string>
+    <string name="only_notes">Only notes and references. They are left out here.</string>
+    <string name="picture">Picture</string>
+
+    <string name="pick_link">◀ ▶ links</string>
+    <string name="try_again">Try again</string>
+    <string name="ok_again">OK: try again</string>
+    <string name="ok_picture">OK: see picture</string>
+    <string name="ok_web">OK: web page</string>
+    <string name="ok_to">OK: %s</string>
+    <string name="web_question">Open this in the browser?\n%s</string>
+    <string name="no_browser">There is no browser on this phone.</string>
+    <string name="no_place">This place isn’t shown in the app.</string>
+
+    <string name="source_title">Source</string>
+    <string name="source_name">Wikipedia, the free encyclopedia</string>
+    <string name="source_history">the authors</string>
+    <string name="source_license">CC BY-SA 4.0</string>
+    <string name="source">From %1$s: %2$s. Written by %3$s of this article. License: %4$s. Changed: references, some tables and other parts are left out. Loaded %5$s.</string>
+    <string name="source_saved">This is the copy saved on this phone.</string>
+
+    <string name="search">Search</string>
+    <string name="contents">Contents</string>
+    <string name="no_contents">This article has no headings</string>
+    <string name="save">Save for offline</string>
+    <string name="unsave">Remove the saved copy</string>
+    <string name="saving">saving…</string>
+    <string name="saved_mark">★ saved</string>
+    <string name="not_saved">“%1$s” couldn’t be saved. %2$s</string>
+    <string name="phone_full">This couldn’t be saved. Is the phone full?</string>
+    <string name="saved">Saved articles</string>
+    <string name="no_saved">Menu, Save for offline</string>
+    <string name="remove">Remove from this list</string>
+    <string name="remove_question">Remove the saved copy of “%s”?</string>
+    <string name="history">History</string>
+    <string name="no_history">Nothing read yet</string>
+    <string name="clear_history">Clear the history</string>
+    <string name="clear_question">Clear the whole history? Saved articles stay.</string>
+    <string name="language">Language</string>
+    <string name="chosen">NOW</string>
+    <string name="clear_cache">Clear the cache (%.1f MB)</string>
+    <string name="cache_question">Clear the cache? Saved articles stay.</string>
+    <string name="about">About and licenses</string>
+    <string name="help">Help</string>
+    <string name="help_text">SEARCH\nType a title. OK opens the first one, Down goes to the list. Back erases.\n\nARTICLE\nUp and Down: scroll\n2 and 8: a page up or down\nLeft and Right: go to a link or picture\nOK: open it\n#: contents\n*: size of the text\nBack: where you were\n\nLISTS\n#: remove a line\nIn Language, 2 to 9 go to a letter.\n\nOFFLINE\nMenu, Save for offline keeps an article on the phone, without its pictures. Articles you read in the last day open without loading them again.</string>
+</resources>

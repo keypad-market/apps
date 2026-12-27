@@ -1,0 +1,26 @@
+# name | tier (4 = keeper of the lamp) | how many | health | armor | what they do, one of these each round | first words
+# F3 strike somebody in front for 3, B back, A all, R anybody; O drink oil; H heal the most hurt foe; W wind up: the next blow does 3 more;
+# D dim: one die of the next round becomes a 1; C call one more of its kind
+Soot rat | 1 | 2-3 | 3 | 0 | F2 F2 R1 B1 | Soot rats spill out of a broken pipe.
+Lamp moth | 1 | 2-3 | 2 | 0 | O1 R1 R2 | Pale moths, as big as hats. They want the lamp.
+Cellar crab | 1 | 1-2 | 4 | 1 | F2 F3 W | Something you took for a paving stone gets up.
+Wax boy | 1 | 2-2 | 4 | 0 | F2 H1 R1 | Two small figures of wax, still warm.
+Coal imp | 1 | 1-1 | 7 | 0 | F3 R2 W | It sits on the coal heap like a king.
+Drip | 1 | 3-3 | 2 | 0 | R1 R1 F2 | Three drops from the ceiling don't fall. They look around.
+Rust hound | 2 | 1-2 | 7 | 1 | F3 F4 B2 | You hear the chain first, then the hound.
+Blind singer | 2 | 2-2 | 5 | 0 | A1 D B2 | Two voices, no faces. The song makes your hands slow.
+Ash widow | 2 | 1-1 | 11 | 0 | B3 A2 H2 F3 | A woman of ash sweeps the floor. She stops sweeping.
+Pipe eel | 2 | 1-2 | 6 | 0 | B3 R3 W | The pipes along the wall begin to move.
+Tin watchman | 2 | 1-2 | 6 | 2 | F3 F3 W | Tin watchmen, wound up a hundred years ago. Still on duty.
+Oil leech | 2 | 2-3 | 4 | 0 | O1 F2 R2 | Fat leeches hang where the oil once dripped.
+Cinder crow | 2 | 2-3 | 4 | 0 | B2 B2 R2 C | Crows with eyes like coals. Where there is one there are more.
+Glass eater | 3 | 1-1 | 16 | 1 | F5 A2 W H2 | It chews on lamp glass, slowly, and turns its head.
+Night porter | 3 | 1-1 | 14 | 2 | F4 F5 B3 D | "Nobody goes down after hours," says the night porter.
+Choir of soot | 3 | 3-3 | 5 | 0 | A1 D R2 H2 | A whole choir of soot takes a breath.
+Furnace twin | 3 | 2-2 | 9 | 1 | F4 A1 W B3 | The furnace door opens. The other furnace door opens too.
+Marsh lantern | 3 | 2-3 | 6 | 0 | O1 B3 R3 D | Friendly lights beckon you to follow. Don't.
+Iron nurse | 3 | 1-1 | 15 | 1 | F4 H3 B4 A2 | The iron nurse has many arms, and a needle in each.
+Hollow miner | 3 | 2-3 | 7 | 1 | F3 F4 W C | Miners who never went home. Their lamps are black.
+The Snuffer | 4 | 1-1 | 47 | 1 | F5 A2 O2 D B5 W | A long man with a long pole. He puts out lamps. It is his work, and he is good at it.
+Mother Soot | 4 | 1-1 | 47 | 0 | A2 H4 B4 F4 A2 D | She fills the hall up to the roof. "You are letting the light in," she says.
+The Last Clerk | 4 | 1-1 | 42 | 2 | F4 R4 F6 W A2 O1 | He has written down every lamp that went out. Yours is the next line in his book.

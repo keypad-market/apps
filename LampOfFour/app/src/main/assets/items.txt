@@ -1,0 +1,18 @@
+# Used up: id | name | text
+oil | Oil flask | 4 oil for the lamp.
+bandage | Bandage | Heals 4.
+tonic | Smelling salts | Raises a fallen hero with 4 health.
+smoke | Smoke jar | Away from a fight at once.
+fire | Fire pot | 3 to all foes, through armor.
+chalk | Lucky chalk | All dice that are left become a 5.
+salt | Bag of salt | One foe does nothing this round.
+# Gear: id | name | text
+pick* | Iron pick | Strikes 1 harder.
+spear* | Boat hook | Strikes 1 harder, and as well from the back.
+coat* | Leather coat | The first hurt of each round is 1 less.
+boots* | Felt boots | 3 more health.
+thorn* | Glass thorn | Strikes go through armor.
+mirror* | Pocket mirror | Guards also cover the hero beside.
+bell* | Small bell | In the first round, a 1 or 2 counts as a 4.
+wool* | Red wool | Heals 1 after every fight.
+gloves* | Baker's gloves | The own move is 1 stronger.

@@ -1,0 +1,33 @@
+The Great Lamp under the town has gone out. Four people go down to light it again.
+
+THE LAMP
+Your own lamp starts with 15 oil and holds 18. Each new room burns 1. When it is empty, all blows are 1 harder, and each new room costs the first hero 1 health.
+
+ROOMS
+Behind a door: foes, a chest, something odd, a quiet place, or nothing. The Great Lamp is somewhere behind the 14th to the 18th room, and you rest before you go in.
+
+A ROUND
+Foes show what they will do. A die is rolled for each hero who stands. From 1 to 4, each hero takes one of the dice that are left:
+Strike: half the die, rounded down. 1 less from behind.
+Guard: blocks half the die, rounded up, this round.
+Their own thing: see 1 to 4.
+An item: spends the lowest die.
+Then the foes do what they showed.
+
+ARMOR
+Takes its number off every blow, unless the blow goes through armor.
+
+LONG FIGHTS
+From round 7 on, each round hits 1 harder than the one before.
+
+FALLING
+Who has no health left falls, and gets up with 1 after a won fight. When all four have fallen the run is over.
+
+FLEEING
+Before the first hero acts: a 4 or more, else the foes act first. It costs 1 oil. The foes stay where they are, and stay hurt.
+
+THE KEEPER
+One of three. Below half its health it does two things a round.
+
+EMBERS
+1 for each won fight, more for the Great Lamp. Each of the four gets them all. They buy levels. Nobody dies for good. After a win you can go deeper.

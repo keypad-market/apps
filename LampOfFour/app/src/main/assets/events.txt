@@ -1,0 +1,168 @@
+# An event: a line with # and its name, its text, and 2 or 3 choices:
+# > what you do | who is good at it, or - | roll this or more, 0 for no roll | what happens then : text | what happens else : text
+# What can happen: oil+3 heal+2 (all) hurt+2 (one hero) hurtall+1 item gear ember+1 fight herb+2 mend (one hero whole) none.
+
+# The cold well
+A rope goes down into black water. Something glints below.
+> Climb down | lock | 4 | gear : Under the water hangs a bundle, tied with care. | hurt+3 : The rope was older than it looked.
+> Lower the lamp to look | - | 0 | item oil-1 : A shelf in the wall, and something on it. | none : -
+> Leave it | - | 0 | none : Wells keep what they have. | none : -
+
+# The bell rope
+A rope hangs from a hole in the ceiling. Far above, a bell.
+> Pull it | ring | 5 | ember+2 : One clear tone. The dark steps back. | fight : One tone. And then steps.
+> Cut the rope and take it | - | 0 | item : Good rope, and something was tied to it. | none : -
+
+# The sleeping stoker
+A man sleeps beside a cold furnace. His hands are black to the elbows.
+> Wake him | mender | 4 | oil+4 : "Take the good oil," he mumbles. "Behind the third brick." | hurt+2 : He wakes up swinging.
+> Look behind the bricks yourself | lock | 5 | oil+4 : The third brick is loose. | none : Bricks, and behind them bricks.
+> Let him sleep | - | 0 | heal+1 : You sit for a while. It is a good silence. | none : -
+
+# The wall of names
+Everybody who kept the Great Lamp is carved here. There is room for more.
+> Read them aloud | ring | 4 | ember+2 : With each name the lamp burns a bit brighter. | none : You stop at a name you know.
+> Carve yours | smith | 4 | heal+3 : It looks right there. | hurt+1 : The chisel slips.
+
+# The flooded stairs
+The water stands up to your chest, and the lamp has to stay dry.
+> Carry the lamp high and wade | door | 4 | item : A crate floats by, just within reach. | oil-2 : Somebody stumbles. The flame hisses.
+> Walk around | - | 0 | oil-1 : It is a long way around. | none : -
+
+# The honest merchant
+"A good sip of oil for whatever I have in this sack," says a voice behind a blanket.
+> Trade | - | 0 | gear oil-3 : The sack is heavy. The blanket is empty. | none : -
+> Pull the blanket away | lock | 5 | item item : Nobody. Only two crates and a very good echo. | fight : "That," says the voice, "was not honest."
+> Walk on | - | 0 | none : "Your loss," says the blanket. | none : -
+
+# The narrow crack
+There is light behind the wall, or something that looks like it.
+> Squeeze through | survey | 4 | item ember+1 : An old store room. Dust, and treasure for people like you. | hurt+2 : You get stuck, and unstuck, but not whole.
+> Break the wall | smith | 5 | gear : The whole wall comes down, tools and all. | hurtall+1 : The whole wall comes down.
+> Leave it | - | 0 | none : It was probably a mushroom. | none : -
+
+# The mushroom garden
+Somebody has planted mushrooms in rows, with little signs you can't read.
+> Eat the blue ones | mender | 4 | heal+3 : They taste of rain. Everybody feels better. | hurtall+1 : They taste of soap.
+> Pick some for later | mender | 0 | item : They dry well. | none : -
+
+# The two doors
+One door is hot to the touch, the other is cold.
+> The hot one | wick | 4 | oil+3 : A pilot flame, still burning after all these years, and its supply. | hurt+2 : Steam.
+> The cold one | - | 3 | item : A larder. Not everything in it has gone bad. | hurt+2 : The cold bites.
+
+# The lost child
+A child sits on the floor and draws lamps with chalk. "Are you the four?" it asks.
+> Say yes | - | 0 | ember+1 heal+1 : "Then I can go home," it says, and is gone. The chalk is still warm. | none : -
+> Ask for the chalk | - | 4 | item : "You will need it more than me." | none : It hides the chalk behind its back.
+
+# The gap
+The floor is gone. An iron beam goes across.
+> Balance over it | sling | 4 | item : On the other side stands a tool box that nobody could come back for. | hurt+3 : You catch the edge with one hand.
+> Throw a line and swing | sling | 5 | gear : You land beside a dead man's pack. He had good taste. | hurt+2 : The line holds. The wall doesn't move either.
+> Go back a little and around | - | 0 | oil-1 : Safe and slow. | none : -
+
+# The oil thief
+Something small runs off with a flask. Yours?
+> Run after it | survey | 4 | oil+4 : You find its nest. It had a lot of flasks. | oil-1 : It knows these halls better than you.
+> Throw something | sling | 4 | item : It drops the flask, and something else. | none : You hit a pipe. The pipe doesn't care.
+
+# The old alarm
+Four levers and a sign: ONLY IN AN EMERGENCY.
+> Pull all four at once | - | 4 | ember+3 : Far away, for a moment, all lamps burn. | fight : Far away, something wakes up. It isn't far away for long.
+> Take the brass handles | lock | 3 | item : Brass is brass. | hurt+1 : They were greased with something nasty.
+
+# The crying pipe
+A pipe on the wall sobs quietly.
+> Mend it | smith | 4 | heal+2 : The sobbing stops. Warm water, too. | hurt+2 : The warm water is boiling.
+> Sing to it | ring | 4 | ember+2 : It hums along. | none : It cries louder. Everybody is a critic.
+
+# The card table
+Three skeletons at a table, cards in hand. The fourth chair is free.
+> Play a hand | - | 4 | item ember+1 : They bow, push the pot over, and fall apart. | hurt+2 : They win. They take it out of your arm.
+> Look at their cards first | lock | 3 | item : Two of them were cheating. | fight : Nobody likes a cheat. They call for friends.
+> Leave them to it | - | 0 | none : The game has waited this long. | none : -
+
+# The mirror hall
+In the mirrors walk four people with a brighter lamp.
+> Wave to them | - | 0 | heal+1 : They wave back. One of them winks. | none : -
+> Reach into the glass | survey | 5 | gear : A hand gives you something, and lets go. | hurt+2 : A hand takes hold, and doesn't let go at once.
+> Break a mirror | - | 3 | item : Behind it is a cupboard. | hurtall+1 : Glass everywhere.
+
+# The leaking barrel
+A barrel of lamp oil, nearly empty. The floor around it is slippery and black.
+> Scoop up what is there | wick | 3 | oil+4 : Dirty, but it burns. | hurt+2 : You slip.
+> Take it all, floor and rags too | wick | 5 | oil+7 : Every last drop. | oil-1 hurt+1 : A spark. You put it out with your coat.
+
+# The locked cage
+A cage hangs from a chain. Inside, a pack. The key is in the pack.
+> Pick the lock | lock | 4 | gear : Click. | hurt+1 : The lock picks back.
+> Bring down the chain | smith | 5 | gear : It comes down with a crash, but it comes down. | hurt+3 : It comes down on you.
+> Leave it | - | 0 | none : Somebody had a strange sense of humor. | none : -
+
+# The quiet clock
+A clock without hands. It ticks when nobody speaks.
+> Wind it up | - | 0 | mend oil-1 : An hour passes in a moment. One of you looks years younger. | none : -
+> Listen for an hour | - | 4 | heal+2 : You had forgotten how tired you were. | oil-2 : You had forgotten the lamp.
+
+# The tar pit
+Black tar, and a hand sticking out. It gives a thumbs up.
+> Pull | door | 4 | ember+2 item : "Took you long enough," says the tar man, and pays. | hurt+2 : It pulls back.
+> Shake hands and go | - | 0 | none : Firm. Friendly. Sticky. | none : -
+
+# The kitchen
+A long table, set for four. The soup is hot.
+> Sit down and eat | - | 4 | heal+4 : You don't ask who cooked. | fight : The cook comes in. You are the last course.
+> Take the silver | lock | 3 | item : Good spoons, and a pocket knife. | fight : The cook counts the spoons.
+
+# The echo
+"Who is there?" shouts the hall before you have said anything.
+> Say your names | ring | 3 | ember+2 : It repeats them slowly, like something to remember. | none : It gets them wrong.
+> Say somebody else's | - | 4 | item : "Then this is for you," it says, and something drops. | fight : "We know him," says the hall. "He owes us."
+
+# The spider's shop
+A web, and in it neatly wrapped parcels with prices on them.
+> Cut one down | sling | 4 | item : Paid in full, with a stone. | hurt+2 : The shopkeeper is quick.
+> Burn the web | wick | 4 | item item oil-1 : Everything must go. | hurtall+1 : It burns faster than you run.
+> Only look | - | 0 | none : Everything is a little too expensive. | none : -
+
+# The guard's post
+A dry room with a bunk, a stove, and a list of rules on the wall.
+> Rest by the stove | - | 0 | heal+3 oil-1 : Rule 4: whoever is tired is no use to anybody. | none : -
+> Search the locker | lock | 4 | gear : Rule 9: a guard's locker is private. | item : Only socks. In the socks, something.
+
+# The wounded hound
+A rust hound lies on its side and growls without much belief in it.
+> Bind its leg | mender | 4 | ember+3 : It leans against you, all forty rusty kilos. | hurt+3 : It didn't understand.
+> Give it something to eat | - | 0 | ember+1 none : It eats, and lets you pass. | none : -
+
+# The loose floor
+The floor sounds hollow at one place.
+> Dig | survey | 3 | item : A tin box. Somebody's savings. | hurt+2 : The floor was the ceiling of something.
+> Jump on it | door | 5 | gear item : You fall one floor and land on treasure. | hurt+3 : You fall one floor and land.
+> Step around it | - | 0 | none : Very sensible. | none : -
+
+# The painter
+Somebody is painting the wall black, bit by bit. He doesn't turn around.
+> Take the brush away | door | 4 | ember+2 : He looks at his hands as if they were new, and goes upstairs. | fight : He turns around.
+> Paint a window | - | 4 | heal+2 : For a moment there is a bit of sun in it. | none : It looks like a door. You don't like it.
+
+# The rope bridge
+Halfway across, the bridge begins to sway. The lamp swings.
+> Hold on to the lamp | - | 0 | hurt+2 : The lamp is safe. Your shoulder isn't. | none : -
+> Hold on to each other | door | 4 | ember+1 : Four is a good number. | oil-3 : Four is a good number, but you had five hands' worth to hold.
+
+# The shrine of small lights
+Hundreds of burnt-down candles, and one that still burns.
+> Give it some oil | - | 0 | ember+2 oil-2 : All of them light up, one after the other. | none : -
+> Take the candle | - | 4 | oil+3 : It burns on in your lamp. | hurtall+1 : It goes out, and it gets very cold.
+
+# The deep breath
+The air down here is bad. There is a valve on the wall, stuck.
+> Turn it | smith | 4 | heal+3 : Fresh air, from who knows where. | hurt+1 : It breaks off in your hand.
+> Hold your breath and hurry | - | 4 | none : You are through. | hurtall+1 : It is longer than you thought.
+
+# The letter
+A letter lies on the floor. It is addressed to you.
+> Read it | - | 0 | ember+1 : "You will do well," it says, in your own handwriting. | none : -
+> Burn it | - | 4 | oil+2 : It burns longer than paper should. | fight : Something reads it by the light of the fire.

@@ -1,0 +1,479 @@
+# What the ghost says. Lines that start with # are notes.
+#
+# == situation, condition, condition      the lines below it are for that moment
+# Situations: hello, idle, ask, sleep, fed, full, won, lost, home, boss, knockout, wear
+#   won and lost are about you, in hide and seek. home, boss and knockout are after the dungeon.
+# Conditions, which must all be true:
+#   happy okay sad, baby kid adult, angel imp (adults only), morning afternoon evening night,
+#   hungry, bored, champion (has beaten a boss), dressed, scarf witch_hat crown cape
+#   favorite (only with fed: it is eating its favorite candle)
+# Blanks: {name} {favorite} {days} {rooms}, {food} with fed, {item} with wear or dressed
+# A line may take two rows on the screen, about 65 letters. LinesTest and LinesFitTest check all of this.
+#
+# Under "ask" every line is a question with 2 or 3 answers:   > button | change in happiness | what the ghost says then
+#
+# Its character: small, polite, and sure that it is terrifying. Loves candles, collects facts, respects furniture.
+# Never says that you were away too long, and never anything sad about dying.
+
+== hello
+Oh good, it's you. I had my scary face on for nothing.
+You're here! I just tidied the fog.
+Boo. That was the short version.
+Welcome back. The furniture says hello.
+Ah, my favorite person with thumbs.
+There you are! I was practicing my floating.
+Hello! I have thought of three new noises.
+You opened the phone! I love that part.
+Hi. I was just haunting this corner. It's haunted now.
+Perfect timing. I was about to do something impressive.
+Hello, you. All quiet here, thanks to me.
+Good, a witness! Watch me hover.
+Welcome! Please mind the ectoplasm.
+Hello! Today I'm 10% more mysterious.
+
+== hello, morning
+Good morning! I already scared the sunrise. It came anyway.
+Morning! Your hair looks haunted. I mean that nicely.
+Good morning. I had a dream about a very tall candle.
+
+== hello, afternoon
+Good afternoon. The light is terrible for haunting.
+Hello! I'm on my afternoon hover.
+Good afternoon. I scared a sock earlier. It's fine now.
+
+== hello, evening
+Good evening. I've been wanting to say that in a deep voice.
+Evening! Finally, some decent shadows.
+Good evening. The dark is nearly ready.
+
+== hello, baby
+You! You're the one from outside the egg!
+Hi! I have a face now!
+Boo? Did I do it right?
+
+== hello, kid
+Hi! Guess who can almost go through walls?
+You're here! I made up a new word. It's "spoomf".
+Hello! Quick, look scared, I'm practicing.
+
+== hello, adult
+Hello again. I'm {days} old and still not a bedsheet.
+Hello. {name}, at your service. Mostly.
+
+== hello, angel
+Welcome. I polished the moonlight for you.
+Hello! I left the last good shadow for you.
+
+== hello, imp
+Hello! Nothing is missing. Don't count the spoons.
+Oh, hi! That noise was already there.
+
+== hello, sad
+Hello! I'm a bit see-through today. It's a look.
+You're here. The room just got warmer. I checked.
+Hi! I was saving my last wobble for you.
+
+== idle
+Did you know? Chairs have legs but never go anywhere.
+I counted to a hundred. Then I counted back, to be safe.
+I've been practicing my echo. Echo. Echo.
+A moth looked at me today. We are friends now.
+I can hold my breath forever. It's not a big thing.
+If you hear a creak, that's me working.
+I once stared at a clock until it struck. I won.
+Doors are just walls that gave up.
+I tried to pick up a spoon. The spoon won.
+Do you think the fridge light knows?
+My shadow is late again.
+I'm not lost. I'm haunting in a circle.
+A curtain waved at me. I waved back. We have an understanding.
+Fun fact: I'm made of 90% mist and 10% opinions.
+I'm writing a book. It's called "Boo". It's short.
+I respect the vacuum cleaner. From very far away.
+The stairs and I are not speaking.
+Sometimes I go "ooo" just for me.
+I did a perfect float while you blinked.
+Bats sleep upside down. Show-offs.
+I asked the mirror for advice. Nobody there.
+I like you. Don't tell the wallpaper.
+Today I learned that socks travel alone.
+I'd shake your hand, but you'd need a towel.
+Being spooky is mostly good posture.
+If I had pockets, there'd be string in them.
+The lamp blinked first.
+I wrote my name in dust: {name}. Very elegant.
+Somewhere, a candle is thinking of me.
+I have a plan. It has a candle in it.
+My favorite number is boo.
+I tried to be invisible. Did it work? Hello?
+Rain is just the sky haunting downward.
+You look like someone who respects a good cobweb.
+I know every knock-knock joke. I don't need the door.
+Between us: a {favorite} is the best one. It's not close.
+I would share my {favorite} with you. A little of it.
+If anyone asks, I'm two meters tall.
+
+== idle, happy
+I feel so solid today! Look! Opaque!
+I'm so happy I could rattle something.
+Everything is excellent. Even the carpet.
+I did a loop. A small one. For joy.
+Today gets nine out of ten bats.
+I feel shiny. Can ghosts be shiny? I am.
+
+== idle, okay
+I'm fine. Medium fine. A solid fog.
+Not bad today. Six bats out of ten.
+I could float higher. I'm saving it.
+
+== idle, sad
+Feeling a bit misty. It passes. Mist does that.
+I'm on my dimmest setting. Cozy, really.
+A quiet day. I'm haunting in lower case.
+I'm a small cloud today. You're good at clouds.
+
+== idle, hungry
+My stomach said "ooo". That's usually my line.
+Do you smell candle? I'd like to smell candle.
+I'm thinking about wax. No reason.
+
+== idle, bored
+I have named all the dust. Shall we play?
+I'm very ready to hide somewhere. Just saying.
+I found two good tombstones for hiding.
+
+== idle, baby
+What's that? And that? And that? Oh, my hand.
+I'm new! Is it always this three-dimensional?
+I said "boo" and scared myself.
+Is the moon also a ghost? It looks like family.
+I grew a bit. Look. No, here.
+The egg was smaller inside.
+I have one tooth. It's a secret where.
+Big word I know: "ectoplasm". Big word I like: "wax".
+
+== idle, kid
+I can go through a wall! A paper one. With a hole in it.
+When I grow up I want to be a lighthouse.
+I'm practicing my moan. "Moooo." No, that's a cow.
+Dare me to look under the bed. I live there.
+I drew a map of the room. It's mostly me.
+My bedsheet costume was too obvious.
+I scared a spoon. It rang and everything.
+I'm {days} old. That's a lot in bats.
+
+== idle, adult
+I'm a grown ghost now. I float with purpose.
+I've been thinking about curtains. Professionally.
+At my age, one enjoys a well-made door.
+I read a whole newspaper through the back.
+{days} old, and I still can't fold myself.
+I remember when this shelf was just a plank.
+
+== idle, angel
+I warmed up the cold spot. It seemed only fair.
+I moaned very quietly, so nobody would wake.
+I helped a spider with her corners today.
+I put the shadows back where I found them.
+I said sorry to a door I went through.
+Someone has to be nice to the cellar.
+
+== idle, imp
+I didn't do it. Also, what are we talking about?
+I turned one sock inside out. Tomorrow, the other.
+I hid something. Now I also can't find it.
+I moved your chair by one millimeter. Feel it?
+I taught the parrot next door to say "boo".
+My plan is flawless. I just need a goose.
+
+== idle, morning
+Morning light goes right through me. Tickles.
+I'm more of a midnight person, but good morning.
+The birds are loud. Do they have a permit?
+
+== idle, afternoon
+Afternoons are just mornings with more dust.
+There's a sunbeam. I'm in it. I can't tell.
+Haunting by daylight is mostly for practice.
+
+== idle, evening
+The shadows are getting long. Lovely work, everyone.
+Evening is when I look my best. Dim.
+Soon it's dark. I should warm up my "ooo".
+
+== idle, dressed
+I look very good in this {item}. The mirror disagrees.
+Does the {item} make me look taller?
+I found this {item} myself. In a dungeon. Casually.
+I bow, and the {item} bows a bit later.
+
+== idle, champion
+Did I mention that I beat a boss? I will again.
+Bosses are just big people having a bad day.
+Somewhere a boss is telling people about me.
+
+== sleep
+Zzz... no, after you, mister bat... zzz
+Zzz... that's not my sheet... zzz
+Zzz... five more centuries... zzz
+Zzz... mmm... {favorite}... zzz
+Zzz... boo... excuse me... zzz
+Zzz... left tombstone... no, right... zzz
+Zzz... who knitted this fog... zzz
+Zzz... the spoon... it moved... zzz
+Zzz... I'm the captain of this sofa... zzz
+Zzz... tiny stairs... so many... zzz
+Zzz... thank you, I'm hovering... zzz
+Zzz... hello, moon... you too... zzz
+
+== fed
+Mmm, {food}! Notes of wick.
+A {food}! You know me so well.
+Delicious. The {food} was very bright.
+Thank you! I'll glow for hours.
+Crunchy on the outside, wax on the inside.
+{food}, my compliments to the matchbox.
+Nom. That's ghost for "thank you".
+I ate it in one flicker!
+Lovely. I can feel it in my hem.
+Warm! It goes all the way down. I think.
+A {food}. Smoky, with a hint of ceiling.
+That one tickled. Do it again sometime.
+
+== fed, favorite
+A {food}! My favorite! You remembered!
+Is that... a {food}? Oh, today is a good day!
+My favorite! I'm eating it slowly. Done!
+{food}! I would like to marry this candle.
+Best. Candle. Ever. I shall hum about it.
+Everyone hush. This is a {food}.
+The {food}! Hold me. You can't. But still.
+My favorite! I just did a tiny spin. Did you see?
+
+== fed, hungry
+Oh, that hits the spot. I have a spot now!
+Wax! Glorious wax!
+I can feel my edges again. Thank you!
+
+== fed, baby
+Hot! Good! More hot!
+I ate the light! Where did it go?
+
+== fed, kid
+Can I eat the holder too? No? Just asking.
+I bet I can burp a smoke ring. Watch. Almost.
+
+== fed, angel
+Thank you. I saved you the warm bit of air.
+So kind of you. I'll do the dishes. I'll try.
+
+== fed, imp
+Yum! I had another one behind your back. Joking!
+Tasty. The evidence is gone.
+
+== full
+No thank you, I'm full up to the eyebrows.
+One more candle and I'm a chandelier.
+Full! I'm practically a lamp.
+I couldn't. Well... no. I couldn't.
+Too kind, but I'm stuffed with light.
+Save it for later. I'll remember where it is.
+If I eat now, I'll go off like a firework.
+No room! I even checked my sleeves.
+I'm so full that I cast a shadow.
+
+== won
+You found me! Was it the glowing?
+Again you win. Do you have ghost glasses?
+Found! I was thinking too loudly.
+Well spotted! I'll blame the tombstone.
+You're good at this. Suspiciously good.
+Found me! I giggled, didn't I?
+Correct! I was the one floating.
+You win! Somersault time!
+How? I was being so stone!
+Eagle eyes! I respect that.
+
+== won, kid
+Aww, found! Next time I'll hide in the letter Q.
+
+== won, imp
+You peeked. I'd have peeked too. Well done.
+
+== won, angel
+Beautifully guessed. I'm proud of us both.
+
+== lost
+Other side! I'm basically the wind.
+Hee hee! You asked the wrong stone.
+Not there! That one is just a stone. Lovely, though.
+Missed me! I'm very thin from the side.
+Over here! Good guess, wrong universe.
+Nope! But you looked at that stone very well.
+Surprise! I was also surprised.
+Wrong stone! It's flattered, though.
+Almost! There were only two. You were so close.
+Hidden like a professional! Shall we go again?
+
+== lost, baby
+I hided! I hided so good!
+
+== lost, imp
+I switched stones. You can't prove it.
+
+== lost, angel
+Oh, I nearly waved, to help. Next time!
+
+== home
+We made it! {rooms}, and I only screamed twice.
+Home again! My knees are shaking. I don't have knees.
+{rooms}! I'll be signing autographs by the lamp.
+Did you see me in there? I was a storm!
+Home! I'd like to sit down. How does one sit?
+What a trip. The decor down there is so dated.
+Leaving is also a skill. We're very skilled.
+{rooms} cleared. Somebody down there needs a broom.
+Back in one piece! I counted. One.
+I made a friend down there. He's a wall.
+
+== home, sad
+That did me good. Dungeons are bracing!
+
+== home, imp
+I left them a rude note. Politely folded.
+
+== home, angel
+I wished them all a good evening on the way out.
+
+== boss
+We beat the boss! WE! BEAT! THE BOSS!
+Did you see that? I was enormous! On the inside!
+The boss is beaten! I'd like a statue. A small one.
+Boss: zero. {name}: everything.
+I looked the boss in the eye and said "boo". Classic.
+Victory! I shall be unbearable for an hour.
+The big one went down! I'm keeping my cool. AAAH!
+We did it! Tell everyone. Start with the lamp.
+
+== knockout
+I wasn't knocked out. I was resting at speed.
+Ow. New plan: hit them, and not the other way round.
+I floated home. It was a nice float, honestly.
+That one had elbows. So many elbows.
+Everything is spinning. Oh, that's me. Whee!
+I let them win. It's called manners.
+A candle and a game, and I'm as good as new.
+Well! Now we know what that monster does.
+
+== wear, scarf
+A scarf! Now my neck exists.
+Snug! The draft goes around me now.
+I look like a winter that has its life together.
+
+== wear, witch_hat
+A witch hat! I feel 30 centimeters wiser.
+This hat has opinions. I like them.
+Do I look magical, or just tall?
+
+== wear, crown
+I now rule this whole screen.
+You may bow. Or feed me. Feeding is better.
+A crown! Finally, someone noticed.
+
+== wear, cape
+Swoosh! Did you hear the swoosh?
+A cape! Now I'm dramatic from behind too.
+I float the same, but it means more now.
+
+== ask
+Quick! Should I be scary or cute today?
+> Scary | 4 | BOO! Sorry. Was that too loud?
+> Cute | 4 | I was born ready. Look at my hem.
+> Both | 5 | Terribly adorable. Yes. That's me.
+
+I wrote a poem. Do you want to hear it?
+> Yes | 5 | "O candle, tall and thin: come in." Thank you.
+> Later | 0 | Good. It needs a second rhyme.
+
+What's the best place to haunt?
+> Attic | 4 | Old boxes and good echoes. You have taste.
+> Kitchen | 4 | Close to the candles! Smart.
+> Phone | 5 | That's HERE! You picked here!
+
+If I had a pet, what should it be?
+> A bat | 4 | I'd call it Kevin. Kevin the bat.
+> A cat | 4 | It would walk through me and be rude about it. Perfect.
+> A sock | 5 | Yes! Low upkeep. Very loyal.
+
+I heard a noise. Was that you?
+> It was me | 3 | Phew. Good noise. Carry on.
+> Not me | -1 | Then we'll be brave together. You go first.
+
+How was that boo just now? Be honest.
+> Terrifying | 5 | I KNEW it. I'll put it in my diary.
+> Quite good | 4 | "Quite good." I'll have that framed.
+> What boo? | -1 | Ah. So it was a silent one. Even scarier.
+
+Should I learn to juggle?
+> Yes! | 4 | Great! Step one: hands.
+> Oh dear | 3 | You're right. Think of the lamps.
+
+Do you like the dark?
+> Yes | 4 | Me too! It fits so well around the shoulders.
+> Not much | 3 | Then I'll glow a bit. There. Better?
+
+Which is better, stairs or doors?
+> Stairs | 3 | Hmm. They do have more steps.
+> Doors | 4 | Right! A door knows what it wants.
+
+Can I tell you a secret?
+> Tell me | 5 | I'm a tiny bit afraid of toasters. The jump!
+> Keep it | 1 | Very wise. It's safe with me. Probably.
+
+I drew you! Do you want to see?
+> Show me | 5 | It's a circle, but a very kind circle.
+> Is it good? | 3 | It's honest. You have eleven fingers.
+
+Shall we try a staring contest?
+> Go! | 4 | ... ... I blinked. I was being polite.
+> You'd win | 4 | True. I once out-stared a painting.
+
+What should I shout in the dungeon?
+> Boo! | 4 | A classic. It never goes out of style.
+> Hello! | 4 | Friendly AND confusing. I love it.
+> My name | 5 | {name}! It echoes beautifully.
+
+I found a button. What does it do?
+> Press it | 4 | It went "click". Best day ever.
+> Leave it | 2 | Very responsible. I pressed it anyway.
+
+Which word is funnier?
+> Wobble | 4 | Wobble! Hee hee. Wobble.
+> Pickle | 4 | Pickle! I don't even know what it is!
+> Turnip | 5 | Turnip! I need to lie down.
+
+== ask, morning
+What are we doing today?
+> Big plans | 4 | Excellent. I'll hover importantly.
+> Nothing | 4 | My favorite! I'm very good at nothing.
+
+== ask, evening
+Good day today?
+> Yes | 5 | Then I'll put it on the shelf with the good ones.
+> So-so | 4 | Then this bit, right here, is the nice part.
+> No | 4 | That day is over now. I scared it off for you.
+
+== ask, baby
+Is this my foot?
+> Yes | 4 | I have a FOOT! Hello, foot!
+> That's a tail | 4 | A TAIL! Even better!
+
+== ask, kid
+Will I be big one day?
+> Huge | 4 | I'll need a bigger phone!
+> Just right | 5 | Just right is my favorite size.
+
+== ask, adult
+Do I look distinguished?
+> Very | 5 | It's the floating. It adds years, in a good way.
+> Like a sheet | 2 | A distinguished sheet. I'll take it.

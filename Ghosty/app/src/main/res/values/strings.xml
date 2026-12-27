@@ -1,5 +1,4 @@
 <resources>
-    <string name="app_name">Ghosty</string>
     <string name="hunger">Food</string>
     <string name="happiness">Happiness</string>
     <string name="key_hints">1: Feed  2: Play  3: Dungeon\n8: Hall  0: New egg</string>
@@ -40,11 +39,12 @@
     <string name="over_hint">5: Go home</string>
     <string name="run_warning">Run away? That counts as a knockout.\nPress Back again to run.</string>
     <string name="hall_title">Hall of Ghosts %1$d/%2$d</string>
-    <string name="hall_details">%1$s\n%2$s, %3$.1f days old\nBosses beaten: %4$d</string>
+    <string name="hall_details">%1$s\n%2$s, %3$.1f days old\nBosses beaten: %4$d\nLoves: %5$s</string>
     <string name="hall_hint">4: Previous  6: Next</string>
     <string name="hall_empty">The Hall of Ghosts is empty.\n\nA ghost comes here when you choose a new egg.</string>
     <string name="hall_description">A retired ghost</string>
+    <string name="answer_hint">Left / Right, OK: answer</string>
     <string name="help">Help</string>
     <string name="ok">OK</string>
-    <string name="help_text">1: feed\n2: hide and seek\n3: dungeon (saved as you go)\n5: wear loot\n8: Hall of Ghosts\n0: new egg\nSoft key: menu</string>
+    <string name="help_text">1: feed\n2: hide and seek\n3: dungeon (saved as you go)\n5: wear loot\nLeft / Right, OK: answer your ghost\n8: Hall of Ghosts\n0: new egg\nSoft key: menu</string>
 </resources>

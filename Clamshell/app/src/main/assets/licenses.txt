@@ -1,0 +1,21 @@
+CLAMSHELL
+A terminal for flip phones. It is based on parts of Termux but is not an official Termux app: the Termux project didn't make it and doesn't support it. Please don't send them problems with it.
+Copyright (C) 2026 djmcc34. License: GNU General Public License, version 3. There is no warranty. Source code of this app and of everything in it: https://github.com/keypad-market/apps, folder Clamshell.
+
+THE TERMINAL
+terminal-emulator and terminal-view of termux-app 0.118.3, by the Termux developers, https://github.com/termux/termux-app, based on Android Terminal Emulator by Jack Palevich. License: Apache License 2.0; termux-app as a whole is under the GNU General Public License, version 3.
+
+PROOT
+Starts the Linux tools. Termux's version, https://github.com/termux/proot. Copyright (C) STMicroelectronics and the Termux developers. License: GNU General Public License, version 2 or later.
+
+TALLOC
+Used by proot. Part of Samba, https://talloc.samba.org. Copyright (C) Andrew Tridgell and Stefan Metzmacher. License: GNU Lesser General Public License, version 3 or later.
+
+THE LINUX TOOLS
+Not part of this app. When you ask for them, your phone gets them from the Termux project (github.com and packages.termux.dev), where their source code is as well. Each package has its own license, in /data/data/com.termux/files/usr/share/doc.
+
+LIBRARIES
+The Kotlin standard library, by JetBrains and contributors. License: Apache License 2.0.
+
+WHAT IT SENDS
+Nothing by itself. Connections are made only when you get the Linux tools and by the commands you run.

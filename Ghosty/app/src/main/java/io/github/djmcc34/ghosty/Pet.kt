@@ -130,6 +130,9 @@ data class Pet(
         return copy(happiness = (happiness + amount).coerceAtMost(100f))
     }
 
+    fun answered(happinessChange: Int) =
+        copy(happiness = (happiness + happinessChange).coerceIn(0f, 100f))
+
     /** Back from the dungeon, wearing the newest find. */
     fun cameHome(roomsCleared: Int, loot: List<Item>, beatBoss: Boolean) = copy(
         happiness = (happiness + HAPPINESS_PER_ROOM * roomsCleared).coerceAtMost(100f),

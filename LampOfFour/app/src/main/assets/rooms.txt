@@ -1,0 +1,24 @@
+# Shapes, from small to big, one for each roll of two dice (2 to 12). A new line in a shape is a /.
+2 | #
+3 | ##
+4 | ###
+5 | ##/##
+6 | ##/##
+7 | ###/###
+8 | ####
+9 | ###/#..
+10 | ###/###/###
+11 | .#./###/.#.
+12 | ####/####/####
+# What is inside, one word for each roll of two dice
+2 quiet
+3 chest
+4 event
+5 fight
+6 fight
+7 event
+8 fight
+9 fight
+10 chest
+11 event
+12 quiet

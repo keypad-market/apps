@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu">Menu</string>
+    <string name="terminal">Terminal</string>
+    <string name="ok_enter">OK: enter</string>
+    <string name="ok_new">OK: new</string>
+    <string name="ok_take">OK: take</string>
+    <string name="ok_open">OK: open</string>
+    <string name="ok_line">OK: to the line</string>
+    <string name="ok_done">OK: done</string>
+    <string name="ok_get">OK: get them</string>
+    <string name="ok_retry">OK: try again</string>
+    <string name="back_close">Back: close</string>
+    <string name="back_end">Back: to the end</string>
+    <string name="back_stop">Back: stop</string>
+    <string name="menu_cancel">Menu: cancel</string>
+    <string name="line_keys">* symbols   # %s   hold: digit</string>
+
+    <string name="menu_commands">Commands (#)</string>
+    <string name="menu_hosts">SSH hosts</string>
+    <string name="menu_save_last">Save the last command</string>
+    <string name="menu_paste">Paste</string>
+    <string name="menu_copy">Copy this screen</string>
+    <string name="menu_size">Letter size</string>
+    <string name="size">%1$d: %2$d in a line</string>
+    <string name="size_now">● %1$d: %2$d in a line</string>
+    <string name="menu_files">Allow the phone’s files</string>
+    <string name="menu_leave">Leave, session goes on</string>
+    <string name="menu_end">End the session</string>
+    <string name="licenses">Licenses</string>
+    <string name="help">Help</string>
+
+    <string name="open_session">Terminal session open</string>
+    <string name="open_session_text">It goes on in the background until you end it.</string>
+    <string name="goes_on">The session goes on</string>
+    <string name="no_session">No session is open</string>
+    <string name="end_question">End the session? What runs in it stops.</string>
+    <string name="not_saved">Not saved: %s</string>
+    <string name="saved">Saved under My own</string>
+    <string name="copied">Copied</string>
+    <string name="nothing_to_paste">Nothing was copied yet.</string>
+    <string name="paste_lines">This text has %d lines. The shell may run them at once. Paste it?</string>
+    <string name="files_allowed">Your files are in /sdcard, for example /sdcard/Download.</string>
+    <string name="allow_in_settings">Android doesn’t ask again. You can allow it in Settings, Privacy, Permission manager, Files and media.</string>
+
+    <string name="setup">Set up Linux tools</string>
+    <string name="setup_text">Clamshell can get the Linux tools of the Termux project: bash, nano, curl, ssh, git, and thousands of packages with apt.\n\nThis downloads %d MB, then about 15 MB for ssh and git. It takes 200 MB on the phone and a few minutes, best on Wi-Fi.\n\nWithout them you get Android’s own small shell.\n\nBack: not now. It stays in the Menu.</string>
+    <string name="step_download">Download</string>
+    <string name="step_unpack">Unpack</string>
+    <string name="step_prepare">Prepare</string>
+    <string name="step_packages">Get ssh and git</string>
+    <string name="of_mb">%1$d of %2$d MB</string>
+    <string name="no_connection">The download stopped. Is there a connection? What has arrived is kept.</string>
+    <string name="damaged">The file isn’t the one it should be, so it was thrown away.</string>
+    <string name="no_space">There isn’t enough space. 450 MB should be free.</string>
+    <string name="setup_failed">This didn’t work.</string>
+    <string name="stop_setup">Stop? What was downloaded is kept for next time.</string>
+    <string name="ready">Ready. Type a command, or press # for a list of them.</string>
+    <string name="ready_without">Ready, but ssh and git didn’t arrive. Later, type: apt install openssh git</string>
+    <string name="needs_linux">This needs the Linux tools: Menu, Set up Linux tools.</string>
+
+    <string name="commands">Commands</string>
+    <string name="favorites">Favorites</string>
+    <string name="favorites_note">The ones you marked: Menu, Favorite</string>
+    <string name="recent">Last used</string>
+    <string name="recent_note">What you picked here before</string>
+    <string name="own">My own</string>
+    <string name="own_note">Your commands and other texts</string>
+    <string-array name="category_notes">
+        <item>Files=Look at, find, copy and pack files</item>
+        <item>Packages=Get more programs</item>
+        <item>Network=Connection, web pages and downloads</item>
+        <item>Git=Versions of your projects</item>
+        <item>SSH=Work on other computers</item>
+        <item>System=About this phone and what runs</item>
+    </string-array>
+    <string name="nothing_here">Nothing here yet</string>
+    <string name="nothing_here_note">OK or Menu: add something</string>
+    <string name="favorite">Favorite</string>
+    <string name="not_favorite">Not a favorite anymore</string>
+    <string name="new_command">New command</string>
+    <string name="copy_to_own">Copy to My own</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="delete_question">Delete %s?</string>
+    <string name="the_command">The command</string>
+    <string name="blanks_note">Blanks to ask for: {file} {folder} {host} {package} {text} {number} {name} {url}, or {text:A question}</string>
+    <string name="what_does_it">What does it do?</string>
+    <string name="no_last">No last command was found. It needs the Linux tools, and commands with passwords are never remembered.</string>
+    <string name="risky_question">⚠ This deletes or overwrites:\n\n%s\n\nPut it on the line? It runs when you press OK there.</string>
+    <string name="empty">Something has to be here.</string>
+    <string name="secret">This seems to hold a password or a key. Those are never saved.</string>
+    <string name="quoted_blank">A blank can’t be inside quotes. It gets its own.</string>
+    <string name="not_fitting">That can’t be right here.</string>
+
+    <string name="which_file">Which file?</string>
+    <string name="which_folder">Which folder?</string>
+    <string name="which_host">Which computer?</string>
+    <string name="which_package">Which package?</string>
+    <string name="which_number">Which number?</string>
+    <string name="which_text">What?</string>
+    <string name="type_it">Type it…</string>
+    <string name="type_host_note">user@address, once</string>
+    <string name="this_folder">This folder</string>
+    <string name="up_note">One folder up</string>
+    <string name="cant_look">Can’t look in here</string>
+    <string name="cant_look_note">Android doesn’t allow it</string>
+
+    <string name="new_host">New host</string>
+    <string name="new_host_note">A computer you connect to</string>
+    <string name="host_address">Address</string>
+    <string name="host_address_note">Such as 192.168.1.20 or example.org</string>
+    <string name="host_user">User</string>
+    <string name="host_user_note">Your name on that computer. May stay empty.</string>
+    <string name="host_port">Port</string>
+    <string name="host_port_note">Nearly always 22. # changes to digits.</string>
+    <string name="host_name">Short name</string>
+    <string name="host_name_note">Then “ssh name” connects.</string>
+    <string name="name_taken">Another host has this name.</string>
+
+    <string name="about">About Clamshell</string>
+    <string name="gpl3">GPL 3 (this app)</string>
+    <string name="gpl2">GPL 2 (proot)</string>
+    <string name="lgpl3">LGPL 3 (talloc)</string>
+    <string name="apache2">Apache 2.0 (terminal)</string>
+
+    <string name="help_text">"TYPING
+2 to 9: letters, press again for the next one. 1: - . / _ ~ : @
+0: space. Hold a key for its digit.
+Hold #: abc, ABC or 123.
+Back: erases. OK: Enter.
+
+* opens keys the phone doesn’t have: Tab, Ctrl, Esc, | and other symbols. * there goes to the next page.
+^C stops a program. Tab finishes a name you began.
+
+MOVING
+Up and down: earlier commands. Left and right: the cursor.
+Volume keys: look back at what scrolled away.
+
+COMMANDS
+# opens ready-made commands. 1 to 9 picks one. It is put on the line and only runs when you press OK.
+
+SESSION
+Holding Back leaves; the session goes on, and a notification shows it. Type exit or use the Menu to end it. While the phone sleeps, a program may pause.
+
+MORE
+apt install python gets a program. Your own files are in the home folder ~. For Download and the like: Menu, Allow the phone’s files.
+
+Some programs that talk to Termux’s own app, such as termux-open, don’t work here."</string>
+    <string name="commands_help">"1 to 9 or OK puts a command on the line. Nothing runs before you press OK there.
+
+⚠ deletes or overwrites something. ★ is a favorite.
+
+Under My own you can keep commands or any other text. In a command, {file} or {text:A question} asks you when you use it, and what you choose is quoted safely.
+
+Commands that hold a password or key can’t be saved."</string>
+    <string name="hosts_help">"Hosts are also known to ssh, scp, sftp and git by their short name.
+
+There is no place for a password: ssh asks for it each time. To do without: make a key (Commands, SSH, Make a key) and send it to the computer."</string>
+</resources>

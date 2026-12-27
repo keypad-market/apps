@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A page with an A and the thumb notches of a big dictionary: launchers on this phone draw icons at about 29px. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFF4D6"
+        android:pathData="M26,24H82V34A7,7 0 0 0 82,48V54A7,7 0 0 0 82,68V74V84H26Z" />
+    <path
+        android:fillColor="#101820"
+        android:fillType="evenOdd"
+        android:pathData="M45,34H54L67,76H58L55.500,67H43.500L41,76H32ZM49.500,45L45.500,59.500H53.500Z" />
+</vector>

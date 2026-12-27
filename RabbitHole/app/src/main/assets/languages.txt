@@ -1,0 +1,109 @@
+en	English	English	ltr
+simple	Simple English	Simple English	ltr
+af	Afrikaans	Afrikaans	ltr
+sq	Albanian	shqip	ltr
+ar	Arabic	العربية	rtl
+an	Aragonese	aragonés	ltr
+hy	Armenian	հայերեն	ltr
+ast	Asturian	asturianu	ltr
+az	Azerbaijani	azərbaycanca	ltr
+bn	Bangla	বাংলা	ltr
+ba	Bashkir	башҡортса	ltr
+eu	Basque	euskara	ltr
+be	Belarusian	беларуская	ltr
+be-tarask	Belarusian (Taraškievica orthography)	беларуская (тарашкевіца)	ltr
+bs	Bosnian	bosanski	ltr
+br	Breton	brezhoneg	ltr
+bg	Bulgarian	български	ltr
+my	Burmese	မြန်မာဘာသာ	ltr
+zh-yue	Cantonese	粵語	ltr
+ca	Catalan	català	ltr
+ceb	Cebuano	Cebuano	ltr
+ckb	Central Kurdish	کوردی	rtl
+ce	Chechen	нохчийн	ltr
+zh	Chinese	中文	ltr
+cv	Chuvash	чӑвашла	ltr
+hr	Croatian	hrvatski	ltr
+cs	Czech	čeština	ltr
+da	Danish	dansk	ltr
+nl	Dutch	Nederlands	ltr
+arz	Egyptian Arabic	مصرى	rtl
+eo	Esperanto	Esperanto	ltr
+et	Estonian	eesti	ltr
+fi	Finnish	suomi	ltr
+fr	French	français	ltr
+gl	Galician	galego	ltr
+ka	Georgian	ქართული	ltr
+de	German	Deutsch	ltr
+el	Greek	Ελληνικά	ltr
+ht	Haitian Creole	Kreyòl ayisyen	ltr
+ha	Hausa	Hausa	ltr
+he	Hebrew	עברית	rtl
+hi	Hindi	हिन्दी	ltr
+hu	Hungarian	magyar	ltr
+is	Icelandic	íslenska	ltr
+io	Ido	Ido	ltr
+id	Indonesian	Bahasa Indonesia	ltr
+ga	Irish	Gaeilge	ltr
+it	Italian	italiano	ltr
+ja	Japanese	日本語	ltr
+jv	Javanese	Jawa	ltr
+kaa	Kara-Kalpak	Qaraqalpaqsha	ltr
+kk	Kazakh	қазақша	ltr
+ko	Korean	한국어	ltr
+ku	Kurdish	kurdî	ltr
+ky	Kyrgyz	кыргызча	ltr
+lld	Ladin	Ladin	ltr
+la	Latin	Latina	ltr
+lv	Latvian	latviešu	ltr
+lt	Lithuanian	lietuvių	ltr
+lmo	Lombard	lombard	ltr
+nds	Low German	Plattdüütsch	ltr
+lb	Luxembourgish	Lëtzebuergesch	ltr
+mk	Macedonian	македонски	ltr
+mg	Malagasy	Malagasy	ltr
+ms	Malay	Bahasa Melayu	ltr
+ml	Malayalam	മലയാളം	ltr
+mr	Marathi	मराठी	ltr
+mzn	Mazanderani	مازِرونی	rtl
+min	Minangkabau	Minangkabau	ltr
+zh-min-nan	Minnan	閩南語 / Bân-lâm-gí	ltr
+new	Newari	नेपाल भाषा	ltr
+no	Norwegian	norsk	ltr
+nn	Norwegian Nynorsk	norsk nynorsk	ltr
+oc	Occitan	occitan	ltr
+fa	Persian	فارسی	rtl
+pms	Piedmontese	Piemontèis	ltr
+pl	Polish	polski	ltr
+pt	Portuguese	português	ltr
+pa	Punjabi	ਪੰਜਾਬੀ	ltr
+ro	Romanian	română	ltr
+ru	Russian	русский	ltr
+sr	Serbian	српски / srpski	ltr
+sh	Serbo-Croatian	srpskohrvatski / српскохрватски	ltr
+shn	Shan	တႆး	ltr
+szl	Silesian	ślůnski	ltr
+sk	Slovak	slovenčina	ltr
+sl	Slovenian	slovenščina	ltr
+azb	South Azerbaijani	تۆرکجه	rtl
+es	Spanish	español	ltr
+su	Sundanese	Sunda	ltr
+sw	Swahili	Kiswahili	ltr
+sv	Swedish	svenska	ltr
+tl	Tagalog	Tagalog	ltr
+tg	Tajik	тоҷикӣ	ltr
+ta	Tamil	தமிழ்	ltr
+tt	Tatar	татарча / tatarça	ltr
+te	Telugu	తెలుగు	ltr
+th	Thai	ไทย	ltr
+tr	Turkish	Türkçe	ltr
+uk	Ukrainian	українська	ltr
+ur	Urdu	اردو	rtl
+uz	Uzbek	oʻzbekcha / ўзбекча	ltr
+vec	Venetian	vèneto	ltr
+vi	Vietnamese	Tiếng Việt	ltr
+vo	Volapük	Volapük	ltr
+war	Waray	Winaray	ltr
+cy	Welsh	Cymraeg	ltr
+fy	Western Frisian	Frysk	ltr
+pnb	Western Punjabi	پنجابی	rtl

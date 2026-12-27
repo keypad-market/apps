@@ -13,6 +13,7 @@ They need Android 11 or later. They are made for and tested on one phone, the TC
 | [Beat Hopper](BeatHopper) | Action | Jump, flip and fly to the beat in 6 musical levels, with practice mode. |
 | [Freedoom](Freedoom) | Action | Classic Doom shooter with free levels: 68 to fight through. |
 | [Ghosty](Ghosty) | Action | Hatch a pet ghost, feed it, play and explore dungeons. |
+| [Lamp of Four](LampOfFour) | Action | A dice dungeon: lead four heroes to the Great Lamp before the oil runs out. |
 | [Long Dawn](LongDawn) | Action | Found cities, explore and outlast six tribes. Turn by turn. |
 | [Pixel Depths](PixelDepths) | Action | Turn-based dungeon crawl. Every run is different. |
 | [Rising Tower](RisingTower) | Action | Hop up an endless tower before the lava catches you. |
@@ -30,13 +31,16 @@ They need Android 11 or later. They are made for and tested on one phone, the TC
 | [Stack Kiln](StackKiln) | Puzzle | Falling clay blocks: join 4 of a glaze to fire them. |
 | [Sudoku](Sudoku) | Puzzle | Sudoku with easy, medium and hard puzzles for keypad phones. |
 | [Calories](Calories) | Tools | Simple daily calorie log with saved foods. |
+| [Clamshell](Clamshell) | Tools | A terminal with ssh, git and Termux packages. Commands to pick by number. |
 | [Countdown](Countdown) | Tools | Count the days to birthdays, bills and events. |
 | [Dog Ear](DogEar) | Tools | Read PDF, Word, Excel, text and picture files. Offline. |
 | [Mail Slot](MailSlot) | Tools | Read and send Gmail and Yahoo mail, with files. Needs an app password. |
 | [Meditate](Meditate) | Tools | Meditation timer with a soft bell, even with the flip closed. |
 | [Picker](Picker) | Tools | Flip a coin, roll dice, or pick a number or list item. |
+| [Rabbit Hole](RabbitHole) | Tools | A light Wikipedia reader in 109 languages, with saved articles. Unofficial. |
 | [Shopping](Shopping) | Tools | Shopping lists with quantities, regulars and suggestions. |
 | [Tally](Tally) | Tools | Count habits and goals, with streaks. |
+| [Thumb Index](ThumbIndex) | Tools | Offline dictionary and thesaurus: 150,000 words with examples and synonyms. |
 | [Translate](Translate) | Tools | Offline translator: English to and from 56 languages. |
 | [Unofficial TG for Keypads](UnofficialTelegram) | Tools | Chats and groups with the Telegram API. Not the official app. |
 | [Zip Tie](ZipTie) | Tools | Open, extract and make archives: zip, 7z, RAR and tar. Offline. |
@@ -49,8 +53,8 @@ Each folder is its own Android project. Open it in Android Studio, or run this i
 gradlew assembleDebug
 ```
 
-Pixel Depths uses `gradlew :android:assembleDebug`. Freedoom, Puzzle Box, Translate and Zip Tie also need Android's NDK.
-Dog Ear, Translate and Zip Tie share code in the [Shared](Shared) folder, so keep it next to them.
+Pixel Depths uses `gradlew :android:assembleDebug`. Clamshell, Freedoom, Puzzle Box, Translate and Zip Tie also need Android's NDK.
+Clamshell, Dog Ear, Lamp of Four, Rabbit Hole, Thumb Index, Translate and Zip Tie share code in the [Shared](Shared) folder, so keep it next to them.
 
 ## Licenses
 
@@ -63,6 +67,8 @@ Dog Ear, Translate and Zip Tie share code in the [Shared](Shared) folder, so kee
 | Unofficial TG for Keypads | Uses [TDLib](https://github.com/tdlib/td), OpenSSL and SQLCipher. See [their licenses](UnofficialTelegram/app/src/main/assets/licenses.txt) |
 | Zip Tie | Uses [libarchive](https://github.com/libarchive/libarchive), liblzma, zstd and bzip2. See [their licenses](ZipTie/app/src/main/assets/licenses.txt) |
 | Translate | GNU GPL version 3 or later, with the code it uses from Shared. See [the license](Translate/LICENSE). Uses [slimt](https://github.com/DavidVentura/slimt) and other libraries, see [their licenses](Translate/app/src/main/assets/licenses.txt). It downloads language models by Mozilla, MPL 2.0 |
+| Clamshell | GNU GPL version 3, with the code it uses from Shared. See [the license](Clamshell/LICENSE). Uses parts of [Termux](https://github.com/termux/termux-app), [proot](https://github.com/termux/proot) and talloc, see [where they are from](Clamshell/app/src/main/cpp/README.txt). Not an official Termux app |
+| Thumb Index | The dictionary: CC BY-SA 4.0. See [its sources and licenses](ThumbIndex/app/src/main/assets/licenses.txt) |
 | Daily Word | Word lists: see [the license](DailyWord/app/src/main/res/raw/licenses.txt) |
 
 The code of the other apps has no open source license: you may read it, but ask before reusing it.

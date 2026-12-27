@@ -1,0 +1,103 @@
+# The ready-made commands. One in each line: what it does = the command.
+# A ! in front marks one that deletes or overwrites; it is asked about twice.
+# Blanks: {file} {folder} {host} {package} {text} {number} {name} {url}, or with a question: {name:New folder}. Never put one inside quotes.
+
+[Files]
+List files = ls
+List all, with sizes = ls -lah
+Go to a folder = cd {folder}
+Go to my own folder = cd ~
+Go up one folder = cd ..
+Where am I? = pwd
+Show a text file = less {file}
+Edit a text file = nano {file}
+Show the end of a file = tail -n 30 {file}
+Follow a file as it grows = tail -f {file}
+Find files by name = find . -iname {text:Name, * for anything}
+Find text in files here = grep -rniI -- {text:Text to find} .
+Make a folder = mkdir -p {name:New folder}
+Make an empty file = touch {name:New file}
+Copy a file = cp -i {file} {folder:Copy to}
+Copy a folder = cp -ri {folder} {folder:Copy to}
+Move or rename = mv -i {file} {name:New name or folder}
+Size of a folder = du -sh {folder}
+Biggest things here = du -ah . | sort -rh | head -n 15
+Compare two files = diff -u {file:First file} {file:Second file}
+Count lines and words = wc {file}
+Pack a folder = tar czf {name:Archive.tar.gz} {folder}
+What is in an archive? = tar tf {file}
+Go to the phone's files = cd /sdcard
+! Unpack an archive here = tar xf {file}
+! Delete a file = rm {file}
+! Delete a folder with all = rm -r {folder}
+
+[Packages]
+Refresh the list = apt update
+Search for a package = apt search {text:Search for}
+Install a package = apt install {package}
+About a package = apt show {package}
+What is installed? = apt list --installed
+Update everything = apt upgrade
+Which files does it have? = dpkg -L {package}
+Delete old downloads = apt clean
+! Remove a package = apt remove {package}
+! Remove what isn’t needed = apt autoremove
+
+[Network]
+Is the internet there? = ping -c 4 1.1.1.1
+Reach a computer? = ping -c 4 {host:Address}
+My addresses = ifconfig
+My public address = curl https://icanhazip.com
+The weather = curl https://wttr.in/?0T
+Show a web address = curl -sL {url:Address} | less
+Headers of a web address = curl -sIL {url:Address}
+Share this folder on Wi-Fi = python -m http.server 8000
+! Download a file = curl -LO {url:Address}
+
+[Git]
+What has changed? = git status
+Show the changes = git diff
+Add everything = git add -A
+Commit = git commit -m {text:What did you do?}
+Get the newest = git pull
+Send my commits = git push
+Last commits = git log --oneline -n 15
+Copy a repository = git clone {url:Address}
+Start a repository here = git init
+New branch = git switch -c {name:New branch}
+Go to a branch = git switch {name:Branch}
+All branches = git branch -a
+Put changes aside = git stash
+Take them back = git stash pop
+My name in commits = git config --global user.name {text:Name}
+My mail in commits = git config --global user.email {text:Mail address}
+! Undo changes in a file = git restore -- {file}
+! Throw away all changes = git reset --hard
+
+[SSH]
+Connect = ssh {host}
+Make a key = ssh-keygen -t ed25519
+Show my public key = cat ~/.ssh/id_ed25519.pub
+Send my key there = ssh-copy-id {host}
+Run one command there = ssh {host} {text:Command}
+Look around with sftp = sftp {host}
+Forward a port to here = ssh -N -L {number:Port here}:localhost:{number:Port there} {host}
+Forget a computer's key = ssh-keygen -R {host:Address}
+! Send a file = scp {file} {host}:
+! Get a file = scp {host}:{name:File there} .
+
+[System]
+Free memory = free -m
+Free space = df -h /data
+What is running? = ps aux
+Watch it live = top
+How long is it on? = uptime
+Date and time = date
+This phone = getprop ro.product.model
+Android's version = getprop ro.build.version.release
+The processor = cat /proc/cpuinfo
+Commands I used = history
+Help for a command = {package:Command} --help | less
+Clear the screen = clear
+End the session = exit
+! Stop a program = kill {number:Number from ps}

@@ -1,0 +1,8 @@
+LAMP OF FOUR
+Rules, tables, texts and drawings were made for this game.
+Copyright (C) 2026 djmcc34. Source code: https://github.com/keypad-market/apps, folder LampOfFour. You may read the code, but ask before reusing it.
+
+It collects nothing and has no permissions.
+
+LIBRARIES
+The Kotlin standard library, by JetBrains and contributors. License: Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0

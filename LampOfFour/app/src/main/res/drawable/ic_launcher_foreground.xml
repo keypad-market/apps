@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A lamp with four flames in its light: launchers on this phone draw icons at about 29px. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M54,22L82,50V72H26V50Z" />
+    <path
+        android:fillColor="#101820"
+        android:pathData="M43,46A5,5 0 1 0 43,56A5,5 0 1 0 43,46ZM65,46A5,5 0 1 0 65,56A5,5 0 1 0 65,46ZM43,58A5,5 0 1 0 43,68A5,5 0 1 0 43,58ZM65,58A5,5 0 1 0 65,68A5,5 0 1 0 65,58Z" />
+    <path
+        android:fillColor="#C98A2B"
+        android:pathData="M22,74H86V84H22ZM48,16H60V24H48Z" />
+</vector>
