@@ -42,6 +42,7 @@ They need Android 11 or later. They are made for and tested on one phone, the TC
 | [Tally](Tally) | Tools | Count habits and goals, with streaks. |
 | [Thumb Index](ThumbIndex) | Tools | Offline dictionary and thesaurus: 150,000 words with examples and synonyms. |
 | [Translate](Translate) | Tools | Offline translator: English to and from 56 languages. |
+| [KLM Chat](KlmChat) | Tools | Chat with a tiny AI that runs on the phone itself, without the internet. Fun, but often wrong. |
 | [Unofficial TG for Keypads](UnofficialTelegram) | Tools | Chats and groups with the Telegram API. Not the official app. |
 | [Zip Tie](ZipTie) | Tools | Open, extract and make archives: zip, 7z, RAR and tar. Offline. |
 
@@ -53,8 +54,9 @@ Each folder is its own Android project. Open it in Android Studio, or run this i
 gradlew assembleDebug
 ```
 
-Pixel Depths uses `gradlew :android:assembleDebug`. Clamshell, Freedoom, Puzzle Box, Translate and Zip Tie also need Android's NDK.
-Clamshell, Dog Ear, Lamp of Four, Rabbit Hole, Thumb Index, Translate and Zip Tie share code in the [Shared](Shared) folder, so keep it next to them.
+Pixel Depths uses `gradlew :android:assembleDebug`. Clamshell, Freedoom, KLM Chat, Puzzle Box, Translate and Zip Tie also need Android's NDK.
+Clamshell, Dog Ear, KLM Chat, Lamp of Four, Rabbit Hole, Thumb Index, Translate and Zip Tie share code in the [Shared](Shared) folder, so keep it next to them.
+KLM Chat also needs `model.klm` from [its release](https://github.com/keypad-market/apps/releases/tag/klmchat-1.0), in `KlmChat/app/src/main/assets`.
 
 ## Licenses
 
@@ -68,6 +70,7 @@ Clamshell, Dog Ear, Lamp of Four, Rabbit Hole, Thumb Index, Translate and Zip Ti
 | Zip Tie | Uses [libarchive](https://github.com/libarchive/libarchive), liblzma, zstd and bzip2. See [their licenses](ZipTie/app/src/main/assets/licenses.txt) |
 | Translate | GNU GPL version 3 or later, with the code it uses from Shared. See [the license](Translate/LICENSE). Uses [slimt](https://github.com/DavidVentura/slimt) and other libraries, see [their licenses](Translate/app/src/main/assets/licenses.txt). It downloads language models by Mozilla, MPL 2.0 |
 | Clamshell | GNU GPL version 3, with the code it uses from Shared. See [the license](Clamshell/LICENSE). Uses parts of [Termux](https://github.com/termux/termux-app), [proot](https://github.com/termux/proot) and talloc, see [where they are from](Clamshell/app/src/main/cpp/README.txt). Not an official Termux app |
+| KLM Chat | The AI: [KLM 1.6 Chat](https://huggingface.co/MinimaLabs/KLM-1.6-Chat) by Minima Labs, Apache License 2.0, changed. See [the license](KlmChat/app/src/main/assets/licenses.txt). Not made or approved by Minima Labs |
 | Thumb Index | The dictionary: CC BY-SA 4.0. See [its sources and licenses](ThumbIndex/app/src/main/assets/licenses.txt) |
 | Daily Word | Word lists: see [the license](DailyWord/app/src/main/res/raw/licenses.txt) |
 

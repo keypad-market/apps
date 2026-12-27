@@ -1,0 +1,2 @@
+# jni.cpp has the names of these.
+-keep class io.github.djmcc34.klmchat.Engine { native <methods>; }

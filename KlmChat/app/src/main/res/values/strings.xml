@@ -1,0 +1,18 @@
+<resources>
+    <string name="name">KLM Chat</string>
+    <string name="hello">Hi, I\'m KLM, a very small AI that runs on this phone, without the internet.\n\nI often get facts wrong and mix things up. Check what matters, and don\'t rely on me for health or safety.</string>
+    <string name="write_here">Write a message</string>
+    <string name="you">YOU</string>
+    <string name="klm">KLM</string>
+    <string name="reading">Reading…</string>
+    <string name="menu">Menu</string>
+    <string name="ok_send">OK: send</string>
+    <string name="ok_stop">OK: stop</string>
+    <string name="too_long">The conversation got too long. KLM starts over and has forgotten what came before.</string>
+    <string name="new_chat">New chat</string>
+    <string name="new_chat_question">Start a new chat? This one will be gone.</string>
+    <string name="no_model">The AI couldn\'t be loaded. Install the app again.</string>
+    <string name="licenses">Licenses</string>
+    <string name="help">Help</string>
+    <string name="help_text">Write a message and press OK to send it. If a word is underlined, the first OK takes the word and the next one sends.\n\nUp and Down scroll the chat while the message is empty.\n\nWhile KLM reads or writes, OK or Back stops it. Stopped while reading, you get your message back.\n\nKLM first reads your message, which takes a few seconds, and then writes about 15 words a second. It warms the phone when it writes for minutes.\n\nIt remembers the chat until you choose New chat, or until Android closes the app to free memory. Chats are not saved.\n\nIt works without the internet, and nothing you write leaves the phone. Its answers are often wrong.</string>
+</resources>
