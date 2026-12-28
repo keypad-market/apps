@@ -43,7 +43,7 @@ They need Android 11 or later. They are made for and tested on one phone, the TC
 | [Thumb Index](ThumbIndex) | Tools | Offline dictionary and thesaurus: 150,000 words with examples and synonyms. |
 | [Translate](Translate) | Tools | Offline translator: English to and from 56 languages. |
 | [KLM Chat](KlmChat) | Tools | Chat with a tiny AI that runs on the phone itself, without the internet. Fun, but often wrong. |
-| [Tiny Poet](TinyPoet) | Tools | A tiny AI that writes poems, or epic prose as The Portable Homer. Offline. |
+| [Tiny Poet](TinyPoet) | Tools | A tiny AI that writes poems, ballads or Homer-like prose. Offline. |
 | [Unofficial TG for Keypads](UnofficialTelegram) | Tools | Chats and groups with the Telegram API. Not the official app. |
 | [Zip Tie](ZipTie) | Tools | Open, extract and make archives: zip, 7z, RAR and tar. Offline. |
 
@@ -74,7 +74,7 @@ KLM Chat also needs `model.klm` from [its release](https://github.com/keypad-mar
 | KLM Chat | The AI: [KLM 1.6 Chat](https://huggingface.co/MinimaLabs/KLM-1.6-Chat) by Minima Labs, Apache License 2.0, changed. See [the license](KlmChat/app/src/main/assets/licenses.txt). Not made or approved by Minima Labs |
 | Thumb Index | The dictionary: CC BY-SA 4.0. See [its sources and licenses](ThumbIndex/app/src/main/assets/licenses.txt) |
 | Daily Word | Word lists: see [the license](DailyWord/app/src/main/res/raw/licenses.txt) |
-| Tiny Poet | Poems and, for The Portable Homer, translations from Project Gutenberg, public domain; some text by Qwen3-14B, Apache 2.0. Word lists: LDNOOBW, CC BY 4.0, and profanity-list, MIT. See [their licenses](TinyPoet/app/src/main/assets/licenses.txt) |
+| Tiny Poet | Poems, ballads and translations from Project Gutenberg, public domain; some text by Qwen3-14B, Apache 2.0. Word lists: LDNOOBW, CC BY 4.0, and profanity-list, MIT. See [their licenses](TinyPoet/app/src/main/assets/licenses.txt) |
 
 The code of the other apps has no open source license: you may read it, but ask before reusing it.
 Libraries from AndroidX and Kotlin are under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).

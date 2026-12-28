@@ -1,6 +1,7 @@
 """Train the character model on data/train.txt; validate on data/heldout.txt.
 
 python train.py NAME [--hours 3] [--d 192 --layers 6]   resumes from runs/NAME/last.pt if it exists
+python train.py NAME --root ../../Ballads/train --init runs/v11/best.pt   another voice, started from this one's weights
 Saves runs/NAME/last.pt every 500 steps and runs/NAME/best.pt at the lowest validation loss. Log in runs/NAME/log.txt.
 """
 import argparse, math, os, time
@@ -11,8 +12,8 @@ from model import CharModel
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
-def load(part, stoi):
-    text = open(os.path.join(HERE, "data", part + ".txt"), encoding="utf-8").read()
+def load(root, part, stoi):
+    text = open(os.path.join(root, "data", part + ".txt"), encoding="utf-8").read()
     return torch.tensor([stoi[c] for c in text if c in stoi], dtype=torch.long)
 
 
@@ -27,16 +28,21 @@ def main():
     ap.add_argument("--batch", type=int, default=64)
     ap.add_argument("--lr", type=float, default=1e-3)
     ap.add_argument("--dropout", type=float, default=0.1)
+    ap.add_argument("--root", default=HERE)  # the folder holding data/ and runs/
+    ap.add_argument("--init")  # a checkpoint to start from, with its characters
     a = ap.parse_args()
-    out = os.path.join(HERE, "runs", a.name)
+    out = os.path.join(a.root, "runs", a.name)
     os.makedirs(out, exist_ok=True)
     log = open(os.path.join(out, "log.txt"), "a", encoding="utf-8")
     dev = "cuda"
 
-    chars = sorted(set(open(os.path.join(HERE, "data", "train.txt"), encoding="utf-8").read()))
+    init = torch.load(a.init, map_location=dev) if a.init else None
+    chars = list(init["chars"]) if init else sorted(set(open(os.path.join(a.root, "data", "train.txt"), encoding="utf-8").read()))
     stoi = {c: i for i, c in enumerate(chars)}
-    train, val = load("train", stoi), load("heldout", stoi)
+    train, val = load(a.root, "train", stoi), load(a.root, "heldout", stoi)
     model = CharModel(len(chars), a.d, a.layers, a.heads, a.context, a.dropout).to(dev)
+    if init:
+        model.load_state_dict(init["model"])
     opt = torch.optim.AdamW(model.parameters(), lr=a.lr, betas=(0.9, 0.99), weight_decay=0.1)
     tokens_per_step = a.batch * a.context
     # The run's length in steps, from the measured speed of the first 50 steps; fixed after that so resuming keeps the schedule.

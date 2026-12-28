@@ -28,11 +28,19 @@ val HOMER_THEMES = listOf("THE ILIAD", "THE ODYSSEY", "A TRAGEDY", "A DIALOGUE",
     "THE AENEID", "THE MAHABHARATA", "THE KALEVALA", "BEOWULF", "THE VOLSUNGS", "OSSIAN",
     "THE SEA", "BATTLE", "THE GODS", "HOMECOMING", "WRATH", "GRIEF", "A FEAST", "A JOURNEY", "FATE", "NIGHT", "THE UNDERWORLD",
     "THE HERO", "THE CITY", "FRIENDSHIP", "THE KING", "LOVE", "DEATH", "THE STORM", "JUSTICE", "WISDOM")
+/** Ballads from the old books, in their own old speech, then the themes of the teacher's ballads. */
+val BALLAD_THEMES = listOf("SIR PATRICK SPENS", "LORD RANDAL", "FAIR ANNIE", "ROBIN HOOD AND THE MONK", "JOHNIE ARMSTRONG",
+    "SIR ANDREW BARTON", "LORD THOMAS AND FAIR ANNET",
+    "TRUE LOVE", "THE SEA", "THE OUTLAW", "THE BATTLE", "THE KING", "THE FAIR MAID", "THE GHOST", "THE SOLDIER", "THE SAILOR",
+    "THE HIGHWAYMAN", "THE WEDDING", "THE FAREWELL", "THE HUNT", "THE COWBOY", "THE MINER", "THE ELF QUEEN", "THE MURDER",
+    "THE HARVEST", "THE WINTER NIGHT", "THE JOURNEY HOME")
+
 /** A way of writing: its model in the assets and its titles. [ownTitle] is what a reader's own words are written under,
  * null for the words themselves. */
 class Voice(val name: Int, val model: String, val themes: List<String>, val ownTitle: String?, val empty: Int)
 val VOICES = listOf(Voice(R.string.voice_poet, "poet.bin", THEMES, null, R.string.empty),
-    Voice(R.string.voice_homer, "homer.bin", HOMER_THEMES, "THE ODYSSEY", R.string.empty_homer))
+    Voice(R.string.voice_homer, "homer.bin", HOMER_THEMES, "THE ODYSSEY", R.string.empty_homer),
+    Voice(R.string.voice_ballads, "ballads.bin", BALLAD_THEMES, "TRUE LOVE", R.string.empty_ballads))
 
 const val SURPRISE = "" // the model makes up the title as well
 val WILDNESS = floatArrayOf(0.6f, 0.75f, 0.9f) // temperatures for Calm, Middle and Wild

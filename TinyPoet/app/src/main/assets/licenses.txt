@@ -4,7 +4,7 @@ Everything runs on the phone. The app has no permission to use the internet.
 THE POET
 A small character model (about 2.7 million numbers) trained for this app from scratch. It learned only from poems in the public domain: books of English poetry by poets who died in 1955 or earlier, taken from the free ebook collection at gutenberg.org. Apart from one collection of old ballads, no books with an editor; Tagore's poems are his own English versions. A small share (about 3 percent) is short poems written for this app by the Qwen3-14B model (Qwen team, Apache License 2.0, https://huggingface.co/Qwen/Qwen3-14B). The full list of books is in docs/sources.csv in the app's source code.
 
-THE PORTABLE HOMER
+HOMER
 A small character model (about 2.7 million numbers) trained for this app from scratch. It learned from translations in the public domain, taken from the free ebook collection at gutenberg.org, by translators who died in 1955 or earlier, and from short passages written for this app by the Qwen3-14B model (Qwen team, Apache License 2.0, https://huggingface.co/Qwen/Qwen3-14B). The books, by translator:
 
 Alfred John Church, retold (1912)
@@ -34,6 +34,23 @@ Theodore Alois Buckley (1856), Aeschylus
 Theodore Alois Buckley (1856), Euripides
 
 The full list with links is in PortableHomer/docs/sources.csv in the app's source code.
+
+BALLADS
+The same kind of small character model, continued from the poet's with ballads from these books in the public domain, taken from gutenberg.org (editors who died in 1955 or earlier), and with ballads written for this app by the Qwen3-14B model (Qwen team, Apache License 2.0, https://huggingface.co/Qwen/Qwen3-14B).
+
+The Oxford Book of Ballads, ed. Arthur Quiller-Couch
+A Collection of Ballads, ed. Andrew Lang
+A Bundle of Ballads, ed. Henry Morley
+Ancient Poems, Ballads and Songs of the Peasantry of England, ed. Robert Bell
+Popular British Ballads, volume 1, ed. R. Brimley Johnson
+Popular British Ballads, volume 2, ed. R. Brimley Johnson
+Popular British Ballads, volume 3, ed. R. Brimley Johnson
+Popular British Ballads, volume 4, ed. R. Brimley Johnson
+The Cavalier Songs and Ballads of England, ed. Charles Mackay
+Robin Hood: the ancient poems, songs and ballads, ed. Joseph Ritson
+Cowboy Songs and Other Frontier Ballads, ed. John A. Lomax
+
+The links are in Ballads/docs/sources.csv in the app's source code.
 
 THE LIST OF OFFENSIVE WORDS
 Words the poet never writes. Made from two lists, joined and with some mild words taken out (hell, damn and others that classic poems use):

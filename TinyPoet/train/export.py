@@ -31,14 +31,14 @@ def quantize(w):
     return q, scale.astype(np.float32)
 
 
-def main(path):
+def main(path, name="poet"):  # name: the voice, for NAME.bin and parity-NAME.txt
     ck = torch.load(path, map_location="cpu")
     cfg, chars = ck["config"], ck["chars"]
     m = CharModel(**cfg)
     m.load_state_dict(ck["model"])
     m.eval()
     os.makedirs(os.path.join(APP, "main", "assets"), exist_ok=True)
-    with open(os.path.join(APP, "main", "assets", "poet.bin"), "wb") as f:
+    with open(os.path.join(APP, "main", "assets", name + ".bin"), "wb") as f:
         f.write(b"TPM1" + struct.pack("<5i", cfg["vocab"], cfg["d"], cfg["layers"], cfg["heads"], cfg["context"]))
         f.write(chars.encode("ascii"))
         with torch.no_grad():
@@ -54,12 +54,12 @@ def main(path):
     with torch.no_grad():
         logits = m(torch.tensor([[stoi[c] for c in PROMPT]]))[0]
     os.makedirs(os.path.join(APP, "test", "resources"), exist_ok=True)
-    with open(os.path.join(APP, "test", "resources", "parity-poet.txt"), "w", encoding="ascii", newline="\n") as f:
+    with open(os.path.join(APP, "test", "resources", "parity-" + name + ".txt"), "w", encoding="ascii", newline="\n") as f:
         f.write(PROMPT.replace("\n", "\\n") + "\n")
         for row in logits.numpy():
             f.write(" ".join(f"{v:.6f}" for v in row) + "\n")
-    print("wrote", os.path.getsize(os.path.join(APP, "main", "assets", "poet.bin")), "bytes")
+    print("wrote", os.path.getsize(os.path.join(APP, "main", "assets", name + ".bin")), "bytes")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(*sys.argv[1:3])

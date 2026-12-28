@@ -17,6 +17,12 @@ Ready to sign: release-apps-9/sign-tinypoet.cmd. 1.0 data kept as data/*-1.0.txt
 
 **Released 2026-12-28:** 1.1 is in Keypad Market (release tinypoet-1.1) and on the owner's phone.
 
+**1.2 (2026-12-28), released** (tinypoet-1.2, on the owner's phone; menu name of the second voice is now "Homer"): third voice, Ballads (assets/ballads.bin, trained in ../Ballads). 701 ballads from
+9 books (2.3M letters) plus 868 Qwen3-14B ballads (31%), continued from v11 on a rented L40S (about $0.48; Runpod balance $3.37).
+Best val 1.914 bits/letter on 29 held-out old ballads. 0 of 24 samples copied 8 words from the books (4 from the teacher). Test copy wrote
+Sir Patrick Spens on the phone, 25 letters a second; APK 8.4 MB. Themes sound like the teacher, book titles like the old ballads.
+Sign with release-apps-9/sign-tinypoet.cmd; store description should mention the three voices.
+
 **Voices (2026-12-28):** 1.1 has a Voice menu item: Poet (assets/poet.bin) and The Portable Homer (assets/homer.bin, trained in
 ../PortableHomer). MainActivity.VOICES lists them; a new voice is a model, its titles, a parity file and a line there. Test copy on the
 phone: both voices write, each keeps its title; Poet 24 letters a second, Homer 16 on a 738-letter passage (cause not looked into),
