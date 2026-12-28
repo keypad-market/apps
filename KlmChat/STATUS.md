@@ -1,6 +1,11 @@
 # KLM Chat: status
 
-## Where we are (2026-12-26)
+## Where we are (2026-12-28)
+Version 1.1 was released in Keypad Market on 2026-12-28 (release klmchat-1.1, with model.klm), and is on the owner's phone: versionCode 2, the model is safed from ../KlmTune (STATUS.md there has how it was trained and tested). Unit
+tests, lint and the release build pass. The test copy (io.github.djmcc34.klmchat.test) answered raw chicken safely and remembered "Biscuit"
+on the phone. Sign with release-apps-9/sign-klmchat.cmd, into klmchat-1.1-release, next to model.klm and release-notes.md.
+
+## Version 1.0 (2026-12-26)
 Version 1.0 was released in Keypad Market on 2026-12-26, with model.klm as a second file in the release. It is on the owner's phone.
 
 ## What works, tried on the phone in the optimized build

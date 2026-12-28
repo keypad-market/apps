@@ -4,6 +4,8 @@ Everything runs on the phone. The app has no permission to use the internet.
 THE LANGUAGE MODEL: KLM 1.6 Chat
 Made by Minima Labs, https://huggingface.co/MinimaLabs/KLM-1.6-Chat. License: Apache License 2.0, below. Changed for this app: the numbers in the model are rounded to 8 bits and stored in another file format. The program that runs it was written anew after the one that comes with the model.
 
+Version 1.1 is trained further for this app, for shorter answers, safer advice and remembering what was said. The training data: OpenAssistant oasst2 (https://huggingface.co/datasets/OpenAssistant/oasst2, Apache License 2.0); answers written by Qwen3-30B-A3B-Instruct-2507 (https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507, Apache License 2.0), which also checked the answers; answers by KLM itself; and conversations made for this app.
+
 
                                  Apache License
                            Version 2.0, January 2004
