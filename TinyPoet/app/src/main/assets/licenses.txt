@@ -2,7 +2,38 @@ TINY POET
 Everything runs on the phone. The app has no permission to use the internet.
 
 THE POET
-A small character model (about 2.7 million numbers) trained for this app from scratch. It learned only from poems in the public domain: books of English poetry by poets who died in 1955 or earlier, taken from the free ebook collection at gutenberg.org. No translations, and no books with an editor. The full list of books is in docs/sources.csv in the app's source code.
+A small character model (about 2.7 million numbers) trained for this app from scratch. It learned only from poems in the public domain: books of English poetry by poets who died in 1955 or earlier, taken from the free ebook collection at gutenberg.org. Apart from one collection of old ballads, no books with an editor; Tagore's poems are his own English versions. A small share (about 3 percent) is short poems written for this app by the Qwen3-14B model (Qwen team, Apache License 2.0, https://huggingface.co/Qwen/Qwen3-14B). The full list of books is in docs/sources.csv in the app's source code.
+
+THE PORTABLE HOMER
+A small character model (about 2.7 million numbers) trained for this app from scratch. It learned from translations in the public domain, taken from the free ebook collection at gutenberg.org, by translators who died in 1955 or earlier, and from short passages written for this app by the Qwen3-14B model (Qwen team, Apache License 2.0, https://huggingface.co/Qwen/Qwen3-14B). The books, by translator:
+
+Alfred John Church, retold (1912)
+Andrew Lang, Walter Leaf, Ernest Myers (1927)
+Arthur S. Way (1930), verse
+Benjamin Jowett (1893), Plato, Apology
+Benjamin Jowett (1893), Plato, Crito
+Benjamin Jowett (1893), Plato, Gorgias
+Benjamin Jowett (1893), Plato, Meno
+Benjamin Jowett (1893), Plato, Phaedo
+Benjamin Jowett (1893), Plato, Phaedrus
+Benjamin Jowett (1893), Plato, Symposium
+Benjamin Jowett (1893), Plato, The Republic
+Eirikr Magnusson (1913), William Morris (1896)
+Francis Barton Gummere (1919), verse
+Francis Storr (1919), Sophocles, verse
+Hugh G. Evelyn-White (1924)
+James Macpherson (1796)
+John Conington (1869)
+John Martin Crawford (1916), verse
+Kisari Mohan Ganguli (1908)
+R. C. Seaton (1915)
+S. H. Butcher, Andrew Lang (1912)
+Samuel Butler (1902)
+Theodore Alois Buckley (1856)
+Theodore Alois Buckley (1856), Aeschylus
+Theodore Alois Buckley (1856), Euripides
+
+The full list with links is in PortableHomer/docs/sources.csv in the app's source code.
 
 THE LIST OF OFFENSIVE WORDS
 Words the poet never writes. Made from two lists, joined and with some mild words taken out (hell, damn and others that classic poems use):

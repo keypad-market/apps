@@ -30,9 +30,13 @@ number,title,author,link
 1034,Poems,"Owen, Wilfred, 1893-1918",https://www.gutenberg.org/ebooks/1034
 1035,The Man Against the Sky: A Book of Poems,"Robinson, Edwin Arlington, 1869-1935",https://www.gutenberg.org/ebooks/1035
 1040,The Three Taverns: A Book of Poems,"Robinson, Edwin Arlington, 1869-1935",https://www.gutenberg.org/ebooks/1040
+1041,Shakespeare's Sonnets,"Shakespeare, William, 1564-1616",https://www.gutenberg.org/ebooks/1041
+1045,Venus and Adonis,"Shakespeare, William, 1564-1616",https://www.gutenberg.org/ebooks/1045
 1057,"Poems, with The Ballad of Reading Gaol","Wilde, Oscar, 1854-1900",https://www.gutenberg.org/ebooks/1057
 1060,Grass of Parnassus,"Lang, Andrew, 1844-1912",https://www.gutenberg.org/ebooks/1060
 1065,The Raven,"Poe, Edgar Allan, 1809-1849",https://www.gutenberg.org/ebooks/1065
+1105,The Sonnets,"Shakespeare, William, 1564-1616",https://www.gutenberg.org/ebooks/1105
+1137,A Lover's Complaint,"Shakespeare, William, 1564-1616",https://www.gutenberg.org/ebooks/1137
 1141,Selected Poems of Oscar Wilde,"Wilde, Oscar, 1854-1900",https://www.gutenberg.org/ebooks/1141
 1186,Poems,"Meynell, Alice, 1847-1922",https://www.gutenberg.org/ebooks/1186
 1247,Second April,"Millay, Edna St. Vincent, 1892-1950",https://www.gutenberg.org/ebooks/1247
@@ -41,6 +45,10 @@ number,title,author,link
 1365,The Complete Poetical Works of Henry Wadsworth Longfellow,"Longfellow, Henry Wadsworth, 1807-1882",https://www.gutenberg.org/ebooks/1365
 1469,Poems,"Thompson, Francis, 1859-1907",https://www.gutenberg.org/ebooks/1469
 1471,New Poems,"Thompson, Francis, 1859-1907",https://www.gutenberg.org/ebooks/1471
+1505,The Rape of Lucrece,"Shakespeare, William, 1564-1616",https://www.gutenberg.org/ebooks/1505
+1525,The Phoenix and the Turtle,"Shakespeare, William, 1564-1616",https://www.gutenberg.org/ebooks/1525
+1544,The Passionate Pilgrim,"Shakespeare, William, 1564-1616",https://www.gutenberg.org/ebooks/1544
+1546,Sonnets on Sundry Notes of Music,"Shakespeare, William, 1564-1616",https://www.gutenberg.org/ebooks/1546
 1568,Poems,"Henley, William Ernest, 1849-1903",https://www.gutenberg.org/ebooks/1568
 1645,Rhymes a la Mode,"Lang, Andrew, 1844-1912",https://www.gutenberg.org/ebooks/1645
 1719,The Ballad of the White Horse,"Chesterton, G. K. (Gilbert Keith), 1874-1936",https://www.gutenberg.org/ebooks/1719
@@ -87,16 +95,20 @@ number,title,author,link
 4758,"Late Lyrics and Earlier, With Many Other Verses","Hardy, Thomas, 1840-1928",https://www.gutenberg.org/ebooks/4758
 5131,Childe Harold's Pilgrimage,"Byron, George Gordon Byron, Baron, 1788-1824",https://www.gutenberg.org/ebooks/5131
 5170,Poems of Experience,"Wilcox, Ella Wheeler, 1850-1919",https://www.gutenberg.org/ebooks/5170
+5625,Flint and Feather: Collected Verse,"Johnson, E. Pauline, 1861-1913",https://www.gutenberg.org/ebooks/5625
 5628,Preludes 1921-1922,"Drinkwater, John, 1882-1937",https://www.gutenberg.org/ebooks/5628
 5720,A Shropshire Lad,"Housman, A. E. (Alfred Edward), 1859-1936",https://www.gutenberg.org/ebooks/5720
 6025,The Englishman and Other Poems,"Wilcox, Ella Wheeler, 1850-1919",https://www.gutenberg.org/ebooks/6025
 6074,Lady Clare,"Tennyson, Alfred Tennyson, Baron, 1809-1892",https://www.gutenberg.org/ebooks/6074
+6522,Fruit-Gathering,"Tagore, Rabindranath, 1861-1941",https://www.gutenberg.org/ebooks/6522
 6617,Poems of Sentiment,"Wilcox, Ella Wheeler, 1850-1919",https://www.gutenberg.org/ebooks/6617
 6618,Poems of Purpose,"Wilcox, Ella Wheeler, 1850-1919",https://www.gutenberg.org/ebooks/6618
 6666,"Hello, Boys!","Wilcox, Ella Wheeler, 1850-1919",https://www.gutenberg.org/ebooks/6666
 6667,Poems of Power,"Wilcox, Ella Wheeler, 1850-1919",https://www.gutenberg.org/ebooks/6667
 6682,Nets to Catch the Wind,"Wylie, Elinor, 1885-1928",https://www.gutenberg.org/ebooks/6682
+6686,The gardener,"Tagore, Rabindranath, 1861-1941",https://www.gutenberg.org/ebooks/6686
 6956,In Divers Tones,"Roberts, Charles G. D., Sir, 1860-1943",https://www.gutenberg.org/ebooks/6956
+7164,Gitanjali,"Tagore, Rabindranath, 1861-1941",https://www.gutenberg.org/ebooks/7164
 7400,The Poetical Works of Oliver Wendell Holmes — Complete,"Holmes, Oliver Wendell, 1809-1894",https://www.gutenberg.org/ebooks/7400
 7421,Poems of Optimism,"Wilcox, Ella Wheeler, 1850-1919",https://www.gutenberg.org/ebooks/7421
 7782,The Last Tournament,"Tennyson, Alfred Tennyson, Baron, 1809-1892",https://www.gutenberg.org/ebooks/7782
@@ -258,6 +270,7 @@ number,title,author,link
 42667,The Deserted City,"Sherman, Francis, 1871-1926",https://www.gutenberg.org/ebooks/42667
 42668,Matins,"Sherman, Francis, 1871-1926",https://www.gutenberg.org/ebooks/42668
 44398,Poems on Slavery,"Longfellow, Henry Wadsworth, 1807-1882",https://www.gutenberg.org/ebooks/44398
+44593,The Oxford Book of Ballads,"Quiller-Couch, Arthur, 1863-1944 [Editor]",https://www.gutenberg.org/ebooks/44593
 45173,Ballades and Verses Vain,"Lang, Andrew, 1844-1912",https://www.gutenberg.org/ebooks/45173
 45280,"The Wonderful ""One-Hoss-Shay"", and Other Poems","Holmes, Oliver Wendell, 1809-1894",https://www.gutenberg.org/ebooks/45280
 48306,Selected Poems,"Brooke, Rupert, 1887-1915",https://www.gutenberg.org/ebooks/48306
@@ -272,6 +285,7 @@ number,title,author,link
 52584,Tides: A Book of Poems,"Drinkwater, John, 1882-1937",https://www.gutenberg.org/ebooks/52584
 52695,The Blessed Damozel,"Rossetti, Dante Gabriel, 1828-1882",https://www.gutenberg.org/ebooks/52695
 52898,"The Magic House, and Other Poems","Scott, Duncan Campbell, 1862-1947",https://www.gutenberg.org/ebooks/52898
+52988,The White Wampum,"Johnson, E. Pauline, 1861-1913",https://www.gutenberg.org/ebooks/52988
 53053,"By the Aurelian Wall, and Other Elegies","Carman, Bliss, 1861-1929",https://www.gutenberg.org/ebooks/53053
 53087,Songs at the Start,"Guiney, Louise Imogen, 1861-1920",https://www.gutenberg.org/ebooks/53087
 53445,Labor and the Angel,"Scott, Duncan Campbell, 1862-1947",https://www.gutenberg.org/ebooks/53445
@@ -304,6 +318,7 @@ number,title,author,link
 62251,The Poems of Alice Meynell,"Meynell, Alice, 1847-1922",https://www.gutenberg.org/ebooks/62251
 62503,Summer of Love,"Kilmer, Joyce, 1886-1918",https://www.gutenberg.org/ebooks/62503
 62643,With Trumpet and Drum,"Field, Eugene, 1850-1895",https://www.gutenberg.org/ebooks/62643
+64989,Harlem shadows,"McKay, Claude, 1890-1948",https://www.gutenberg.org/ebooks/64989
 65136,The Cathedral,"Lowell, James Russell, 1819-1891",https://www.gutenberg.org/ebooks/65136
 66689,Poems of Arthur Hugh Clough,"Clough, Arthur Hugh, 1819-1861",https://www.gutenberg.org/ebooks/66689
 66785,The Poems of Felicia Hemans,"Hemans, Mrs., 1793-1835",https://www.gutenberg.org/ebooks/66785

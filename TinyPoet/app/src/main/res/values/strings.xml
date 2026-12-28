@@ -18,6 +18,11 @@
     <string name="delete">Delete</string>
     <string name="delete_question">Delete “%s”?</string>
 
+    <string name="empty_homer">OK writes a passage.\n\nTitle: %s</string>
+    <string name="voice">Voice</string>
+    <string name="voice_is">Voice: %s</string>
+    <string name="voice_poet">Poet</string>
+    <string name="voice_homer">The Portable Homer</string>
     <string name="theme">Theme</string>
     <string name="theme_is">Theme: %s</string>
     <string name="surprise">Surprise me</string>
@@ -32,6 +37,8 @@
     <string name="help">Help</string>
     <string name="help_text">"A very small poet that lives in this phone. It learned English poetry from old books in the public domain, letter by letter, and writes new poems the same way. It works without internet.
 
+A second voice, The Portable Homer, learned from old translations of Homer, the Greek tragedies, Plato and other epics, and writes prose in their manner.
+
 POEM
 OK writes a poem. OK again stops it.
 Up and Down scroll, Left and Right a page.
@@ -39,6 +46,7 @@ Up and Down scroll, Left and Right a page.
 Back stops writing, or leaves.
 
 MENU
+Voice: Poet or The Portable Homer. Each has its own titles; Homer's old books sound most like the translators.
 Saved poems: OK reads one, # deletes it.
 Theme: a title to write about, Surprise me, or your own first words.
 How wild: Calm stays closer to what it learned, Wild takes more chances and makes up more words.

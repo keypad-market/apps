@@ -25,7 +25,8 @@ Dutt, Toru|Clare, John|Hood, Thomas|Moore, Thomas|Landor, Walter|Robinson, Edwin
 Coleridge, Samuel|Coleridge, Mary|Patmore, Coventry|MacDonald, George|Lanier, Sidney|Johnson, James Weldon|Moody, William
 Russell, George William|Tynan, Katharine|Holmes, Oliver|Van Dyke, Henry|Le Gallienne, Richard|Nesbit, E|Thaxter, Celia
 Aldrich, Thomas|Jackson, Helen|Field, Eugene|Hemans, |Barnes, William|Henley, William|Watson, William|Seeger, Alan
-Kilmer, Joyce|Sherman, Francis|Sherman, Frank|Trowbridge, John|Lang, Andrew|Santayana, George|Scollard, Clinton
+Kilmer, Joyce|Shakespeare, William|Donne, John|Herbert, George|Marvell, Andrew|Vaughan, Henry|McKay, Claude|Johnson, E. Pauline
+Tagore, Rabindranath|Sherman, Francis|Sherman, Frank|Trowbridge, John|Lang, Andrew|Santayana, George|Scollard, Clinton
 Cone, Helen|Harper, Frances|Monroe, Harriet|Mew, Charlotte|Ledwidge, Francis|Rice, Cale|Pickthall, Marjorie|Tabb, John
 Herrick, Robert|Cowper, William|Gray, Thomas|Lazarus, Emma|Bates, Katharine|Stoddard, |Taylor, Bayard|Chesterton, G. K"""
 POETS = tuple(p.strip() for p in POETS.replace("\n", "|").split("|"))
@@ -37,7 +38,11 @@ NOT_POEMS = re.compile(
 
 # Parts of a complete edition that is also in the list, mostly prose or notes, comic dialect, or book-length epics
 SKIP = {str(n) for n in (*range(7388, 7400), *range(9560, 9587), 616, 1062, 1393, 8187, 12696, 17630, 20404, 21628, 21700,
-                         21941, 23597, 29795, 31926, 36150, 40442, 45484, 53747, 55749, 56621, 56712, 60505, 66213, 67336)}
+                         21941, 23597, 29795, 31926, 36150, 40442, 45484, 53747, 55749, 56621, 56712, 60505, 66213, 67336, 1545)}
+
+
+# Added for 1.1 although the rules below miss them: the Oxford Book of Ballads (Quiller-Couch, died 1944) and Tagore's own English
+EXTRA = {"44593", "7164", "6522", "6686"}
 
 
 def choose():
@@ -47,6 +52,9 @@ def choose():
             authors = r["Authors"].split(";")
             death = re.search(r"-(\d{4})", authors[0])
             title = " ".join(r["Title"].split())
+            if r["Text#"] in EXTRA:
+                chosen.append((r["Text#"], title, authors[0].strip()))
+                continue
             if (r["Text#"] in SKIP or r["Type"] != "Text" or r["Language"] != "en" or not r["Authors"].startswith(POETS)
                     or re.search(r"\[(Translator|Editor|Compiler)\]", r["Authors"])
                     or not death or int(death.group(1)) > LAST_DEATH

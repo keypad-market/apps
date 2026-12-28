@@ -5,6 +5,23 @@ Version 1.0 was released in Keypad Market on 2026-12-27 (release tinypoet-1.0). 
 Was ready to sign: version 1.0 with the final model (runs/long, 6 h). Unit tests, lint and the release build pass; the release build signed
 with the debug key was used by keys on the phone and is still on it (io.github.djmcc34.tinypoet.test). Sign with release-apps-9/sign-tinypoet.cmd.
 
+## Next: version 1.1 (asked for on 2026-12-28, at the same time as ../PortableHomer)
+Plan: (1) more poets, from "Idea for 1.1" under Left out (pre-1800: Shakespeare's sonnets, Donne, Herrick, ballads; Tagore's own
+Gitanjali, Pauline Johnson, Claude McKay), with style themes such as Sonnet; fix the wildcard old-senses bug noted under Known;
+(2) a small share (about 10%) of short themed poems in an old style written by Qwen3-30B-A3B-Instruct-2507 (Apache 2.0) on the
+same rented pod as The Portable Homer's teacher passages, so themes are kept better; (3) train much longer on a rented GPU (the loss
+was still falling after 6 h on the PC). Same size, so the same phone speed.
+**Trained 2026-12-28:** train/runs/v11 (17,056 book poems + 1,791 teacher poems). On the 1.0 held-out poems 1.792 bits a letter against
+1.815 for 1.0; 0 of 20 sample poems copied 8 words. Exported and built as 1.1 (versionCode 2), one poem written on the phone by the test copy.
+Ready to sign: release-apps-9/sign-tinypoet.cmd. 1.0 data kept as data/*-1.0.txt.
+
+**Released 2026-12-28:** 1.1 is in Keypad Market (release tinypoet-1.1) and on the owner's phone.
+
+**Voices (2026-12-28):** 1.1 has a Voice menu item: Poet (assets/poet.bin) and The Portable Homer (assets/homer.bin, trained in
+../PortableHomer). MainActivity.VOICES lists them; a new voice is a model, its titles, a parity file and a line there. Test copy on the
+phone: both voices write, each keeps its title; Poet 24 letters a second, Homer 16 on a 738-letter passage (cause not looked into),
+51 MB PSS. APK 5.7 MB. Ready to sign: release-apps-9/sign-tinypoet.cmd. The store description should mention Homer when released.
+
 ## What it is
 A character-level transformer of 2.72 million numbers (6 layers, width 192, 6 heads, 256 letters of context), trained from scratch on
 this PC from 16,650 public-domain poems (30 million letters, 342 Gutenberg books, poets who died by 1955: docs/sources.csv). It runs

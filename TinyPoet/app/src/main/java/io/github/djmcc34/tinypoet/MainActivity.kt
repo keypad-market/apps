@@ -23,6 +23,17 @@ import kotlin.random.Random
 /** Titles the model knows well: each is common in the poems it learned from. */
 val THEMES = listOf("THE SEA", "NIGHT", "LOVE", "SPRING", "AUTUMN", "THE MOON", "WINTER", "HOME", "DREAMS", "THE ROSE", "STARS",
     "MORNING", "THE RIVER", "FRIENDSHIP", "THE GARDEN", "RAIN", "MEMORY", "THE WIND", "SUMMER", "BIRDS")
+/** The old books, in their translators' voice, then the themes of the teacher's passages. */
+val HOMER_THEMES = listOf("THE ILIAD", "THE ODYSSEY", "A TRAGEDY", "A DIALOGUE", "HESIOD AND THE HYMNS", "THE ARGONAUTS", "THE FALL OF TROY",
+    "THE AENEID", "THE MAHABHARATA", "THE KALEVALA", "BEOWULF", "THE VOLSUNGS", "OSSIAN",
+    "THE SEA", "BATTLE", "THE GODS", "HOMECOMING", "WRATH", "GRIEF", "A FEAST", "A JOURNEY", "FATE", "NIGHT", "THE UNDERWORLD",
+    "THE HERO", "THE CITY", "FRIENDSHIP", "THE KING", "LOVE", "DEATH", "THE STORM", "JUSTICE", "WISDOM")
+/** A way of writing: its model in the assets and its titles. [ownTitle] is what a reader's own words are written under,
+ * null for the words themselves. */
+class Voice(val name: Int, val model: String, val themes: List<String>, val ownTitle: String?, val empty: Int)
+val VOICES = listOf(Voice(R.string.voice_poet, "poet.bin", THEMES, null, R.string.empty),
+    Voice(R.string.voice_homer, "homer.bin", HOMER_THEMES, "THE ODYSSEY", R.string.empty_homer))
+
 const val SURPRISE = "" // the model makes up the title as well
 val WILDNESS = floatArrayOf(0.6f, 0.75f, 0.9f) // temperatures for Calm, Middle and Wild
 
@@ -36,6 +47,7 @@ class MainActivity : Activity(), PoemView.Keys {
     private val prefs by lazy { getSharedPreferences("state", MODE_PRIVATE) }
     private val savedFile by lazy { AtomicFile(File(filesDir, "saved.txt")) }
 
+    private var voice = 0 // an index into VOICES
     private var theme = THEMES[0] // a title in capitals, SURPRISE, or the reader's own words as they typed them
     private var own = false
     private var wild = 1
@@ -45,8 +57,8 @@ class MainActivity : Activity(), PoemView.Keys {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         poems = try { Shelf.decode(savedFile.openRead().bufferedReader().use { it.readText() }) } catch (_: IOException) { emptyList() }
-        theme = prefs.getString("theme", THEMES[0])!!
-        own = prefs.getBoolean("own", false)
+        voice = prefs.getInt("voice", 0).coerceIn(VOICES.indices)
+        readTitle()
         wild = prefs.getInt("wild", 1).coerceIn(0, 2)
         val title = prefs.getString("title", null)
         if (title != null) poem = Poem(title, prefs.getString("text", "")!!)
@@ -83,8 +95,16 @@ class MainActivity : Activity(), PoemView.Keys {
         worker.shutdown()
     }
 
+    // Each voice remembers its own title. The first keeps the keys of version 1.0.
+    private fun key(name: String) = if (voice == 0) name else name + voice
+
+    private fun readTitle() {
+        theme = prefs.getString(key("theme"), VOICES[voice].themes[0])!!
+        own = prefs.getBoolean(key("own"), false)
+    }
+
     // A saved string must not end with a line break: that crashed Meditate.
-    private fun keep() = prefs.edit().putString("theme", theme).putBoolean("own", own).putInt("wild", wild)
+    private fun keep() = prefs.edit().putString(key("theme"), theme).putBoolean(key("own"), own).putInt("voice", voice).putInt("wild", wild)
         .putString("title", poem?.title).putString("text", poem?.text?.trimEnd()).apply()
 
     private fun themeName() = when {
@@ -97,7 +117,7 @@ class MainActivity : Activity(), PoemView.Keys {
         val p = poem
         page.title = p?.title ?: themeName()
         page.text = p?.text.orEmpty()
-        page.empty = if (writing) getString(R.string.thinking) else getString(R.string.empty, themeName())
+        page.empty = if (writing) getString(R.string.thinking) else getString(VOICES[voice].empty, themeName())
         page.info = when {
             writing -> ""
             p != null && p in poems -> getString(R.string.star_saved)
@@ -110,7 +130,8 @@ class MainActivity : Activity(), PoemView.Keys {
     // === SECTION: Writing ===
 
     private val worker = Executors.newSingleThreadExecutor()
-    private var poet: Poet? = null // only the worker touches it
+    private var poet: Poet? = null // only the worker touches these two
+    private var loaded = ""
     @Volatile private var visible = false
     @Volatile private var wanted = 0 // counts up, so that older work knows it isn't wanted anymore
     private var writing = false
@@ -128,14 +149,17 @@ class MainActivity : Activity(), PoemView.Keys {
         poem = Poem(title, words)
         page.toStart()
         showPoem()
-        val prompt = if (theme == SURPRISE && !own) "#" else "#" + theme.uppercase() + "\n" + words
+        val speaker = VOICES[voice]
+        // A title the model never saw would lead nowhere, so Homer carries your words on under a book's title
+        val prompt = if (theme == SURPRISE && !own) "#" else "#" + (if (own) speaker.ownTitle ?: theme.uppercase() else theme) + "\n" + words
         val temperature = WILDNESS[wild]
         val random = Random(System.nanoTime())
         val stop = { wanted != my || !visible }
         worker.execute {
             val text = try {
-                val poet = poet ?: Poet(Model(assets.open("poet.bin").use { it.readBytes() }),
-                    Filter(assets.open("blocklist.txt").bufferedReader().use { it.readText() })).also { poet = it }
+                if (loaded != speaker.model) poet = null // one model in memory at a time
+                val poet = poet ?: Poet(Model(assets.open(speaker.model).use { it.readBytes() }),
+                    Filter(assets.open("blocklist.txt").bufferedReader().use { it.readText() })).also { poet = it; loaded = speaker.model }
                 var start = prompt
                 if (start == "#") {
                     val made = poet.write(start, temperature, random, oneLine = true, stop = stop).trim()
@@ -204,6 +228,7 @@ class MainActivity : Activity(), PoemView.Keys {
     override fun menu() {
         choose(this, null, buildList {
             add(getString(R.string.saved_count, poems.size) to { open() })
+            add(getString(R.string.voice_is, getString(VOICES[voice].name)) to ::chooseVoice)
             add(getString(R.string.theme_is, themeName()) to ::chooseTheme)
             add(getString(R.string.wild_is, wildName(wild)) to ::chooseWild)
             add(getString(R.string.licenses) to ::licenses)
@@ -217,6 +242,19 @@ class MainActivity : Activity(), PoemView.Keys {
 
     private fun wildName(i: Int) = getString(listOf(R.string.calm, R.string.middle, R.string.wild)[i])
 
+    private fun chooseVoice() {
+        choose(this, getString(R.string.voice), VOICES.mapIndexed { i, v -> getString(v.name) to { setVoice(i) } })
+    }
+
+    private fun setVoice(i: Int) {
+        if (writing) wanted++
+        keep() // the title of the voice being left
+        voice = i
+        readTitle()
+        if (!writing) { poem = null; showPoem() }
+        keep()
+    }
+
     private fun chooseTheme() {
         choose(this, getString(R.string.theme), buildList {
             add(getString(R.string.surprise) to { setTheme(SURPRISE, false) })
@@ -226,7 +264,7 @@ class MainActivity : Activity(), PoemView.Keys {
                     if (clean.isNotEmpty()) setTheme(clean, true)
                 }
             })
-            THEMES.forEach { t -> add(titleCase(t) to { setTheme(t, false) }) }
+            VOICES[voice].themes.forEach { t -> add(titleCase(t) to { setTheme(t, false) }) }
         })
     }
 

@@ -84,6 +84,9 @@ class Poet(private val model: Model, private val filter: Filter) {
             if (text.length - prompt.length > LONG && text.endsWith("\n\n")) break
             logits = if (model.position == model.context) read(text) else model.step(id)
         }
-        return text.substring(prompt.length).trimEnd()
+        // Cut off mid-sentence at the longest length: go back to the last sentence
+        val written = text.substring(prompt.length)
+        val last = written.indexOfLast { it == '.' || it == '!' || it == '?' }
+        return (if (written.length >= LONGEST && last > LONG) written.substring(0, last + 1) else written).trimEnd()
     }
 }

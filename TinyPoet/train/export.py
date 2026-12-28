@@ -54,7 +54,7 @@ def main(path):
     with torch.no_grad():
         logits = m(torch.tensor([[stoi[c] for c in PROMPT]]))[0]
     os.makedirs(os.path.join(APP, "test", "resources"), exist_ok=True)
-    with open(os.path.join(APP, "test", "resources", "parity.txt"), "w", encoding="ascii", newline="\n") as f:
+    with open(os.path.join(APP, "test", "resources", "parity-poet.txt"), "w", encoding="ascii", newline="\n") as f:
         f.write(PROMPT.replace("\n", "\\n") + "\n")
         for row in logits.numpy():
             f.write(" ".join(f"{v:.6f}" for v in row) + "\n")

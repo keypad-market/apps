@@ -14,8 +14,9 @@ class TinyPoetTest {
     private val filter by lazy { Filter(File(assets, "blocklist.txt").readText()) }
 
     @Test
-    fun kotlinGivesTheNumbersOfPyTorch() {
-        val lines = javaClass.getResource("/parity.txt")!!.readText().trimEnd().lines()
+    fun kotlinGivesTheNumbersOfPyTorch() = VOICES.forEach { voice ->
+        val model = Model(File(assets, voice.model).readBytes())
+        val lines = javaClass.getResource("/parity-" + voice.model.removeSuffix(".bin") + ".txt")!!.readText().trimEnd().lines()
         val prompt = lines[0].replace("\\n", "\n")
         assertEquals(prompt.length, lines.size - 1)
         model.position = 0
@@ -133,6 +134,9 @@ class TinyPoetTest {
     @Test
     fun everyAssetIsReadable() {
         assertTrue(File(assets, "licenses.txt").readText().contains("CC BY 4.0"))
-        assertTrue(THEMES.all { t -> t.all { it in model.chars } })
+        for (v in VOICES) {
+            val chars = Model(File(assets, v.model).readBytes()).chars
+            assertTrue(v.themes.all { t -> t.all { it in chars } })
+        }
     }
 }
