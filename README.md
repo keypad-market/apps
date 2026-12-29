@@ -37,6 +37,7 @@ They need Android 11 or later. They are made for and tested on one phone, the TC
 | [Mail Slot](MailSlot) | Tools | Read and send Gmail and Yahoo mail, with files. Needs an app password. |
 | [Meditate](Meditate) | Tools | Meditation timer with a soft bell, even with the flip closed. |
 | [Picker](Picker) | Tools | Flip a coin, roll dice, or pick a number or list item. |
+| [Porthole](Porthole) | Tools | A private web browser for keypads: keeps no history, blocks pop-ups and many ads. Searches with Google. |
 | [Rabbit Hole](RabbitHole) | Tools | A light Wikipedia reader in 109 languages, with saved articles. Unofficial. |
 | [Shopping](Shopping) | Tools | Shopping lists with quantities, regulars and suggestions. |
 | [Tally](Tally) | Tools | Count habits and goals, with streaks. |
@@ -73,6 +74,7 @@ KLM Chat also needs `model.klm` from [its release](https://github.com/keypad-mar
 | Clamshell | GNU GPL version 3, with the code it uses from Shared. See [the license](Clamshell/LICENSE). Uses parts of [Termux](https://github.com/termux/termux-app), [proot](https://github.com/termux/proot) and talloc, see [where they are from](Clamshell/app/src/main/cpp/README.txt). Not an official Termux app |
 | KLM Chat | The AI: [KLM 1.6 Chat](https://huggingface.co/MinimaLabs/KLM-1.6-Chat) by Minima Labs, Apache License 2.0, changed. See [the license](KlmChat/app/src/main/assets/licenses.txt). Not made or approved by Minima Labs |
 | Thumb Index | The dictionary: CC BY-SA 4.0. See [its sources and licenses](ThumbIndex/app/src/main/assets/licenses.txt) |
+| Porthole | The list of ad addresses is [AdAway's](https://github.com/AdAway/adaway.github.io), CC BY 3.0 |
 | Daily Word | Word lists: see [the license](DailyWord/app/src/main/res/raw/licenses.txt) |
 | Tiny Poet | Poems, ballads and translations from Project Gutenberg, public domain; some text by Qwen3-14B, Apache 2.0. Word lists: LDNOOBW, CC BY 4.0, and profanity-list, MIT. See [their licenses](TinyPoet/app/src/main/assets/licenses.txt) |
 

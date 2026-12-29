@@ -1,0 +1,33 @@
+<!doctype html>
+<!-- Test builds only: tries everything Porthole should refuse. adb shell am start ... --es page test.html -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Porthole test</title>
+<style>
+  body { margin: 0; font: 14px sans-serif; }
+  button, a, input { display: block; box-sizing: border-box; width: 100%; height: 34px; margin: 0; line-height: 30px; }
+  #out { height: 40px; margin: 0; background: #ffd; overflow: hidden; }
+  #inner { height: 80px; overflow: auto; background: #def; }
+</style>
+<p id="out">cookies: none</p>
+<button onclick="say(window.open('https://example.com') ? 'window opened' : 'window refused')">window.open</button>
+<button onclick="alert('hello'); say('after alert')">alert</button>
+<input type="file" onchange="say('got a file')">
+<a href="intent://x#Intent;scheme=market;end">other app link</a>
+<button onclick="navigator.geolocation.getCurrentPosition(function(){say('GOT LOCATION')}, function(e){say('location refused')})">location</button>
+<button onclick="navigator.mediaDevices.getUserMedia({video:true,audio:true}).then(function(){say('GOT CAMERA')}, function(e){say('camera refused: ' + e.name)})">camera</button>
+<a href="https://example.com/" target="_blank">new window link</a>
+<a href="http://example.org/">http link</a>
+<button onclick="document.cookie='kept=1; Max-Age=3600; path=/; Secure'; say('cookies: ' + document.cookie)">set a cookie</button>
+<a href="https://httpbin.org/response-headers?Content-Disposition=attachment%3Bfilename%3Dx.txt">download</a>
+<input type="text" placeholder="type here" oninput="say('typed ' + this.value)">
+<video controls playsinline width="240" height="135" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"></video>
+<div id="inner"></div>
+<div id="long"></div>
+<script>
+  function say(t) { document.getElementById('out').textContent = t; }
+  if (document.cookie) say('cookies: ' + document.cookie);
+  for (var i = 1; i <= 30; i++) {
+    document.getElementById('inner').innerHTML += 'inner line ' + i + '<br>';
+    document.getElementById('long').innerHTML += 'page line ' + i + '<br>';
+  }
+</script>
