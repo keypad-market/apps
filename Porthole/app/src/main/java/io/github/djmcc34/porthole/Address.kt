@@ -16,6 +16,10 @@ object Address {
         return if (site) "https://$text" else SEARCH + URLEncoder.encode(text, "UTF-8")
     }
 
+    /** A link handed over by another app, as an https address. Null unless it is a web address. */
+    fun fromLink(link: String?): String? =
+        link?.takeIf { it.startsWith("https://", ignoreCase = true) || it.startsWith("http://", ignoreCase = true) }?.let(::toUrl)
+
     /** While typing: what it could mean, as what to show and where it goes. A bare name offers .com and .org. */
     fun suggestions(typed: String): List<Pair<String, String>> {
         val text = typed.trim()

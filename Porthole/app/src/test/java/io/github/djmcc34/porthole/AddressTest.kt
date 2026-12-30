@@ -57,4 +57,14 @@ class AddressTest {
         assertTrue(words[2] == "https://www.google.com/search?tbm=vid&q=two+words")
         assertTrue(Address.suggestions("  ").isEmpty())
     }
+
+    @Test
+    fun onlyWebLinksAreTakenFromOtherApps() {
+        assertEquals("https://www.instagram.com/p/abc/", Address.fromLink("http://www.instagram.com/p/abc/"))
+        assertEquals("https://example.com", Address.fromLink("https://example.com"))
+        assertNull(Address.fromLink("javascript:alert(1)"))
+        assertNull(Address.fromLink("file:///sdcard/a.html"))
+        assertNull(Address.fromLink("example.com"))
+        assertNull(Address.fromLink(null))
+    }
 }

@@ -2,6 +2,9 @@
 
 Private browser for the TCL Flip 2. House rules: ../NEW-APPS.md. Plan and keys: plan/plan.md. Only INTERNET permission.
 
+Opens http and https links from other apps (1.1). With a PIN set, the link waits until the PIN is right;
+loading takes several seconds on the phone, so wait before judging a test.
+
 ## The phone
 - Android System WebView is 83.0.4103.120 (2020) and can't be updated by us. Check new web features against it.
 - Video (measured 2026-12-28): 360p and 720p MP4 and YouTube 360p play at 30 fps; a few frames drop at the start.

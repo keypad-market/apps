@@ -63,6 +63,7 @@ class MainActivity : Activity() {
     private var video: View? = null
     private var videoDone: WebChromeClient.CustomViewCallback? = null
     private var entry: ((String) -> Unit)? = null // the PIN screen is up while this is set
+    private var link: String? = null // from another app, to open once the PIN is right
     private var digits = ""
     private var prompt = ""
     private var cancel: (() -> Unit)? = null
@@ -103,6 +104,22 @@ class MainActivity : Activity() {
             if (intent.getBooleanExtra("stats", false)) handler.post(videoStats)
         }
         if (store.pin != null) unlock()
+        if (savedInstanceState == null) follow(intent)
+    }
+
+    /** A link another app asked to have opened. With a PIN set it waits behind the lock. */
+    private fun follow(intent: Intent) {
+        // Reopened from recent apps: don't bring an old page back.
+        if (intent.action != Intent.ACTION_VIEW || intent.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY != 0) return
+        val url = Address.fromLink(intent.dataString) ?: return
+        if (entry != null && store.pin != null) {
+            link = url
+            return
+        }
+        if (entry != null) closeLock()
+        dialog?.dismiss()
+        exitVideo()
+        open(url)
     }
 
     /** Test builds, on request: how many video frames were shown and dropped, for the log. No addresses. */
@@ -720,7 +737,11 @@ class MainActivity : Activity() {
         }
     }
 
-    private fun unlock() = checkPin(locked = true) { if (page.visibility == View.VISIBLE) web.onResume() }
+    private fun unlock() = checkPin(locked = true) {
+        val waiting = link
+        link = null
+        if (waiting != null) open(waiting) else if (page.visibility == View.VISIBLE) web.onResume()
+    }
 
     private fun newPin() {
         ask("New PIN (4 digits or more)", {}) { first ->
@@ -737,9 +758,10 @@ class MainActivity : Activity() {
 
     // === SECTION: Leaving and closing ===
 
-    /** Test builds only: go to another address without starting again. */
+    /** A link while already running. Test builds also take an address as an extra. */
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
+        follow(intent)
         if (applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0) intent.getStringExtra("url")?.let { open(it) }
     }
 
