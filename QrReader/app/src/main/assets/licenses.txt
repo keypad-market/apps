@@ -1,0 +1,5 @@
+QR Reader reads codes with ZXing ("core" 3.5.4), by the ZXing authors.
+https://github.com/zxing/zxing
+
+Licensed under the Apache License, Version 2.0:
+https://www.apache.org/licenses/LICENSE-2.0

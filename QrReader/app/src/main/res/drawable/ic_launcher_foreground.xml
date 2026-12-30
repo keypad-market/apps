@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Three QR corner squares and a few dots. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M28,28h23v23h-23z M33,33h13v13h-13z M36,36h7v7h-7z M57,28h23v23h-23z M62,33h13v13h-13z M65,36h7v7h-7z M28,57h23v23h-23z M33,62h13v13h-13z M36,65h7v7h-7z M57,57h9v9h-9z M71,57h9v9h-9z M64,64h9v9h-9z M57,71h9v9h-9z M71,71h9v9h-9z" />
+</vector>
