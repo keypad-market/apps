@@ -80,5 +80,8 @@ KLM Chat also needs `model.klm` from [its release](https://github.com/keypad-mar
 | Daily Word | Word lists: see [the license](DailyWord/app/src/main/res/raw/licenses.txt) |
 | Tiny Poet | Poems, ballads and translations from Project Gutenberg, public domain; some text by Qwen3-14B, Apache 2.0. Word lists: LDNOOBW, CC BY 4.0, and profanity-list, MIT. See [their licenses](TinyPoet/app/src/main/assets/licenses.txt) |
 
-The code of the other apps has no open source license: you may read it, but ask before reusing it.
+Everything else here that I made (code, art, sounds and text), including the [Shared](Shared) folder, is under the
+[MIT License](LICENSE): use it, change it and share it for any purpose, as long as copies keep the copyright and license notice.
+This also covers my own files in the apps above, but it does not change the licenses of other people's work. Freedoom,
+Pixel Depths, Translate and Clamshell as a whole stay under the GPL.
 Libraries from AndroidX and Kotlin are under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).

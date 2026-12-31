@@ -1,6 +1,6 @@
 RABBIT HOLE
 A light reader for Wikipedia. It is not an official app: it is not made, approved or sponsored by the Wikimedia Foundation. Wikipedia is a trademark of the Wikimedia Foundation.
-Copyright (C) 2026 djmcc34. Source code: https://github.com/keypad-market/apps, folder RabbitHole. You may read the code, but ask before reusing it.
+Copyright (C) 2026 djmcc34. Source code: https://github.com/keypad-market/apps, folder RabbitHole. The code is under the MIT License: use, change and share it for any purpose, as long as copies keep the copyright and license notice. The full text is in the LICENSE file at https://github.com/keypad-market/apps.
 
 WHAT IT SENDS
 Your searches and the articles you open go to Wikipedia's servers, as in a browser, together with the name and version of this app. Nothing goes anywhere else, and nothing happens in the background.

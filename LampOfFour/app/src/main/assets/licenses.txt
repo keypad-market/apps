@@ -1,6 +1,6 @@
 LAMP OF FOUR
 Rules, tables, texts and drawings were made for this game.
-Copyright (C) 2026 djmcc34. Source code: https://github.com/keypad-market/apps, folder LampOfFour. You may read the code, but ask before reusing it.
+Copyright (C) 2026 djmcc34. Source code: https://github.com/keypad-market/apps, folder LampOfFour. The code is under the MIT License: use, change and share it for any purpose, as long as copies keep the copyright and license notice. The full text is in the LICENSE file at https://github.com/keypad-market/apps.
 
 It collects nothing and has no permissions.
 
